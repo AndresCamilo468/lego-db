@@ -7,7 +7,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.join(ROOT,'render','out');os.makedirs(OUT,exist_ok=True)
 data=json.load(open(os.path.join(ROOT,'data','sets.json'),encoding='utf-8'))
 # [año, número, ..., autos en la posición 6]
-SETS=[[str(s['anio']),s['id'],'','','','',';'.join(f"{c['tipo']},{c['color']},{c['acento']}" for c in s['autos_render'])] for s in data]
+SETS=[[str(s['anio']),s['numero'],'','','','',';'.join(f"{c['tipo']},{c['color']},{c['acento']}" for c in s['render'])] for s in data if s.get('render')]
 # forma específica por set: (forma, opciones) por auto
 O={}
 def o(ids,*c):

@@ -20,12 +20,19 @@ header{background:var(--red);color:#fff}
 header .in{padding-top:28px}
 h1{font-size:clamp(38px,7vw,52px);font-weight:800}
 header p{margin:8px 0 0;max-width:60ch;font-size:17px}
-header{position:relative}
-#hero{display:block;width:100%;height:clamp(230px,35.5vw,520px);object-fit:cover;object-position:50% 100%;margin-top:14px}
-#pic{position:relative}#pic::before{content:"";position:absolute;inset:0 0 80%;background:linear-gradient(var(--red),transparent)}
+header{background-image:radial-gradient(circle at 50% 42%,#da1b37 0 8px,#a60c24 9px 10px,transparent 11px);background-size:32px 32px}
+header h1,header p{text-shadow:0 2px 6px #6d0717}
+#hero{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;padding-block:20px 8px}
+#hero figure{position:relative;margin:0;background:#fff;color:#1b1717;border-radius:14px;overflow:hidden;box-shadow:0 6px 0 #7d0a1c,0 14px 24px #0004;display:flex;flex-direction:column}
+#hero figure:first-child{grid-row:span 2;border:4px solid var(--yel)}
+#hero img{display:block;width:100%;flex:1;min-height:0;aspect-ratio:5/4;object-fit:contain}
+#hero figcaption{font:800 17px/1.15 "Saira Condensed",Impact,sans-serif;text-align:center;padding:0 8px 10px}
+#hero figure:first-child figcaption{font-size:clamp(20px,3vw,32px);padding-bottom:16px}
+header .credit{font-size:13px;margin:6px 0 0;padding-bottom:14px;max-width:none;text-align:right}
+@media(max-width:640px){#hero{grid-template-columns:1fr 1fr;gap:10px}#hero figure:first-child{grid-column:1/-1;grid-row:auto}#hero figcaption{font-size:15px}}
 </style>
 <header><div class="in"><h1>LEGO Speed Champions, año por año</h1><p id="lead">Todos los sets de la línea desde 2015, incluidos los que llegan en 2027.</p></div>
-<div id="pic"><img id="hero" src="img/hero.webp" width="1800" height="640" alt="Cinco autos de bloques en 3D sobre una pista con base de studs roja"></div></header>
+<div class="in"><div id="hero"></div><p class="credit">Fotos: © Grupo LEGO, vía Rebrickable</p></div></header>
 <style>
 #tools{padding-block:20px 6px;display:grid;gap:12px}
 .row{display:flex;flex-wrap:wrap;gap:8px}
@@ -98,10 +105,12 @@ $('q').oninput=e=>{S.q=e.target.value;draw()};
 $('brand').onchange=e=>{S.b=e.target.value;draw()};
 $('state').onclick=e=>{const b=e.target.closest('button');if(b){S.st=b.dataset.s;draw()}};
 $('order').onclick=()=>{S.asc=!S.asc;draw()};
-$('list').addEventListener('error',e=>{const i=e.target;if(!i.dataset.render)return;i.src=i.dataset.render;delete i.dataset.render;if(i.nextElementSibling.tagName=='SMALL')i.nextElementSibling.remove()},true);
+const HERO=[['77267','Ferrari SF-26 F1'],['77280','Lamborghini Fenomeno'],['77256','Volver al futuro'],['77263','BMW M3 (E30)'],['77269','McLaren MCL40 F1']];
+const hero=()=>$('hero').innerHTML=HERO.map(([id,t])=>{const s=D.find(x=>x.id==id);return s?`<figure><img ${s.foto?`src="${esc(s.foto)}" data-render="img/${id}.webp"`:`src="img/${id}.webp"`} width="1000" height="800" alt="Set LEGO ${id}: ${t}"><figcaption>${t}</figcaption></figure>`:''}).join('');
+for(const box of ['list','hero'])$(box).addEventListener('error',e=>{const i=e.target;if(!i.dataset.render)return;i.src=i.dataset.render;delete i.dataset.render;if(i.nextElementSibling?.tagName=='SMALL')i.nextElementSibling.remove()},true);
 const start=d=>{S={...S,...d};$('q').value=S.q;$('brand').value=S.b;fetch('data/sets.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(j=>{load(j);
 $('state').innerHTML=Object.entries(ST).map(([k,v])=>`<button data-s="${k}">${v} ${k=='all'?D.length:D.filter(s=>s.st==k).length}</button>`).join('');
-$('fotos').hidden=!D.some(s=>s.foto);draw();if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()}).catch(e=>{console.error(e);$('list').innerHTML='<p id="none">No se pudieron cargar los sets. Recarga la página.</p>'})};
+$('fotos').hidden=!D.some(s=>s.foto);hero();draw();if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()}).catch(e=>{console.error(e);$('list').innerHTML='<p id="none">No se pudieron cargar los sets. Recarga la página.</p>'})};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }

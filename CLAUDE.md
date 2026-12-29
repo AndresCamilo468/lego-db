@@ -27,7 +27,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `disney.html` | Línea Disney (temas Disney de Rebrickable) |
 | `minecraft.html` | Línea Minecraft |
 | `todos.html` | Todos los sets, con filtro por línea y categoría (`?d=Ferrari` abre una categoría) |
-| `famosos.html` | Sets con `"famoso": true` (selección a mano), por línea (marco rojo) |
+| `famosos.html` | Sets con `"famoso": true` (selección a mano), por línea (marco rojo; doble si además es comprado o deseado, con dorado o azul por fuera) |
 | `deseados.html` | Sets con `"deseado": true`, por línea (marco azul) |
 | `js/app.js`, `css/site.css` | Menú, pie, catálogo, carrusel y ficha; estilos y portadas (fondos SVG propios). Sin build |
 | `img/<numero>.webp` | Render de cada set, 512×328 |

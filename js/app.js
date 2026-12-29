@@ -50,8 +50,8 @@ const box=i.parentNode;if(box.parentNode.children.length==1){i.dataset.own='';i.
 document.addEventListener('pointermove',e=>{const t=e.pointerType=='mouse'&&e.target.closest?.('.set .slides');if(!t)return;const r=t.getBoundingClientRect(),k=Math.min(t.children.length-1,Math.max(0,Math.floor((e.clientX-r.left)/r.width*t.children.length)));if(at(t)!=k)go(t,k)});
 document.addEventListener('pointerout',e=>{const t=e.pointerType=='mouse'&&e.target.closest?.('.set .slides');if(t&&!t.contains(e.relatedTarget))go(t,0)});
 
-/* en Famosos todos llevan marco rojo; en el resto, primero lo comprado y lo deseado */
-const mark=s=>PAGE=='famosos'?' famous':s.own?' owned':s.want?' wished':s.famous?' famous':'';
+/* famoso y además comprado o deseado: marco doble, con el dorado o azul por fuera */
+const mark=s=>(s.own?' owned':s.want?' wished':'')+(s.famous?' famous':'');
 const badge=s=>(s.own?'<em class="mine">✓ Lo tengo</em>':s.want?'<em class="wanted">♡ Lo quiero</em>':'')+(s.famous?' <em class="star">★ Famoso</em>':'');
 /* sobre la imagen: la línea en las pestañas mezcladas, el año en las que agrupan por línea */
 const tag=s=>MIXED?LINES[s.line]:['inventario','deseados','famosos'].includes(PAGE)?s.y:'';

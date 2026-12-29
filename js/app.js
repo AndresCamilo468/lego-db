@@ -11,7 +11,7 @@ const nowY=n.getFullYear();
 const load=j=>D=j.map(x=>{const out=x.retiro||'',rel=x.lanzamiento||'';
 const st=rel&&rel>now?'next':out?(out>=now.slice(0,7)?'on':'off'):x.anio>nowY?'next':rel&&x.anio>=nowY-1?'on':x.detalles.includes('Promocional')?'off':'?';
 return{y:x.anio,id:x.numero,name:x.nombre,pc:x.piezas,usd:x.precio_usd,out,rel,st,desc:x.descripcion,tags:x.detalles,photos:x.fotos,render:!!x.render,own:x.coleccion=='comprado',want:x.coleccion=='deseado',line:x.linea}});
-const LINES={'speed-champions':'Speed Champions',technic:'Technic',disney:'Disney',dc:'DC Super Heroes',brickheadz:'BrickHeadz',duplo:'Duplo',juniors:'Juniors',art:'Art','brick-sketches':'Brick Sketches','lego-movie':'The LEGO Movie',dimensions:'Dimensions',games:'Juegos','super-hero-girls':'DC Super Hero Girls'};
+const LINES={'speed-champions':'Speed Champions',technic:'Technic',disney:'Disney',minecraft:'Minecraft',dc:'DC Super Heroes',brickheadz:'BrickHeadz',duplo:'Duplo',juniors:'Juniors',art:'Art','brick-sketches':'Brick Sketches','lego-movie':'The LEGO Movie',dimensions:'Dimensions',games:'Juegos','super-hero-girls':'DC Super Hero Girls'};
 /* pestañas: todos, una línea, una categoría (data-cat) o una colección por línea */
 const CATEGORY=document.body.dataset.cat,MIXED=PAGE=='todos'||!!CATEGORY;
 const NA='Sin información';
@@ -19,7 +19,7 @@ const statusText=s=>s.st=='?'?['na',`Estado: ${NA.toLowerCase()}`]:s.st=='next'?
 const status=s=>{const[c,t]=statusText(s);return`<b class="status ${c}">${t}</b>`};
 
 /* menú y pie */
-const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic'],['disney','Disney']]],['Categoría',[['batman','Batman']]],['inventario','Comprados'],['deseados','Deseados']];
+const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic'],['disney','Disney'],['minecraft','Minecraft']]],['Categoría',[['batman','Batman']]],['inventario','Comprados'],['deseados','Deseados']];
 const link=([key,text])=>`<a href="${key}.html"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
 const here=NAV.flatMap(([a,b])=>Array.isArray(b)?b:[[a,b]]).find(([k])=>k==PAGE)?.[1]||'';
 document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in"><a class="home" href="index.html"><img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span></a><span class="here">${here}</span><button id="mtoggle" aria-expanded="false" aria-controls="mlist" aria-label="Abrir menú"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>

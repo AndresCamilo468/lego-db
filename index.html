@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo Speed Champions</title>
+<meta name="claude:search" content="Catálogo en español de los sets LEGO Speed Champions agrupados por año, de 2015 a 2027. Permite buscar por nombre o número, filtrar por marca y por estado (a la venta, por salir, descontinuado) y saltar a un año. Muestra piezas, precio de lanzamiento y fecha de retiro, con modelos 3D de autos de bloques sobre rojo de carreras. También: lista de sets, checklist de coleccionista.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600&family=Saira+Condensed:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171414);--ink:light-dark(#1b1717,#f6f1ee);--soft:light-dark(#625957,#b9adaa);--panel:light-dark(#e8e4e0,#57504e);--line:light-dark(#d5cecb,#3d3634);--red:#c8102e;--yel:#ffd21f;--ok:light-dark(#0b6b3a,#6fdc9f);--warn:light-dark(#a8330a,#ffab7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed",Impact,sans-serif;line-height:1.05;margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:16px}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--red);color:#fff}
+header .in{padding-top:28px}
+h1{font-size:clamp(38px,7vw,52px);font-weight:800}
+header p{margin:8px 0 0;max-width:60ch;font-size:17px}
+header{position:relative}
+#hero{display:block;width:100%;height:clamp(230px,35.5vw,520px);object-fit:cover;object-position:50% 100%;margin-top:14px}
+#pic{position:relative}#pic::before{content:"";position:absolute;inset:0 0 80%;background:linear-gradient(var(--red),transparent)}
+</style>
+<header><div class="in"><h1>LEGO Speed Champions, año por año</h1><p id="lead">Todos los sets de la línea desde 2015, incluidos los que llegan en 2027.</p></div>
+<div id="pic"><img id="hero" src="img/hero.webp" width="1800" height="640" alt="Cinco autos de bloques en 3D sobre una pista con base de studs roja"></div></header>
+<style>
+#tools{padding-block:20px 6px;display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+input,select,button{font:600 16px Saira,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px}
+input{flex:1 1 220px;font-weight:400}select{flex:1 1 170px}button{cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#years{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--line)}
+#years .in{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
+#years a{flex:none;font:700 20px/44px "Saira Condensed",sans-serif;padding-inline:11px;color:var(--ink);text-decoration:none;border-radius:8px}
+#years a:hover{background:var(--yel);color:#1b1717}
+section{padding-block:30px 10px}
+.yh{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin-bottom:14px}
+h2{font-size:clamp(52px,9vw,84px);font-weight:800;color:light-dark(var(--red),#ff6178)}
+.yh p{margin:0;color:var(--soft);flex:1 1 220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:22px 16px}
+.set{display:flex;flex-direction:column;color:inherit;text-decoration:none}
+.set small{font-size:12px;color:var(--soft);margin-top:3px;overflow-wrap:anywhere}
+.set img{display:block;width:100%;height:auto;aspect-ratio:512/328;object-fit:contain;background:var(--panel);border-radius:10px}
+.set:hover h3{text-decoration:underline}
+.set h3{font-size:20px;line-height:1.15;margin:9px 0 3px;overflow-wrap:break-word}
+.set span{font-size:14px;color:var(--soft)}
+.set b{font-size:14px;font-weight:600;color:var(--soft)}.set b.on{color:var(--ok)}.set b.last{color:var(--warn)}.set b.next{color:light-dark(#1d4fa8,#9cc2ff)}
+.set i{margin-top:auto;font:600 14px/1.2 Saira,system-ui,sans-serif;text-align:center}.set i::before{content:"";display:block;height:9px}.set i{position:relative;padding:0 6px 11px}.set i::after{content:"";position:absolute;inset:0;border:2px solid var(--line);border-radius:8px}.set b{margin-bottom:9px}.set:hover i::after{border-color:var(--ink)}
+#none{padding:50px 0;font-size:18px}
+footer{margin-top:40px;background:#1b1717;color:#f6f1ee;padding-block:28px;font-size:15px}footer p{max-width:75ch;margin:0 0 10px}footer a{color:var(--yel)}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:20px 12px}.set h3{font-size:18px}#state button{flex:1 1 40%;padding:0 8px}}
+</style>
+<div class="in" id="tools">
+<div class="row"><input id="q" type="search" placeholder="Buscar auto o número" aria-label="Buscar auto o número"><select id="brand" aria-label="Marca o categoría"></select></div>
+<div class="row" id="state" role="group" aria-label="Estado"></div>
+<div class="row" style="align-items:center;justify-content:space-between"><span id="count" aria-live="polite"></span><button id="order"></button></div>
+</div>
+<nav id="years" aria-label="Años"><div class="in"></div></nav>
+<main class="in" id="list"></main>
+<footer><div class="in">
+<p>Datos revisados el 28 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO, y algunas tiendas conservan inventario después.</p>
+<p><span id="fotos" hidden>Las fotos de producto pertenecen a sus autores, indicados bajo cada una; las de LEGO son © del Grupo LEGO. </span>Las imágenes sin crédito de foto son modelos 3D propios que evocan el tipo de auto y sus colores, no copias del set. Los emblemas y patrocinadores son inventados, y el número de carrera son las dos últimas cifras del set. Toca «Ver fotos» en cualquier set para abrir su ficha en LEGO.com o Brickset. No se incluyen los paquetes que solo agrupan sets ya listados.</p>
+<p>Fuentes: <a href="https://en.wikipedia.org/wiki/Lego_Speed_Champions">Wikipedia</a>, <a href="https://www.brickinvesting.com/lego-theme/speed-champions/all">BrickInvesting</a>, <a href="https://www.brickfanatics.com/us/lego-speed-champions">Brick Fanatics</a> y <a href="https://brickonomics.net/sets/retiring/speed-champions">Brickonomics</a>.</p>
+<p>Página de aficionados, sin relación con el Grupo LEGO. LEGO y Speed Champions son marcas del Grupo LEGO.</p>
+</div></footer>
+<script>
+{
+const NOTE={2027:'El Fenomeno sale el 1 de enero; la parrilla de F1, el 1 de marzo, con dos pilotos por set.',2026:'Llegan el cine y los clásicos: Volver al futuro, Cars y el BMW E30.',2025:'La primera parrilla completa de Fórmula 1: diez equipos.',2024:'Regresa el F40, ahora en ancho de 8 studs.',2020:'Los autos pasan de 6 a 8 studs de ancho.',2015:'El debut de la línea.'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const art=s=>s.foto?`<img class="foto" src="${esc(s.foto)}" data-render="img/${s.id}.webp" width="512" height="328" loading="lazy" decoding="async" alt="">${s.credit?`<small>Foto: ${esc(s.credit)}</small>`:''}`:`<img src="img/${s.id}.webp" width="512" height="328" loading="lazy" decoding="async" alt="">`;
+const n=new Date,now=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+const M='ene feb mar abr may jun jul ago sep oct nov dic'.split(' '),my=s=>M[s.slice(5,7)-1]+' '+s.slice(0,4);
+let D=[];
+const load=j=>D=j.map(x=>{const out=x.retiro_previsto||'',rel=x.lanzamiento||'';
+const st=rel&&rel>now?'next':out&&out>=now.slice(0,7)||rel?'on':'off';
+return{y:x.anio,id:x.id,name:x.nombre,pc:x.piezas,usd:x.precio_usd==null?'':x.precio_usd.toFixed(2),out,rel,st,f1:x.autos_render.some(c=>c.tipo=='f1'),foto:x.foto,credit:x.foto_credito}});
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const CAT={'Fórmula 1':s=>s.id!='76898'&&s.f1,'Cine y TV':s=>/Furious|007|Movie|Future|McQueen/.test(s.name),'Bolsitas y promocionales':s=>/\((bol|prom)/.test(s.name)};
+const BR='Aston Martin,Audi,BMW,Bugatti,Cadillac,Chevrolet,Dodge,Ferrari,Ford,Honda,Jaguar,Koenigsegg,Lamborghini,Lotus,McLaren,Mercedes,MINI,Nissan,Pagani,Porsche,Toyota'.split(',');
+const ST={all:'Todos',on:'A la venta',next:'Por salir',off:'Descontinuados'};
+const $=i=>document.getElementById(i);let S={q:'',b:'',st:'all',asc:false};
+$('brand').innerHTML='<option value="">Todas las marcas</option><optgroup label="Categorías">'+Object.keys(CAT).map(b=>`<option>${b}</option>`).join('')+'</optgroup><optgroup label="Marcas">'+BR.map(b=>`<option>${b}</option>`).join('')+'</optgroup>';
+const label=s=>s.st=='next'?`<b class="next">Sale el ${+s.rel.slice(8)} ${my(s.rel)}</b>`:s.st=='off'?`<b>Descontinuado${s.out?' '+my(s.out):''}</b>`:s.out==now.slice(0,7)?'<b class="last">Último mes a la venta</b>':`<b class="on">A la venta${s.out?', hasta '+my(s.out):''}</b>`;
+const card=s=>`<a class="set" href="${s.st=='off'||s.id<'4'?`https://brickset.com/sets/${s.id}-1`:`https://www.lego.com/en-us/product/${s.id}`}" target="_blank" rel="noopener">${art(s)}<h3>${s.name.replace(/&/g,'&amp;')}</h3><span>${s.id} · ${s.pc} piezas${s.usd?' · US$'+s.usd.replace('.',','):''}</span>${label(s)}<i>Ver fotos en ${s.st=='off'||s.id<'4'?'Brickset':'LEGO.com'}</i></a>`;
+const draw=()=>{const q=norm(S.q).split(/\s+/).filter(Boolean);
+const L=D.filter(s=>(S.st=='all'||s.st==S.st)&&(!S.b||(CAT[S.b]?CAT[S.b](s):new RegExp('\\b'+S.b,S.b=='MINI'?'':'i').test(s.name.replace('LaFerrari','Ferrari'))||(S.b=='Mercedes'&&/Mercedes/i.test(s.name))))&&q.every(w=>norm(s.name+' '+s.id+' '+s.y).includes(w)));
+const Y=[...new Set(L.map(s=>s.y))].sort((a,b)=>S.asc?a-b:b-a);
+document.querySelectorAll('#state button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==S.st));
+$('order').textContent=S.asc?'Más antiguos primero':'Más nuevos primero';
+$('count').textContent=L.length==1?'1 set':L.length+' sets';
+$('years').firstChild.innerHTML=Y.map(y=>`<a href="#y${y}">${y}</a>`).join('');
+$('list').innerHTML=Y.map(y=>{const g=L.filter(s=>s.y==y);return`<section id="y${y}"><div class="yh"><h2>${y}</h2><p>${g.length} ${g.length==1?'set':'sets'}. ${NOTE[y]||''}</p></div><div class="grid">${g.map(card).join('')}</div></section>`}).join('')||'<p id="none">Ningún set coincide. Prueba con otra marca o quita el filtro de estado.</p>'};
+$('q').oninput=e=>{S.q=e.target.value;draw()};
+$('brand').onchange=e=>{S.b=e.target.value;draw()};
+$('state').onclick=e=>{const b=e.target.closest('button');if(b){S.st=b.dataset.s;draw()}};
+$('order').onclick=()=>{S.asc=!S.asc;draw()};
+$('list').addEventListener('error',e=>{const i=e.target;if(!i.dataset.render)return;i.src=i.dataset.render;delete i.dataset.render;if(i.nextElementSibling.tagName=='SMALL')i.nextElementSibling.remove()},true);
+const start=d=>{S={...S,...d};$('q').value=S.q;$('brand').value=S.b;fetch('data/sets.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(j=>{load(j);
+$('state').innerHTML=Object.entries(ST).map(([k,v])=>`<button data-s="${k}">${v} ${k=='all'?D.length:D.filter(s=>s.st==k).length}</button>`).join('');
+$('fotos').hidden=!D.some(s=>s.foto);draw();if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()}).catch(e=>{console.error(e);$('list').innerHTML='<p id="none">No se pudieron cargar los sets. Recarga la página.</p>'})};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script></body></html>

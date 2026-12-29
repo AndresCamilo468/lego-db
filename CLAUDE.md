@@ -1,0 +1,88 @@
+# Catálogo Speed Champions: contexto del proyecto
+
+Página en español con los sets LEGO Speed Champions agrupados por año (2015 a 2027). Nació como artifact en claude.ai y se migra a un repo de GitHub para poder mostrar imágenes reales de cada set.
+
+## Objetivo de esta etapa
+
+1. Crear el repo en GitHub y subir este proyecto.
+2. Mostrar una foto real por set, manteniendo el render 3D como respaldo.
+3. Publicar el sitio (GitHub Pages sirve: es estático y no necesita build).
+
+## Estado actual
+
+- 113 sets, incluidas bolsitas (polybags) y un promocional.
+- Buscador por nombre, número o año; filtros por marca, categoría y estado; orden por año; navegación por año.
+- Cada tarjeta muestra imagen, nombre, número, piezas, precio de lanzamiento en EE. UU., estado y botón "Ver fotos" a LEGO.com o Brickset.
+- Tema claro y oscuro. Funciona en celular (dos columnas) y escritorio.
+- Imágenes actuales: renders 3D propios. Evocan el tipo de auto y sus colores, no replican el set. Los emblemas y patrocinadores son inventados.
+
+## Archivos
+
+| Ruta | Qué es |
+|---|---|
+| `index.html` | La página: HTML, CSS y JS. Sin dependencias, salvo Google Fonts (Saira) |
+| `img/<numero>.webp` | Render de cada set, 512×328 |
+| `img/hero.webp` | Portada, 1800×640 |
+| `data/sets.json` | Los datos de los sets; `foto` y `foto_credito` siguen vacíos |
+| `render/cars.py` | Modela y renderiza los autos con Blender (`bpy`) |
+| `render/hero.py` | Render de la portada |
+| `render/conv.py` | Ajusta color y convierte los PNG a WebP en `img/` |
+
+`data/sets.json` es la única fuente de datos: la leen `index.html` y `render/cars.py`. `autos_render` lista uno o dos autos (`tipo`, `color`, `acento`). `lanzamiento` solo existe en los sets de 2027. Si `foto` tiene una URL, la tarjeta la muestra con `foto_credito`; si falta o falla, usa el render.
+
+Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
+
+## Lógica de estado
+
+Se calcula con la fecha del visitante, así que cambia sola:
+
+- **Por salir:** la fecha de lanzamiento es futura.
+- **A la venta:** ya salió y el mes de retiro previsto no ha pasado.
+- **Descontinuado:** el mes de retiro ya pasó, o no hay fecha (75995, promocional).
+
+Al 28 de diciembre de 2026: 29 a la venta, 12 por salir, 72 descontinuados.
+
+## Fotos reales: lo que hay que resolver
+
+- En claude.ai no se podía: los artifacts bloquean imágenes de otros sitios. Fuera de ahí no existe ese bloqueo.
+- Las fotos de producto son de LEGO o de quien las tomó. Enlazarlas o dar crédito no equivale a tener permiso. Está **sin verificar** qué permiten LEGO y Brickset.
+- Antes de usar fotos, leer las condiciones vigentes de la fuente elegida. Brickset tiene una API para desarrolladores; hay que confirmar si sus condiciones cubren mostrar imágenes, si exigen crédito y si permiten enlazarlas directamente.
+- Opciones claras: fotos propias, fotos con autorización, o fotos con licencia abierta que cubra este uso.
+
+Implementación sugerida:
+
+1. Llenar `foto` y `foto_credito` por set en `sets.json`.
+2. Si hay `foto`, mostrarla con su crédito; si falta o falla (`onerror`), usar `img/<numero>.webp`.
+3. Reservar el espacio (`aspect-ratio`) y mantener `loading="lazy"`.
+4. Si se usa una API, no poner la clave en el sitio ni en el repo: consultarla con un script local o una GitHub Action con secretos, y guardar solo el resultado permitido.
+
+## Datos: origen y pendientes
+
+Fuentes: Wikipedia, BrickInvesting, Brick Fanatics y Brickonomics, consultadas el 28 de diciembre de 2026.
+
+- Las fechas de retiro son previsiones de esos sitios, no anuncios de LEGO.
+- Los precios son de EE. UU. No se revisó la disponibilidad en Colombia.
+- Los enlaces a LEGO.com y Brickset se arman con el número del set y **no se probaron uno por uno**.
+- Verificar el nombre del 76903: las fuentes dicen Corvette de 1969, pero podría ser 1968.
+- Excluidos a propósito: paquetes que solo agrupan sets ya listados, el 10248 (no es de esta línea) y el 76913 (no se encontró evidencia de que saliera a la venta).
+
+## Regenerar los renders (opcional)
+
+    pip install bpy pillow
+    python render/cars.py 77280 77267   # sets puntuales; sin números, solo los que falten
+    python render/hero.py
+    python render/conv.py
+
+`bpy` 5.3.1 se usó con Python 3.13. Cada render tarda unos 10 segundos en 2 núcleos. Los PNG quedan en `render/out/` (ignorado por git). La forma de cada auto se define en las líneas `o('<numero>', ...)` de `cars.py`. Muchos sets comparten carrocería.
+
+## Criterios a mantener
+
+- Interfaz en español.
+- Estética de juguete de bloques: rojo de carreras, colores vivos, studs visibles, base de color distinto por año.
+- Nada de scroll horizontal en celular; botones de al menos 44 px en los controles.
+- Conservar el aviso del pie: página de aficionados, sin relación con el Grupo LEGO.
+- No usar logos de marcas en los renders.
+
+## Primer mensaje sugerido para Claude Code
+
+> Lee CLAUDE.md. Crea un repo privado en GitHub llamado speed-champions con este proyecto. Luego revisa las condiciones de la API de Brickset sobre imágenes y propón cómo mostrar una foto real por set, con el render como respaldo. No publiques el sitio hasta que yo lo apruebe.

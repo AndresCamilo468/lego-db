@@ -99,6 +99,7 @@ a{color:inherit}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags a{display:grid;place-items:center;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:22px;text-decoration:none}
 .cover-disney{background:radial-gradient(circle at 80% 18%,#ffd9f266,transparent 45%),linear-gradient(135deg,#140a3c,#3d2390 60%,#8a3fb4)}
+.cover-mc{background:linear-gradient(#0003,#0006),repeating-conic-gradient(#3f7d2c 0 25%,#4c9234 0 50%) 0 0/64px 64px}
 .cover-wish{background:radial-gradient(circle at 80% 20%,#8cc4ff66,transparent 45%),linear-gradient(135deg,#04162f,#0b3f8c 60%,#1668dc)}
 .mine{font-style:normal;display:inline-block;align-self:flex-start;margin-top:6px;padding:1px 9px;border-radius:20px;background:linear-gradient(135deg,#f7e08a,#c9961a);color:#2a1d00;font-size:13px;font-weight:600}
 .cover-inv{background:radial-gradient(circle at 80% 20%,#f7e08a55,transparent 45%),linear-gradient(135deg,#3b2a05,#8a6510 60%,#c9961a)}

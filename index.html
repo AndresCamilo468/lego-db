@@ -42,7 +42,8 @@ h2{font-size:clamp(52px,9vw,84px);font-weight:800;color:light-dark(var(--red),#f
 .yh p{margin:0;color:var(--soft);flex:1 1 220px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:22px 16px}
 .set{display:flex;flex-direction:column;color:inherit;text-decoration:none}
-.set img{display:block;width:100%;height:auto;background:var(--panel);border-radius:10px}
+.set small{font-size:12px;color:var(--soft);margin-top:3px;overflow-wrap:anywhere}
+.set img{display:block;width:100%;height:auto;aspect-ratio:512/328;object-fit:contain;background:var(--panel);border-radius:10px}
 .set:hover h3{text-decoration:underline}
 .set h3{font-size:20px;line-height:1.15;margin:9px 0 3px;overflow-wrap:break-word}
 .set span{font-size:14px;color:var(--soft)}
@@ -61,140 +62,27 @@ footer{margin-top:40px;background:#1b1717;color:#f6f1ee;padding-block:28px;font-
 <main class="in" id="list"></main>
 <footer><div class="in">
 <p>Datos revisados el 28 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO, y algunas tiendas conservan inventario después.</p>
-<p>Las imágenes son modelos 3D propios que evocan el tipo de auto y sus colores; no son fotos ni copias del set. Los emblemas y patrocinadores son inventados, y el número de carrera son las dos últimas cifras del set. Toca «Ver fotos» en cualquier set para abrir su ficha en LEGO.com o Brickset. No se incluyen los paquetes que solo agrupan sets ya listados.</p>
+<p><span id="fotos" hidden>Las fotos de producto pertenecen a sus autores, indicados bajo cada una; las de LEGO son © del Grupo LEGO. </span>Las imágenes sin crédito de foto son modelos 3D propios que evocan el tipo de auto y sus colores, no copias del set. Los emblemas y patrocinadores son inventados, y el número de carrera son las dos últimas cifras del set. Toca «Ver fotos» en cualquier set para abrir su ficha en LEGO.com o Brickset. No se incluyen los paquetes que solo agrupan sets ya listados.</p>
 <p>Fuentes: <a href="https://en.wikipedia.org/wiki/Lego_Speed_Champions">Wikipedia</a>, <a href="https://www.brickinvesting.com/lego-theme/speed-champions/all">BrickInvesting</a>, <a href="https://www.brickfanatics.com/us/lego-speed-champions">Brick Fanatics</a> y <a href="https://brickonomics.net/sets/retiring/speed-champions">Brickonomics</a>.</p>
 <p>Página de aficionados, sin relación con el Grupo LEGO. LEGO y Speed Champions son marcas del Grupo LEGO.</p>
 </div></footer>
 <script>
 {
-// año|número|nombre|piezas|precio US$|retiro AAAA-MM|auto: tipo,color,acento[;segundo auto]|lanzamiento AAAA-MM-DD (solo futuros)
-const RAW=`2027|77280|Lamborghini Fenomeno Super Sports Car|280|29.99||super,#e8b90c,#222|2027-01-01
-2027|77267|Ferrari SF-26 F1 Race Car|230|29.99||f1,#d3121f,#fff|2027-03-01
-2027|77268|Oracle Red Bull Racing RB22 F1 Race Car|203|29.99||f1,#1c2f6e,#e8b90c|2027-03-01
-2027|77269|McLaren Mastercard MCL40 F1 Race Car|198|29.99||f1,#ff7d0a,#222|2027-03-01
-2027|77270|Mercedes-AMG PETRONAS W17 F1 Race Car|216|29.99||f1,#b9c0c4,#00a99a|2027-03-01
-2027|77271|Aston Martin Aramco AMR26 F1 Race Car|199|29.99||f1,#0b6150,#c7e02c|2027-03-01
-2027|77272|Atlassian Williams FW48 F1 Race Car|231|29.99||f1,#1650c4,#fff|2027-03-01
-2027|77273|Visa Cash App RB VCARB 03 F1 Race Car|206|29.99||f1,#f4f4f4,#2348c9|2027-03-01
-2027|77274|BWT Alpine A526 F1 Race Car|212|29.99||f1,#2d6fd6,#ff8cc2|2027-03-01
-2027|77275|TGR Haas VF-26 F1 Race Car|209|29.99||f1,#f4f4f4,#d3121f|2027-03-01
-2027|77276|Audi Revolut R26 F1 Race Car|215|29.99||f1,#a9adb0,#e5301c|2027-03-01
-2027|77277|Cadillac MAC-26 F1 Race Car|212|29.99||f1,#2a2a2c,#f4f4f4|2027-03-01
-2026|77264|Jaguar Project 7 & Land Rover Defender|740|59.99|2027-12|super,#1f56b3,#fff;suv,#5b7a52,#fff
-2026|77263|BMW M3 (E30)|358|29.99|2028-12|coupe,#d3121f,#222
-2026|77262|Ken Block's '65 Ford Mustang Hoonicorn V1|345|29.99|2028-12|coupe,#2f3033,#c9ccce
-2026|77261|Ferrari 499P|329|29.99|2028-07|lmp,#d3121f,#f3d21b
-2026|77260|The Fast and The Furious Toyota Supra MK4|292|29.99|2028-12|gt,#f07a14,#7fbf3a
-2026|77259|Audi Revolut F1 Team R26 Race Car|216|27.99|2026-12|f1,#a9adb0,#e5301c
-2026|77258|F1 ACADEMY LEGO Race Car|201|27.99|2027-12|f1,#f3d21b,#d3121f
-2026|77257|McLaren W1|287|27.99|2027-12|super,#ff7d0a,#222
-2026|77256|Time Machine from Back to the Future|357|27.99|2028-12|super,#a9adb0,#555
-2026|77255|Lightning McQueen|270|27.99|2028-12|coupe,#d3121f,#f3d21b
-2026|77254|Ferrari SF90 XX Stradale Sports Car|339|27.99|2027-12|gt,#d3121f,#222
-2026|77253|Bugatti Vision GT Hyper Sports Car|284|27.99|2027-12|gt,#1f56b3,#16264f
-2026|77252|APXGP Team Race Car from F1 The Movie|268|27.99|2027-07|f1,#2a2a2c,#d8ac4a
-2026|30734|Mini F1 ACADEMY Car (bolsita)|58||2026-12|f1,#f3d21b,#d3121f
-2025|77237|Dodge Challenger SRT Hellcat Sports Car|390|26.99|2027-07|coupe,#7a3fa0,#222
-2025|77238|Lamborghini Revuelto & Huracán STO|607|49.99|2027-07|super,#f07a14,#222;gt,#3f9fe0,#f07a14
-2025|77239|Porsche 911 GT3 RS Super Car|348|26.99|2027-07|gt,#f4f4f4,#d3121f
-2025|77240|Bugatti Centodieci Hyper Sports Car|291|26.99|2027-07|gt,#f4f4f4,#222
-2025|77241|2 Fast 2 Furious Honda S2000|300|26.99|2027-12|coupe,#ef6fa8,#222
-2025|77242|Ferrari SF-24 F1 Race Car|275|26.99|2026-12|f1,#d3121f,#f3d21b
-2025|77243|Oracle Red Bull Racing RB20 F1 Race Car|251|26.99|2026-12|f1,#1c2f6e,#d3121f
-2025|77244|Mercedes-AMG F1 W15 Race Car|267|26.99|2026-12|f1,#2a2a2c,#00a99a
-2025|77245|Aston Martin Aramco F1 AMR24 Race Car|269|26.99|2026-12|f1,#0b6150,#c7e02c
-2025|77246|Visa Cash App RB VCARB 01 F1 Race Car|248|26.99|2026-12|f1,#2348c9,#d3121f
-2025|77247|KICK Sauber F1 Team C44 Race Car|259|26.99|2025-12|f1,#39c938,#222
-2025|77248|BWT Alpine F1 Team A524 Race Car|258|26.99|2026-12|f1,#ef6fa8,#1f56b3
-2025|77249|Williams Racing FW46 F1 Race Car|263|26.99|2026-12|f1,#16327f,#5cb6ec
-2025|77250|MoneyGram Haas F1 Team VF-24 Race Car|242|26.99|2026-12|f1,#f4f4f4,#d3121f
-2025|77251|McLaren F1 Team MCL38 Race Car|269|26.99|2026-12|f1,#ff7d0a,#222
-2025|30709|Ferrari 499P Hypercar (bolsita)|62||2025-12|lmp,#d3121f,#f3d21b
-2024|76919|2023 McLaren Formula 1 Race Car|245|26.99|2025-07|f1,#ff7d0a,#4fb3e6
-2024|76920|Ford Mustang Dark Horse Sports Car|344|26.99|2025-12|coupe,#1f56b3,#222
-2024|76921|Audi S1 e-tron quattro Race Car|274|26.99|2025-12|rally,#2a2a2c,#ef6fa8
-2024|76922|BMW M4 GT3 & BMW M Hybrid V8 Race Cars|676|44.99|2025-12|gt,#f4f4f4,#1f56b3;lmp,#2a2a2c,#d3121f
-2024|76923|Lamborghini Lambo V12 Vision GT Super Car|230|26.99|2025-12|super,#c9d62a,#222
-2024|76924|Mercedes-AMG G 63 & Mercedes-AMG SL 63|808|44.99|2026-12|suv,#f07a14,#222;super,#f3d21b,#222
-2024|76925|Aston Martin Vantage Safety Car & AMR23|564|44.99|2025-12|f1,#0b6150,#c7e02c;super,#0b6150,#c7e02c
-2024|76934|Ferrari F40 Supercar|318|26.99|2026-07|gt,#d3121f,#222
-2024|76935|NASCAR Next Gen Chevrolet Camaro ZL1|328|26.99|2025-12|coupe,#1f56b3,#d3121f
-2024|30683|McLaren Formula 1 Car (bolsita)|58||2024-12|f1,#ff7d0a,#4fb3e6
-2023|76914|Ferrari 812 Competizione|261|24.99|2024-12|super,#f3d21b,#222
-2023|76915|Pagani Utopia|249|24.99|2024-12|super,#a9adb0,#555
-2023|76916|Porsche 963|280|24.99|2024-12|lmp,#f4f4f4,#d3121f
-2023|76917|2 Fast 2 Furious Nissan Skyline GT-R (R34)|319|24.99|2026-07|gt,#b9c0c4,#1f56b3
-2023|76918|McLaren Solus GT & McLaren F1 LM|581|34.99|2024-12|lmp,#2a2a2c,#ff7d0a;gt,#ff7d0a,#222
-2023|30657|McLaren Solus GT (bolsita)|95||2023-12|lmp,#f4f4f4,#ff7d0a
-2022|76906|1970 Ferrari 512 M|291|19.99|2024-12|lmp,#d3121f,#fff
-2022|76907|Lotus Evija|247|19.99|2024-12|super,#1f6b43,#f3d21b
-2022|76908|Lamborghini Countach|262|19.99|2024-12|super,#f4f4f4,#d3121f
-2022|76909|Mercedes-AMG F1 W12 E Performance & Project One|564|34.99|2024-12|f1,#2a2a2c,#00a99a;gt,#b9c0c4,#00a99a
-2022|76910|Aston Martin Valkyrie AMR Pro & Vantage GT3|592|44.99|2023-12|gt,#0b6150,#c7e02c;lmp,#0b6150,#c7e02c
-2022|76911|007 Aston Martin DB5|298|19.99|2023-12|coupe,#a9adb0,#555
-2022|76912|Fast & Furious 1970 Dodge Charger R/T|345|19.99|2023-12|coupe,#2a2a2c,#b9c0c4
-2022|30434|Aston Martin Valkyrie AMR Pro (bolsita)|97||2022-12|lmp,#0b6150,#c7e02c
-2021|76900|Koenigsegg Jesko|280|19.99|2023-12|gt,#f4f4f4,#222
-2021|76901|Toyota GR Supra|299|19.99|2023-12|gt,#f3d21b,#222
-2021|76902|McLaren Elva|263|19.99|2022-12|super,#1f56b3,#f07a14
-2021|76903|Chevrolet Corvette C8.R & 1969 Chevrolet Corvette|512|29.99|2022-12|gt,#f3d21b,#222;coupe,#d3121f,#fff
-2021|76904|Mopar Dodge//SRT Top Fuel Dragster & 1970 Dodge Challenger T/A|627|49.99|2022-12|drag,#d3121f,#fff;coupe,#7a3fa0,#222
-2021|76905|Ford GT Heritage Edition & Bronco R|660|49.99|2022-12|super,#7cc3e8,#f07a14;suv,#f4f4f4,#d3121f
-2021|30343|McLaren Elva (bolsita)|85||2022-12|super,#1f56b3,#f07a14
-2020|76895|Ferrari F8 Tributo|275|19.99|2021-12|super,#d3121f,#222
-2020|76896|Nissan GT-R NISMO|298|19.99|2021-12|gt,#f4f4f4,#d3121f
-2020|76897|1985 Audi Sport quattro S1|250|19.99|2021-12|rally,#f4f4f4,#f3b21b
-2020|76898|Formula E Panasonic Jaguar Racing GEN2 & Jaguar I-PACE eTROPHY|565|29.99|2021-12|f1,#2a2a2c,#3fb7d8;suv,#f4f4f4,#3fb7d8
-2020|76899|Lamborghini Urus ST-X & Huracán Super Trofeo EVO|663|49.99|2021-12|gt,#c9d62a,#222;suv,#3d8b45,#222
-2020|30342|Lamborghini Huracán Super Trofeo EVO (bolsita)|70||2020-12|gt,#c9d62a,#222
-2019|75890|Ferrari F40 Competizione|198|14.99|2021-07|gt,#d3121f,#222
-2019|75891|Chevrolet Camaro ZL1 Race Car|198|14.99|2021-07|coupe,#2a2a2c,#f3d21b
-2019|75892|McLaren Senna|219|14.99|2021-07|gt,#1f56b3,#f07a14
-2019|75893|2018 Dodge Challenger SRT Demon & 1970 Dodge Charger R/T|478|29.99|2021-07|coupe,#f3d21b,#222;coupe,#2a2a2c,#b9c0c4
-2019|75894|1967 Mini Cooper S Rally & 2018 MINI John Cooper Works Buggy|481|49.99|2020-12|hatch,#d3121f,#fff;suv,#2a2a2c,#d3121f
-2019|75895|1974 Porsche 911 Turbo 3.0|180|14.99|2021-07|coupe,#f4f4f4,#222
-2018|75884|1968 Ford Mustang Fastback|183|14.99|2019-12|coupe,#1f5a3a,#fff
-2018|75885|Ford Fiesta M-Sport WRC|203|14.99|2019-12|rally,#1f56b3,#fff
-2018|75886|Ferrari 488 GT3 Scuderia Corsa|179|14.99|2019-12|gt,#d3121f,#fff
-2018|75887|Porsche 919 Hybrid|163|14.99|2018-12|lmp,#f4f4f4,#222
-2018|75888|Porsche 911 RSR & 911 Turbo 3.0|391|29.99|2019-12|gt,#f4f4f4,#d3121f;coupe,#1f56b3,#222
-2018|75889|Ferrari Ultimate Garage|841|99.99|2019-12|gt,#d3121f,#fff;lmp,#d3121f,#f3d21b
-2017|75877|Mercedes-AMG GT3|196|14.99|2018-12|gt,#f3d21b,#222
-2017|75878|Bugatti Chiron|181|14.99|2018-07|super,#1f56b3,#16264f
-2017|75879|Scuderia Ferrari SF16-H|184|14.99|2018-12|f1,#d3121f,#fff
-2017|75880|McLaren 720S|161|14.99|2018-12|super,#f07a14,#222
-2017|75881|2016 Ford GT & 1966 Ford GT40|366|29.99|2018-12|gt,#f4f4f4,#1f56b3;lmp,#2a2a2c,#b9c0c4
-2017|75882|Ferrari FXX K & Development Center|494|49.99|2017-12|gt,#d3121f,#222
-2017|75883|Mercedes AMG Petronas Formula One Team|941|99.99|2018-12|f1,#b9c0c4,#00a99a;super,#a9adb0,#222
-2017|75995|Mercedes AMG Petronas Team Gift 2017 (promocional)|120|||f1,#b9c0c4,#00a99a
-2016|75870|Chevrolet Corvette Z06|173|14.99|2017-12|super,#f3d21b,#222
-2016|75871|Ford Mustang GT|185|14.99|2017-12|coupe,#d3121f,#fff
-2016|75872|Audi R18 e-tron quattro|166|14.99|2017-12|lmp,#f4f4f4,#d3121f
-2016|75873|Audi R8 LMS ultra|175|14.99|2017-12|gt,#f4f4f4,#222
-2016|75874|Chevrolet Camaro Drag Race|445|29.99|2017-12|coupe,#f3d21b,#222;coupe,#2a2a2c,#fff
-2016|75875|Ford F-150 Raptor & Ford Model A Hot Rod|664|49.99|2017-12|truck,#1f56b3,#fff;hatch,#d3121f,#f3b21b
-2016|75876|Porsche 919 Hybrid & 917K Pit Lane|732|69.99|2017-12|lmp,#f4f4f4,#222;lmp,#d3121f,#fff
-2015|75899|LaFerrari|164|14.99|2016-12|super,#d3121f,#222
-2015|75908|Ferrari 458 Italia GT2|153|14.99|2016-12|gt,#d3121f,#fff
-2015|75909|McLaren P1|168|14.99|2016-12|super,#f3b21b,#222
-2015|75910|Porsche 918 Spyder|151|14.99|2016-12|super,#f4f4f4,#222
-2015|75911|McLaren Mercedes Pit Stop|332|29.99|2016-12|f1,#b9c0c4,#d3121f
-2015|75912|Porsche 911 GT Finish Line|551|49.99|2016-12|gt,#f4f4f4,#1f56b3;gt,#2a2a2c,#f3d21b
-2015|75913|F14 T & Scuderia Ferrari Truck|884|99.99|2016-12|f1,#d3121f,#fff`;
 const NOTE={2027:'El Fenomeno sale el 1 de enero; la parrilla de F1, el 1 de marzo, con dos pilotos por set.',2026:'Llegan el cine y los clásicos: Volver al futuro, Cars y el BMW E30.',2025:'La primera parrilla completa de Fórmula 1: diez equipos.',2024:'Regresa el F40, ahora en ancho de 8 studs.',2020:'Los autos pasan de 6 a 8 studs de ancho.',2015:'El debut de la línea.'};
-const art=s=>`<img src="img/${s.id}.webp" width="512" height="328" loading="lazy" decoding="async" alt="">`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const art=s=>s.foto?`<img class="foto" src="${esc(s.foto)}" data-render="img/${s.id}.webp" width="512" height="328" loading="lazy" decoding="async" alt="">${s.credit?`<small>Foto: ${esc(s.credit)}</small>`:''}`:`<img src="img/${s.id}.webp" width="512" height="328" loading="lazy" decoding="async" alt="">`;
 const n=new Date,now=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
 const M='ene feb mar abr may jun jul ago sep oct nov dic'.split(' '),my=s=>M[s.slice(5,7)-1]+' '+s.slice(0,4);
-const D=RAW.split('\n').map(l=>{const[y,id,name,pc,usd,out,d,rel]=l.split('|');
+let D=[];
+const load=j=>D=j.map(x=>{const out=x.retiro_previsto||'',rel=x.lanzamiento||'';
 const st=rel&&rel>now?'next':out&&out>=now.slice(0,7)||rel?'on':'off';
-return{y:+y,id,name,pc,usd,out,d,rel,st}});
+return{y:x.anio,id:x.id,name:x.nombre,pc:x.piezas,usd:x.precio_usd==null?'':x.precio_usd.toFixed(2),out,rel,st,f1:x.autos_render.some(c=>c.tipo=='f1'),foto:x.foto,credit:x.foto_credito}});
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const CAT={'Fórmula 1':s=>s.id!='76898'&&/\bf1,/.test(s.d),'Cine y TV':s=>/Furious|007|Movie|Future|McQueen/.test(s.name),'Bolsitas y promocionales':s=>/\((bol|prom)/.test(s.name)};
+const CAT={'Fórmula 1':s=>s.id!='76898'&&s.f1,'Cine y TV':s=>/Furious|007|Movie|Future|McQueen/.test(s.name),'Bolsitas y promocionales':s=>/\((bol|prom)/.test(s.name)};
 const BR='Aston Martin,Audi,BMW,Bugatti,Cadillac,Chevrolet,Dodge,Ferrari,Ford,Honda,Jaguar,Koenigsegg,Lamborghini,Lotus,McLaren,Mercedes,MINI,Nissan,Pagani,Porsche,Toyota'.split(',');
 const ST={all:'Todos',on:'A la venta',next:'Por salir',off:'Descontinuados'};
 const $=i=>document.getElementById(i);let S={q:'',b:'',st:'all',asc:false};
 $('brand').innerHTML='<option value="">Todas las marcas</option><optgroup label="Categorías">'+Object.keys(CAT).map(b=>`<option>${b}</option>`).join('')+'</optgroup><optgroup label="Marcas">'+BR.map(b=>`<option>${b}</option>`).join('')+'</optgroup>';
-$('state').innerHTML=Object.entries(ST).map(([k,v])=>`<button data-s="${k}">${v} ${k=='all'?D.length:D.filter(s=>s.st==k).length}</button>`).join('');
 const label=s=>s.st=='next'?`<b class="next">Sale el ${+s.rel.slice(8)} ${my(s.rel)}</b>`:s.st=='off'?`<b>Descontinuado${s.out?' '+my(s.out):''}</b>`:s.out==now.slice(0,7)?'<b class="last">Último mes a la venta</b>':`<b class="on">A la venta${s.out?', hasta '+my(s.out):''}</b>`;
 const card=s=>`<a class="set" href="${s.st=='off'||s.id<'4'?`https://brickset.com/sets/${s.id}-1`:`https://www.lego.com/en-us/product/${s.id}`}" target="_blank" rel="noopener">${art(s)}<h3>${s.name.replace(/&/g,'&amp;')}</h3><span>${s.id} · ${s.pc} piezas${s.usd?' · US$'+s.usd.replace('.',','):''}</span>${label(s)}<i>Ver fotos en ${s.st=='off'||s.id<'4'?'Brickset':'LEGO.com'}</i></a>`;
 const draw=()=>{const q=norm(S.q).split(/\s+/).filter(Boolean);
@@ -209,7 +97,10 @@ $('q').oninput=e=>{S.q=e.target.value;draw()};
 $('brand').onchange=e=>{S.b=e.target.value;draw()};
 $('state').onclick=e=>{const b=e.target.closest('button');if(b){S.st=b.dataset.s;draw()}};
 $('order').onclick=()=>{S.asc=!S.asc;draw()};
-const start=d=>{S={...S,...d};$('q').value=S.q;$('brand').value=S.b;draw()};
+$('list').addEventListener('error',e=>{const i=e.target;if(!i.dataset.render)return;i.src=i.dataset.render;delete i.dataset.render;if(i.nextElementSibling.tagName=='SMALL')i.nextElementSibling.remove()},true);
+const start=d=>{S={...S,...d};$('q').value=S.q;$('brand').value=S.b;fetch('data/sets.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(j=>{load(j);
+$('state').innerHTML=Object.entries(ST).map(([k,v])=>`<button data-s="${k}">${v} ${k=='all'?D.length:D.filter(s=>s.st==k).length}</button>`).join('');
+$('fotos').hidden=!D.some(s=>s.foto);draw();if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()}).catch(e=>{console.error(e);$('list').innerHTML='<p id="none">No se pudieron cargar los sets. Recarga la página.</p>'})};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }

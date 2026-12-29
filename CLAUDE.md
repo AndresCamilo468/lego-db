@@ -20,21 +20,17 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 | Ruta | Qué es |
 |---|---|
-| `index.html` | La página completa: HTML, CSS, JS y datos. Sin dependencias, salvo Google Fonts (Saira) |
+| `index.html` | La página: HTML, CSS y JS. Sin dependencias, salvo Google Fonts (Saira) |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
 | `img/hero.webp` | Portada, 1800×640 |
-| `data/sets.json` | Los mismos datos en JSON, con campos `foto` y `foto_credito` vacíos |
+| `data/sets.json` | Los datos de los sets; `foto` y `foto_credito` siguen vacíos |
 | `render/cars.py` | Modela y renderiza los autos con Blender (`bpy`) |
 | `render/hero.py` | Render de la portada |
 | `render/conv.py` | Ajusta color y convierte los PNG a WebP en `img/` |
 
-Hoy `index.html` lee los datos de la constante `RAW`, **no** de `sets.json`. Tarea sugerida: que la página cargue el JSON y quede una sola fuente de datos. Ojo: `cars.py` también lee `RAW`, así que hay que cambiarlo a la vez.
+`data/sets.json` es la única fuente de datos: la leen `index.html` y `render/cars.py`. `autos_render` lista uno o dos autos (`tipo`, `color`, `acento`). `lanzamiento` solo existe en los sets de 2027. Si `foto` tiene una URL, la tarjeta la muestra con `foto_credito`; si falta o falla, usa el render.
 
-Formato de cada línea de `RAW`:
-
-    año|número|nombre|piezas|precio US$|retiro AAAA-MM|auto(s)|lanzamiento AAAA-MM-DD
-
-`auto(s)` es `tipo,color,acento`, separado por `;` si se dibujan dos. El lanzamiento solo existe en los sets de 2027.
+Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
 
 ## Lógica de estado
 

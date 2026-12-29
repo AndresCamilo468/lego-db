@@ -1,13 +1,13 @@
-import bpy,math,sys,re,os,time
+import bpy,math,sys,json,os,time
 from mathutils import Vector as V,Matrix
 import glob
 FP_=next(iter(glob.glob('/usr/share/fonts/**/LiberationSansNarrow-Bold.ttf',recursive=True)+glob.glob('/usr/share/fonts/**/*Condensed-Bold.ttf',recursive=True)+glob.glob('/usr/share/fonts/**/LiberationSans-Bold.ttf',recursive=True)+glob.glob('/usr/share/fonts/**/DejaVuSans-Bold.ttf',recursive=True)))
 from PIL import Image
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.join(ROOT,'render','out');os.makedirs(OUT,exist_ok=True)
-html=open(os.path.join(ROOT,'index.html'),encoding='utf-8').read()
-raw=re.search(r'RAW=`(.*?)`',html,re.S).group(1)
-SETS=[l.split('|') for l in raw.split('\n')]
+data=json.load(open(os.path.join(ROOT,'data','sets.json'),encoding='utf-8'))
+# [año, número, ..., autos en la posición 6]
+SETS=[[str(s['anio']),s['id'],'','','','',';'.join(f"{c['tipo']},{c['color']},{c['acento']}" for c in s['autos_render'])] for s in data]
 # forma específica por set: (forma, opciones) por auto
 O={}
 def o(ids,*c):

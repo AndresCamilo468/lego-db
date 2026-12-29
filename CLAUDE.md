@@ -25,6 +25,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
 | `js/app.js`, `css/site.css` | Menú, pie, catálogo, carrusel y ficha; estilos y portadas (fondos SVG propios). Sin build |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
+| `img/tiendas/` | Íconos de los botones de compra |
 | `img/portadas/` | Imágenes de portada (LEGO, Lucasfilm, DC) que entregó el dueño del repo |
 | `img/hero.webp` | Portada anterior; la página ya no la usa |
 | `img/favicon.png`, `img/icono-180.png` | Ícono del sitio |

@@ -52,7 +52,9 @@ document.addEventListener('pointerout',e=>{const t=e.pointerType=='mouse'&&e.tar
 
 const mark=s=>s.own?' owned':s.want?' wished':'';
 const badge=s=>s.own?'<em class="mine">✓ Lo tengo</em>':s.want?'<em class="wanted">♡ Lo quiero</em>':'';
-const card=s=>{const L=images(s),href=`#set-${s.id}`;return`<article class="set${mark(s)}"><div class="car"><div class="slides">${L.map(i=>slide(s,i,'a',`href="${href}" tabindex="-1"`)).join('')}</div>${MIXED?`<em class="line-tag">${LINES[s.line]}</em>`:''}<div class="dots" aria-hidden="true"${L.length<2?' hidden':''}>${L.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div></div><a href="${href}"><h3>${esc(s.name)}</h3></a><span>${s.id} · ${s.pc?s.pc+' piezas':'piezas: sin información'} · ${s.usd!=null?money(s.usd):'precio: sin información'}</span>${status(s)}${badge(s)}</article>`};
+/* sobre la imagen: la línea en las pestañas mezcladas, el año en las que agrupan por línea */
+const tag=s=>MIXED?LINES[s.line]:PAGE=='inventario'||PAGE=='deseados'?s.y:'';
+const card=s=>{const L=images(s),href=`#set-${s.id}`;return`<article class="set${mark(s)}"><div class="car"><div class="slides">${L.map(i=>slide(s,i,'a',`href="${href}" tabindex="-1"`)).join('')}</div>${tag(s)?`<em class="line-tag">${tag(s)}</em>`:''}<div class="dots" aria-hidden="true"${L.length<2?' hidden':''}>${L.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div></div><a href="${href}"><h3>${esc(s.name)}</h3></a><span>${s.id} · ${s.pc?s.pc+' piezas':'piezas: sin información'} · ${s.usd!=null?money(s.usd):'precio: sin información'}</span>${status(s)}${badge(s)}</article>`};
 
 /* ficha grande */
 const shops=s=>{const old=s.st=='off'||s.id<'4'||s.st=='?'&&s.y<nowY-1;return[['lego-us','LEGO Estados Unidos',old?`https://www.lego.com/en-us/search?q=${s.id}`:`https://www.lego.com/en-us/product/${s.id}`],['lego-co','LEGO Colombia',`https://tiendalego.com.co/search?q=${s.id}`],['amazon','Amazon',`https://www.amazon.com/s?k=LEGO+${s.id}`]]};

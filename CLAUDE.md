@@ -23,6 +23,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `index.html` | Página principal |
 | `speed-champions.html`, `technic.html` | Una página por línea (Technic todavía sin sets) |
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
+| `data/technic.json` | Sets de Technic (de los CSV de Rebrickable); sin precio, retiro ni render |
 | `js/app.js`, `css/site.css` | Menú, pie, catálogo, carrusel y ficha; estilos y portadas (fondos SVG propios). Sin build |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
 | `img/tiendas/` | Íconos de los botones de compra |
@@ -38,7 +39,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
 
-Cada set tiene `linea` (`speed-champions`; `technic` aún sin sets) y `fotos_extra` (caja desde LEGO.com y minifiguras desde Rebrickable) para el carrusel, cuyo último paso es el render. La ficha de cada set (`#set-<numero>`) arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
+Cada set tiene `linea` (`speed-champions`; los de Technic están en `data/technic.json`) y `fotos_extra` (caja desde LEGO.com y minifiguras desde Rebrickable) para el carrusel, cuyo último paso es el render. La ficha de cada set (`#set-<numero>`) arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
 
 ## Lógica de estado
 

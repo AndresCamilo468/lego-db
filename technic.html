@@ -2,17 +2,18 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Catálogo Technic</title>
-<meta name="description" content="Catálogo de sets LEGO Technic (próximamente).">
+<meta name="description" content="Sets LEGO Technic por año.">
 <link rel="icon" href="img/favicon.png?v=2" type="image/png">
 <link rel="apple-touch-icon" href="img/icono-180.png?v=2">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600&family=Saira+Condensed:wght@700;800&display=swap">
 <link rel="stylesheet" href="css/site.css">
 </head><body data-page="technic">
-<header class="cover cover-technic photo"><div class="shots"><div class="slides"><figure class="shot-technic"><img src="img/portadas/technic.webp" alt="Lamborghini Sián de LEGO Technic a tamaño real" width="1920" height="1080"><figcaption>© LEGO</figcaption></figure></div></div><div class="in"><p class="kicker">Línea</p><h1>Technic</h1><p>Engranajes, ejes y mecanismos que se mueven de verdad. El catálogo llega pronto.</p></div></header>
-<main class="in"><div class="tiles">
-<div class="tile"><h3>Qué es</h3><p>La línea de LEGO para construir máquinas con piezas como engranajes, ejes, pasadores y vigas.</p></div>
-<div class="tile"><h3>Qué habrá aquí</h3><p>Sets por año, con fotos, piezas, precio y dónde comprarlos, igual que en Speed Champions.</p></div>
-<div class="tile"><h3>Mientras tanto</h3><p><a href="speed-champions.html">Explora Speed Champions →</a></p></div>
-</div></main>
+<header class="cover cover-technic photo"><div class="shots"><div class="slides"><figure class="shot-technic"><img src="img/portadas/technic.webp" alt="Lamborghini Sián de LEGO Technic a tamaño real" width="1920" height="1080"><figcaption>© LEGO</figcaption></figure></div></div><div class="in"><p class="kicker">Línea</p><h1>Technic</h1><p>Engranajes, ejes y mecanismos que se mueven de verdad.</p></div></header>
+<div id="bar"><div class="in">
+<div class="row nowrap"><input id="q" type="search" placeholder="Buscar" aria-label="Buscar set o número"><button id="ftoggle" aria-expanded="false" aria-controls="panel">Filtros</button><button id="order"></button></div>
+<div id="panel" class="drop" hidden><div class="row" id="state" role="group" aria-label="Estado"></div><div class="row"><button id="own" aria-pressed="false"></button><select id="brand" aria-label="Marca o categoría"></select><button id="clear">Limpiar</button></div></div>
+<div class="years-row"><span id="count" aria-live="polite"></span><nav id="years" aria-label="Años"></nav></div>
+</div></div>
+<main class="in" id="list"></main>
 <script src="js/app.js"></script>
 </body></html>

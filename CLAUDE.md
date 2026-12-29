@@ -22,7 +22,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 |---|---|
 | `index.html` | La página: HTML, CSS y JS. Sin dependencias, salvo Google Fonts (Saira) |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
-| `img/hero.webp` | Portada, 1800×640 |
+| `img/hero.webp` | Portada anterior (render); la página ya no la usa. La portada se arma con las fotos de los sets listados en `HERO`, en `index.html` |
 | `data/sets.json` | Los datos de los sets; `foto` apunta a miniaturas de `cdn.rebrickable.com` (URL tomadas de su `sets.csv.gz`), con su `foto_credito` |
 | `render/cars.py` | Modela y renderiza los autos con Blender (`bpy`) |
 | `render/hero.py` | Render de la portada |

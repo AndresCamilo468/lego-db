@@ -735,7 +735,8 @@
     "color": "#a9adb0",
     "acento": "#555"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "77255",
@@ -769,7 +770,8 @@
     "color": "#d3121f",
     "acento": "#f3d21b"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "77254",
@@ -1801,7 +1803,8 @@
     "color": "#d3121f",
     "acento": "#222"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76935",
@@ -2003,7 +2006,8 @@
     "color": "#b9c0c4",
     "acento": "#1f56b3"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76918",
@@ -2180,7 +2184,8 @@
     "color": "#f4f4f4",
     "acento": "#d3121f"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76909",
@@ -2304,7 +2309,8 @@
     "color": "#a9adb0",
     "acento": "#555"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76912",
@@ -2339,7 +2345,8 @@
     "color": "#2a2a2c",
     "acento": "#b9c0c4"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "30434",
@@ -4009,7 +4016,8 @@
     "color": "#d3121f",
     "acento": "#222"
    }
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "75908",
@@ -6046,7 +6054,8 @@
   "coleccion": null,
   "detalles": [
    "McLaren"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42171",
@@ -6382,7 +6391,8 @@
   "detalles": [
    "NASA",
    "Espacio"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42157",
@@ -6733,7 +6743,8 @@
   "coleccion": null,
   "detalles": [
    "Ferrari"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42141",
@@ -7369,7 +7380,8 @@
   "coleccion": null,
   "detalles": [
    "Lamborghini"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42114",
@@ -7673,7 +7685,8 @@
   "detalles": [
    "Land Rover",
    "Espacio"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42100",
@@ -7696,7 +7709,8 @@
   "detalles": [
    "Liebherr",
    "Construcción"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42099",
@@ -7994,7 +8008,8 @@
   "coleccion": null,
   "detalles": [
    "Bugatti"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42082",
@@ -8561,7 +8576,8 @@
   "coleccion": null,
   "detalles": [
    "Porsche"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "42055",
@@ -16923,7 +16939,8 @@
   "coleccion": null,
   "detalles": [
    "Batman"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76270",
@@ -17279,7 +17296,8 @@
   "coleccion": null,
   "detalles": [
    "Batman"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76239",
@@ -17838,7 +17856,8 @@
   "coleccion": null,
   "detalles": [
    "Batman"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76138",
@@ -20148,7 +20167,8 @@
   "coleccion": null,
   "detalles": [
    "Batman"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "41491",
@@ -20460,7 +20480,8 @@
   "coleccion": null,
   "detalles": [
    "Batman"
-  ]
+  ],
+  "famoso": true
  },
  {
   "numero": "76013",
@@ -22734,7 +22755,8 @@
    }
   ],
   "coleccion": "deseado",
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "43278",
@@ -23253,7 +23275,8 @@
    }
   ],
   "coleccion": null,
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "43262",
@@ -23529,7 +23552,8 @@
    }
   ],
   "coleccion": "deseado",
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "10457",
@@ -23862,7 +23886,8 @@
    }
   ],
   "coleccion": null,
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "43246",
@@ -24888,7 +24913,8 @@
    }
   ],
   "coleccion": "deseado",
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "43221",
@@ -25052,7 +25078,8 @@
    }
   ],
   "coleccion": "comprado",
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "43216",
@@ -28053,7 +28080,8 @@
    }
   ],
   "coleccion": null,
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "10899",
@@ -29227,7 +29255,8 @@
    }
   ],
   "coleccion": null,
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "41150",
@@ -32570,7 +32599,8 @@
    }
   ],
   "coleccion": "deseado",
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "21594",
@@ -33180,7 +33210,8 @@
    }
   ],
   "coleccion": "deseado",
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "21275",
@@ -36305,7 +36336,8 @@
    }
   ],
   "coleccion": null,
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "21136",
@@ -36605,7 +36637,8 @@
    }
   ],
   "coleccion": null,
-  "detalles": []
+  "detalles": [],
+  "famoso": true
  },
  {
   "numero": "21127",

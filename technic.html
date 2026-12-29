@@ -10,9 +10,16 @@
 </head><body data-page="technic">
 <header class="cover cover-technic photo"><div class="shots"><div class="slides"><figure class="shot-technic"><img src="img/portadas/technic.webp" alt="Lamborghini Sián de LEGO Technic a tamaño real" width="1920" height="1080"><figcaption>© LEGO</figcaption></figure></div></div><div class="in"><p class="kicker">Línea</p><h1>Technic</h1><p>Engranajes, ejes y mecanismos que se mueven de verdad.</p></div></header>
 <div id="bar"><div class="in">
-<div class="row nowrap"><input id="q" type="search" placeholder="Buscar" aria-label="Buscar set o número"><button id="ftoggle" aria-expanded="false" aria-controls="panel">Filtros</button><button id="order"></button></div>
-<div id="panel" class="drop" hidden><div class="row" id="state" role="group" aria-label="Estado"></div><div class="row"><button id="own" aria-pressed="false"></button><select id="brand" aria-label="Marca o categoría"></select><button id="clear">Limpiar</button></div></div>
-<div class="years-row"><span id="count" aria-live="polite"></span><nav id="years" aria-label="Años"></nav></div>
+<div class="bar-row"><button id="ftoggle" aria-expanded="false" aria-controls="panel" aria-label="Filtros"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M6 11h10M9 16h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><b id="fnum" hidden></b></button><nav id="years" aria-label="Años"></nav></div>
+<div id="panel" class="drop" hidden>
+<input id="q" type="search" placeholder="Número o nombre" aria-label="Buscar por número o nombre">
+<select id="brand" aria-label="Categoría"></select>
+<p class="lbl" id="slabel">Estado</p>
+<div class="sub" id="state" role="group" aria-labelledby="slabel"></div>
+<button id="own" aria-pressed="false"></button>
+<button id="wish" aria-pressed="false"></button>
+<div class="foot"><span id="count" aria-live="polite"></span><button id="order"></button><button id="clear">Limpiar</button></div>
+</div>
 </div></div>
 <main class="in" id="list"></main>
 <script src="js/app.js"></script>

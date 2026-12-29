@@ -24,6 +24,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `speed-champions.html`, `technic.html` | Una página por línea (Technic todavía sin sets) |
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
 | `data/technic.json` | Sets de Technic (de los CSV de Rebrickable); sin precio, retiro ni render |
+| `deseados.html` | Sets con `"deseado": true`, por línea (marco azul) |
 | `js/app.js`, `css/site.css` | Menú, pie, catálogo, carrusel y ficha; estilos y portadas (fondos SVG propios). Sin build |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
 | `img/tiendas/` | Íconos de los botones de compra |

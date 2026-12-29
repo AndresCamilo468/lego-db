@@ -12,7 +12,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 - 113 sets, incluidas bolsitas (polybags) y un promocional.
 - Buscador por nombre, número o año; filtros por marca, categoría y estado; orden por año; navegación por año.
-- Cada tarjeta muestra imagen, nombre, número, piezas, precio de lanzamiento en EE. UU., estado y botón "Ver fotos" a LEGO.com o Brickset.
+- Cada tarjeta muestra imagen, nombre, número, piezas, precio de lanzamiento en EE. UU., estado y carrusel de imágenes y menú "Comprar".
 - Tema claro y oscuro. Funciona en celular (dos columnas) y escritorio.
 - Imágenes actuales: renders 3D propios. Evocan el tipo de auto y sus colores, no replican el set. Los emblemas y patrocinadores son inventados.
 
@@ -22,7 +22,8 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 |---|---|
 | `index.html` | La página: HTML, CSS y JS. Sin dependencias, salvo Google Fonts (Saira) |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
-| `img/hero.webp` | Portada anterior (render); la página ya no la usa. La portada se arma con las fotos de los sets listados en `HERO`, en `index.html` |
+| `img/hero.webp` | Respaldo de la portada; la portada es la foto del set 77280 |
+| `img/favicon.svg`, `img/icono-180.png` | Ícono del sitio |
 | `data/sets.json` | Los datos de los sets; `foto` apunta a miniaturas de `cdn.rebrickable.com` (URL tomadas de su `sets.csv.gz`), con su `foto_credito` |
 | `render/cars.py` | Modela y renderiza los autos con Blender (`bpy`) |
 | `render/hero.py` | Render de la portada |
@@ -31,6 +32,8 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 `data/sets.json` es la única fuente de datos: la leen `index.html` y `render/cars.py`. `autos_render` lista uno o dos autos (`tipo`, `color`, `acento`). `lanzamiento` solo existe en los sets de 2027. Si `foto` tiene una URL, la tarjeta la muestra con `foto_credito`; si falta o falla, usa el render.
 
 Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
+
+Cada set tiene `linea` (`speed-champions`; `technic` está en `LINES` pero sin sets) y `fotos_extra` (caja desde LEGO.com y minifiguras desde Rebrickable) para el carrusel, cuyo último paso es el render. «Comprar» arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
 
 ## Lógica de estado
 

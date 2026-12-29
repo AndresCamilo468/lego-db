@@ -1,5 +1,6 @@
 [
  {
+  "linea": "speed-champions",
   "id": "77280",
   "anio": 2027,
   "nombre": "Lamborghini Fenomeno Super Sports Car",
@@ -17,9 +18,17 @@
   "img_render": "img/77280.webp",
   "ficha": "https://www.lego.com/en-us/product/77280",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77280-1/184159.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt445343baefea122f/blt8c29d18202462667-77280_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77267",
   "anio": 2027,
   "nombre": "Ferrari SF-26 F1 Race Car",
@@ -37,9 +46,11 @@
   "img_render": "img/77267.webp",
   "ficha": "https://www.lego.com/en-us/product/77267",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77267-1/183441.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77268",
   "anio": 2027,
   "nombre": "Oracle Red Bull Racing RB22 F1 Race Car",
@@ -57,9 +68,17 @@
   "img_render": "img/77268.webp",
   "ficha": "https://www.lego.com/en-us/product/77268",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77268-1/183434.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blted84fb1a51222c3b/bltf2cb3dd3e72e5ae5-77268_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77269",
   "anio": 2027,
   "nombre": "McLaren Mastercard MCL40 F1 Race Car",
@@ -77,9 +96,11 @@
   "img_render": "img/77269.webp",
   "ficha": "https://www.lego.com/en-us/product/77269",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77269-1/183445.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77270",
   "anio": 2027,
   "nombre": "Mercedes-AMG PETRONAS W17 F1 Race Car",
@@ -97,9 +118,17 @@
   "img_render": "img/77270.webp",
   "ficha": "https://www.lego.com/en-us/product/77270",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77270-1/183427.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt615c94d11cc6de10/blt9e006e42ccede3f9-77270_Box1_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77271",
   "anio": 2027,
   "nombre": "Aston Martin Aramco AMR26 F1 Race Car",
@@ -117,9 +146,11 @@
   "img_render": "img/77271.webp",
   "ficha": "https://www.lego.com/en-us/product/77271",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77271-1/183395.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77272",
   "anio": 2027,
   "nombre": "Atlassian Williams FW48 F1 Race Car",
@@ -137,9 +168,11 @@
   "img_render": "img/77272.webp",
   "ficha": "https://www.lego.com/en-us/product/77272",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77272-1/183402.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77273",
   "anio": 2027,
   "nombre": "Visa Cash App RB VCARB 03 F1 Race Car",
@@ -157,9 +190,17 @@
   "img_render": "img/77273.webp",
   "ficha": "https://www.lego.com/en-us/product/77273",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77273-1/183459.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltf458d75b978fbebe/bltce17bad337221a0d-77273_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77274",
   "anio": 2027,
   "nombre": "BWT Alpine A526 F1 Race Car",
@@ -177,9 +218,11 @@
   "img_render": "img/77274.webp",
   "ficha": "https://www.lego.com/en-us/product/77274",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77274-1/183416.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77275",
   "anio": 2027,
   "nombre": "TGR Haas VF-26 F1 Race Car",
@@ -197,9 +240,17 @@
   "img_render": "img/77275.webp",
   "ficha": "https://www.lego.com/en-us/product/77275",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77275-1/183452.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt8e6b6846a50979b0/blt0b2813e9e44b5a45-77275_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77276",
   "anio": 2027,
   "nombre": "Audi Revolut R26 F1 Race Car",
@@ -217,9 +268,11 @@
   "img_render": "img/77276.webp",
   "ficha": "https://www.lego.com/en-us/product/77276",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77276-1/183409.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77277",
   "anio": 2027,
   "nombre": "Cadillac MAC-26 F1 Race Car",
@@ -237,9 +290,11 @@
   "img_render": "img/77277.webp",
   "ficha": "https://www.lego.com/en-us/product/77277",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77277-1/183420.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77264",
   "anio": 2026,
   "nombre": "Jaguar Project 7 & Land Rover Defender",
@@ -262,9 +317,22 @@
   "img_render": "img/77264.webp",
   "ficha": "https://www.lego.com/en-us/product/77264",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77264-1/171890.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltee53081173386304/bltfd5a25913938ff1d-77264_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017978/181792.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Man, Sand Green Shirt, Tan Legs, Dark Tan Cap and Scarf",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77263",
   "anio": 2026,
   "nombre": "BMW M3 (E30)",
@@ -282,9 +350,22 @@
   "img_render": "img/77263.webp",
   "ficha": "https://www.lego.com/en-us/product/77263",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77263-1/174309.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blteb926d9587648a68/blt2d781c9821e76767-77263_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017980/183634.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White and Blakc Race Jacket, Light Bluish Gray Legs, Magenta Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77262",
   "anio": 2026,
   "nombre": "Ken Block's '65 Ford Mustang Hoonicorn V1",
@@ -302,9 +383,22 @@
   "img_render": "img/77262.webp",
   "ficha": "https://www.lego.com/en-us/product/77262",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77262-1/171092.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt49bde8f983b2d55e/blt2e5240070ad5f2ec-77262_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017743/176939.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Ken Block",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77261",
   "anio": 2026,
   "nombre": "Ferrari 499P",
@@ -322,9 +416,22 @@
   "img_render": "img/77261.webp",
   "ficha": "https://www.lego.com/en-us/product/77261",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77261-1/172403.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt7dbf5838c38aa0b1/blt647dc85b2bb429f4-77261_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017742/177417.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Ferrari, Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77260",
   "anio": 2026,
   "nombre": "The Fast and The Furious Toyota Supra MK4",
@@ -342,9 +449,22 @@
   "img_render": "img/77260.webp",
   "ficha": "https://www.lego.com/en-us/product/77260",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77260-1/172133.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltcb6d52bd193628f8/bltab8874e11ad4b2db-77260_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017741/179609.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Brian O'Conner",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77259",
   "anio": 2026,
   "nombre": "Audi Revolut F1 Team R26 Race Car",
@@ -362,9 +482,17 @@
   "img_render": "img/77259.webp",
   "ficha": "https://www.lego.com/en-us/product/77259",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77259-1/167220.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017475/169887.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Audi Revolut F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77258",
   "anio": 2026,
   "nombre": "F1 ACADEMY LEGO Race Car",
@@ -382,9 +510,22 @@
   "img_render": "img/77258.webp",
   "ficha": "https://www.lego.com/en-us/product/77258",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77258-1/163519.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltd237d45bb95f2595/blt1331f80e376b3a87-77258_boxprod_v29.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017512/169384.jpg/1000x800p.jpg",
+    "texto": "Minifigura: F1 ACADEMY Driver, Black Suit, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77257",
   "anio": 2026,
   "nombre": "McLaren W1",
@@ -402,9 +543,22 @@
   "img_render": "img/77257.webp",
   "ficha": "https://www.lego.com/en-us/product/77257",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77257-1/164693.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt0b0751874320da72/77257_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017322/166652.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, McLaren",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77256",
   "anio": 2026,
   "nombre": "Time Machine from Back to the Future",
@@ -422,9 +576,27 @@
   "img_render": "img/77256.webp",
   "ficha": "https://www.lego.com/en-us/product/77256",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77256-1/162075.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltba16593127f609c8/77256_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017169/166644.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Marty McFly, Puffer Vest",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017170/166645.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Doc Brown",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77255",
   "anio": 2026,
   "nombre": "Lightning McQueen",
@@ -442,9 +614,17 @@
   "img_render": "img/77255.webp",
   "ficha": "https://www.lego.com/en-us/product/77255",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77255-1/163100.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt3e23b4cdb102fc08/77255_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77254",
   "anio": 2026,
   "nombre": "Ferrari SF90 XX Stradale Sports Car",
@@ -462,9 +642,22 @@
   "img_render": "img/77254.webp",
   "ficha": "https://www.lego.com/en-us/product/77254",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77254-1/164694.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltf58183d520df027e/77254_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017321/167043.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77253",
   "anio": 2026,
   "nombre": "Bugatti Vision GT Hyper Sports Car",
@@ -482,9 +675,22 @@
   "img_render": "img/77253.webp",
   "ficha": "https://www.lego.com/en-us/product/77253",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77253-1/164697.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltf2783ef5dbf7478f/77253_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017320/167037.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Bugatti",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77252",
   "anio": 2026,
   "nombre": "APXGP Team Race Car from F1 The Movie",
@@ -502,9 +708,27 @@
   "img_render": "img/77252.webp",
   "ficha": "https://www.lego.com/en-us/product/77252",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77252-1/162961.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt22cf4b7eca2fad56/77252_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017318/168003.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Sonny Hayes",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-017319/168002.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Joshua Pearce",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "30734",
   "anio": 2026,
   "nombre": "Mini F1 ACADEMY Car (bolsita)",
@@ -522,9 +746,11 @@
   "img_render": "img/30734.webp",
   "ficha": "https://brickset.com/sets/30734-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/30734-1/169183.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "77237",
   "anio": 2025,
   "nombre": "Dodge Challenger SRT Hellcat Sports Car",
@@ -542,9 +768,17 @@
   "img_render": "img/77237.webp",
   "ficha": "https://www.lego.com/en-us/product/77237",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77237-1/155765.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016657/160201.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Driver, Black Vest, Blue Legs, Black Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77238",
   "anio": 2025,
   "nombre": "Lamborghini Revuelto & Huracán STO",
@@ -567,9 +801,27 @@
   "img_render": "img/77238.webp",
   "ficha": "https://www.lego.com/en-us/product/77238",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77238-1/159210.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/bltd27775a7be203a2b/77238_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016685/161238.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Lamborghini Driver, Dark Blue Torso, Tan Legs, Black Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016686/160468.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Lamborghini Driver, Dark Blue Torso, Tan Legs, Dark Tan Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77239",
   "anio": 2025,
   "nombre": "Porsche 911 GT3 RS Super Car",
@@ -587,9 +839,22 @@
   "img_render": "img/77239.webp",
   "ficha": "https://www.lego.com/en-us/product/77239",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77239-1/155102.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt7f9e40d57b3b3848/77239_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016687/159881.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Porsche Driver, Red Racing Suit",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77240",
   "anio": 2025,
   "nombre": "Bugatti Centodieci Hyper Sports Car",
@@ -607,9 +872,22 @@
   "img_render": "img/77240.webp",
   "ficha": "https://www.lego.com/en-us/product/77240",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77240-1/155099.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt5ead936111c14bb2/77240_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016656/160472.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Shirt, Light Bluish Gray Legs, Dark Brown Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77241",
   "anio": 2025,
   "nombre": "2 Fast 2 Furious Honda S2000",
@@ -627,9 +905,22 @@
   "img_render": "img/77241.webp",
   "ficha": "https://www.lego.com/en-us/product/77241",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77241-1/153656.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt947b3b2f1f2ea1dd/77241_boxprod_v39_en-gb.png?width=800",
+    "texto": "Caja",
+    "credito": "© Grupo LEGO, vía LEGO.com"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016313/158212.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Suki",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77242",
   "anio": 2025,
   "nombre": "Ferrari SF-24 F1 Race Car",
@@ -647,9 +938,17 @@
   "img_render": "img/77242.webp",
   "ficha": "https://www.lego.com/en-us/product/77242",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77242-1/148254.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016097/159940.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Ferrari F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77243",
   "anio": 2025,
   "nombre": "Oracle Red Bull Racing RB20 F1 Race Car",
@@ -667,9 +966,17 @@
   "img_render": "img/77243.webp",
   "ficha": "https://www.lego.com/en-us/product/77243",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77243-1/148257.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016106/159941.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Oracle Red Bull Racing F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77244",
   "anio": 2025,
   "nombre": "Mercedes-AMG F1 W15 Race Car",
@@ -687,9 +994,17 @@
   "img_render": "img/77244.webp",
   "ficha": "https://www.lego.com/en-us/product/77244",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77244-1/148260.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016105/153489.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Mercedes-AMG F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77245",
   "anio": 2025,
   "nombre": "Aston Martin Aramco F1 AMR24 Race Car",
@@ -707,9 +1022,17 @@
   "img_render": "img/77245.webp",
   "ficha": "https://www.lego.com/en-us/product/77245",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77245-1/148266.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016104/153620.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Aston Martin Aramco F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77246",
   "anio": 2025,
   "nombre": "Visa Cash App RB VCARB 01 F1 Race Car",
@@ -727,9 +1050,17 @@
   "img_render": "img/77246.webp",
   "ficha": "https://www.lego.com/en-us/product/77246",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77246-1/148269.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016103/155791.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Visa Cash App Racing Bulls F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77247",
   "anio": 2025,
   "nombre": "KICK Sauber F1 Team C44 Race Car",
@@ -747,9 +1078,17 @@
   "img_render": "img/77247.webp",
   "ficha": "https://brickset.com/sets/77247-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77247-1/148272.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016102/154300.jpg/1000x800p.jpg",
+    "texto": "Minifigura: KICK Sauber F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77248",
   "anio": 2025,
   "nombre": "BWT Alpine F1 Team A524 Race Car",
@@ -767,9 +1106,17 @@
   "img_render": "img/77248.webp",
   "ficha": "https://www.lego.com/en-us/product/77248",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77248-1/148275.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016101/153622.jpg/1000x800p.jpg",
+    "texto": "Minifigura: BWT Alpine F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77249",
   "anio": 2025,
   "nombre": "Williams Racing FW46 F1 Race Car",
@@ -787,9 +1134,17 @@
   "img_render": "img/77249.webp",
   "ficha": "https://www.lego.com/en-us/product/77249",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77249-1/148278.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016098/153494.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Williams F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77250",
   "anio": 2025,
   "nombre": "MoneyGram Haas F1 Team VF-24 Race Car",
@@ -807,9 +1162,17 @@
   "img_render": "img/77250.webp",
   "ficha": "https://www.lego.com/en-us/product/77250",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77250-1/148281.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016100/153624.jpg/1000x800p.jpg",
+    "texto": "Minifigura: MoneyGram Haas F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "77251",
   "anio": 2025,
   "nombre": "McLaren F1 Team MCL38 Race Car",
@@ -827,9 +1190,17 @@
   "img_render": "img/77251.webp",
   "ficha": "https://www.lego.com/en-us/product/77251",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/77251-1/148284.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-016099/153626.jpg/1000x800p.jpg",
+    "texto": "Minifigura: McLaren F1 Driver",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "30709",
   "anio": 2025,
   "nombre": "Ferrari 499P Hypercar (bolsita)",
@@ -847,9 +1218,11 @@
   "img_render": "img/30709.webp",
   "ficha": "https://brickset.com/sets/30709-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/30709-1/154627.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "76919",
   "anio": 2024,
   "nombre": "2023 McLaren Formula 1 Race Car",
@@ -867,9 +1240,17 @@
   "img_render": "img/76919.webp",
   "ficha": "https://brickset.com/sets/76919-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76919-1/137105.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-014771/138440.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Bluish Grey Racing Suit, Orange Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76920",
   "anio": 2024,
   "nombre": "Ford Mustang Dark Horse Sports Car",
@@ -887,9 +1268,17 @@
   "img_render": "img/76920.webp",
   "ficha": "https://brickset.com/sets/76920-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76920-1/133004.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-014819/138713.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Blue Torso, Dark Azure Legs, Dark Red Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76921",
   "anio": 2024,
   "nombre": "Audi S1 e-tron quattro Race Car",
@@ -907,9 +1296,17 @@
   "img_render": "img/76921.webp",
   "ficha": "https://brickset.com/sets/76921-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76921-1/133010.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-014818/139688.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Light Bluish Grey Racing Suit, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76922",
   "anio": 2024,
   "nombre": "BMW M4 GT3 & BMW M Hybrid V8 Race Cars",
@@ -932,9 +1329,22 @@
   "img_render": "img/76922.webp",
   "ficha": "https://brickset.com/sets/76922-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76922-1/133013.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-014816/139051.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Racing Suit, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-014817/139053.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Azure Racing Suit, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76923",
   "anio": 2024,
   "nombre": "Lamborghini Lambo V12 Vision GT Super Car",
@@ -952,9 +1362,17 @@
   "img_render": "img/76923.webp",
   "ficha": "https://brickset.com/sets/76923-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76923-1/139855.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-015187/142124.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Olive Green Suit, Lamborghini, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76924",
   "anio": 2024,
   "nombre": "Mercedes-AMG G 63 & Mercedes-AMG SL 63",
@@ -977,9 +1395,22 @@
   "img_render": "img/76924.webp",
   "ficha": "https://www.lego.com/en-us/product/76924",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76924-1/139854.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-015188/144789.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Bluish Grey Torso, White Legs, Medium Nougat Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-015189/144781.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, Black Legs, Dark Orange Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76925",
   "anio": 2024,
   "nombre": "Aston Martin Vantage Safety Car & AMR23",
@@ -1002,9 +1433,22 @@
   "img_render": "img/76925.webp",
   "ficha": "https://brickset.com/sets/76925-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76925-1/139853.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-015190/146452.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Blue Suit, Aston Martin, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-015191/146454.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Green Suit, Aston Martin, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76934",
   "anio": 2024,
   "nombre": "Ferrari F40 Supercar",
@@ -1022,9 +1466,17 @@
   "img_render": "img/76934.webp",
   "ficha": "https://brickset.com/sets/76934-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76934-1/142487.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-015346/145863.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Woman, Olive Green Ferrari Sweater",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76935",
   "anio": 2024,
   "nombre": "NASCAR Next Gen Chevrolet Camaro ZL1",
@@ -1042,9 +1494,17 @@
   "img_render": "img/76935.webp",
   "ficha": "https://brickset.com/sets/76935-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76935-1/142500.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-015347/147819.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Turquoise, White, and Dark Purple Race Suit, Dark Purple Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "30683",
   "anio": 2024,
   "nombre": "McLaren Formula 1 Car (bolsita)",
@@ -1062,9 +1522,11 @@
   "img_render": "img/30683.webp",
   "ficha": "https://brickset.com/sets/30683-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/30683-1/141322.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "76914",
   "anio": 2023,
   "nombre": "Ferrari 812 Competizione",
@@ -1082,9 +1544,17 @@
   "img_render": "img/76914.webp",
   "ficha": "https://brickset.com/sets/76914-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76914-1/129920.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-013587/119260.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Dark Bluish Grey Legs, Black Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76915",
   "anio": 2023,
   "nombre": "Pagani Utopia",
@@ -1102,9 +1572,17 @@
   "img_render": "img/76915.webp",
   "ficha": "https://brickset.com/sets/76915-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76915-1/129897.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-013588/118756.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Dark Orange Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76916",
   "anio": 2023,
   "nombre": "Porsche 963",
@@ -1122,9 +1600,17 @@
   "img_render": "img/76916.webp",
   "ficha": "https://brickset.com/sets/76916-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76916-1/129867.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-013524/125557.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Race Suit with 'Porsche'",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76917",
   "anio": 2023,
   "nombre": "2 Fast 2 Furious Nissan Skyline GT-R (R34)",
@@ -1142,9 +1628,17 @@
   "img_render": "img/76917.webp",
   "ficha": "https://brickset.com/sets/76917-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76917-1/129886.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-013442/137161.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Brian O'Conner",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76918",
   "anio": 2023,
   "nombre": "McLaren Solus GT & McLaren F1 LM",
@@ -1167,9 +1661,22 @@
   "img_render": "img/76918.webp",
   "ficha": "https://brickset.com/sets/76918-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76918-1/129906.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-013589/119293.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-013590/119210.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, Dark Blue Legs, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "30657",
   "anio": 2023,
   "nombre": "McLaren Solus GT (bolsita)",
@@ -1187,9 +1694,11 @@
   "img_render": "img/30657.webp",
   "ficha": "https://brickset.com/sets/30657-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/30657-1/117964.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "76906",
   "anio": 2022,
   "nombre": "1970 Ferrari 512 M",
@@ -1207,9 +1716,17 @@
   "img_render": "img/76906.webp",
   "ficha": "https://brickset.com/sets/76906-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76906-1/97884.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012344/99871.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Ferrari Racing Suit, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76907",
   "anio": 2022,
   "nombre": "Lotus Evija",
@@ -1227,9 +1744,17 @@
   "img_render": "img/76907.webp",
   "ficha": "https://brickset.com/sets/76907-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76907-1/97890.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012345/99908.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Green Lotus Racing Suit, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76908",
   "anio": 2022,
   "nombre": "Lamborghini Countach",
@@ -1247,9 +1772,17 @@
   "img_render": "img/76908.webp",
   "ficha": "https://brickset.com/sets/76908-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76908-1/97861.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012343/99869.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Racing Jacket, Dark Blue Legs, Black Helmet, Stubble",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76909",
   "anio": 2022,
   "nombre": "Mercedes-AMG F1 W12 E Performance & Project One",
@@ -1272,9 +1805,22 @@
   "img_render": "img/76909.webp",
   "ficha": "https://brickset.com/sets/76909-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76909-1/97874.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012341/107340.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Jacket, Dark Bluish Gray Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012342/107339.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Racing Suit with Lime Trim, Black Helmet, Stubble",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76910",
   "anio": 2022,
   "nombre": "Aston Martin Valkyrie AMR Pro & Vantage GT3",
@@ -1297,9 +1843,22 @@
   "img_render": "img/76910.webp",
   "ficha": "https://brickset.com/sets/76910-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76910-1/97867.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012339/107338.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Lime Racing Suit, Black Helmet, Glasses",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012340/107341.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Bluish Gray Racing Suit with Lime Trim, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76911",
   "anio": 2022,
   "nombre": "007 Aston Martin DB5",
@@ -1317,9 +1876,17 @@
   "img_render": "img/76911.webp",
   "ficha": "https://brickset.com/sets/76911-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76911-1/104436.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012916/108334.jpg/1000x800p.jpg",
+    "texto": "Minifigura: James Bond, Black Tuxedo",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76912",
   "anio": 2022,
   "nombre": "Fast & Furious 1970 Dodge Charger R/T",
@@ -1337,9 +1904,17 @@
   "img_render": "img/76912.webp",
   "ficha": "https://brickset.com/sets/76912-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76912-1/104445.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-012917/106920.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Dominic Toretto",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "30434",
   "anio": 2022,
   "nombre": "Aston Martin Valkyrie AMR Pro (bolsita)",
@@ -1357,9 +1932,11 @@
   "img_render": "img/30434.webp",
   "ficha": "https://brickset.com/sets/30434-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/30434-1/99620.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "76900",
   "anio": 2021,
   "nombre": "Koenigsegg Jesko",
@@ -1377,9 +1954,17 @@
   "img_render": "img/76900.webp",
   "ficha": "https://brickset.com/sets/76900-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76900-1/88049.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011497/105084.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Bluish Grey Torso/Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76901",
   "anio": 2021,
   "nombre": "Toyota GR Supra",
@@ -1397,9 +1982,17 @@
   "img_render": "img/76901.webp",
   "ficha": "https://brickset.com/sets/76901-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76901-1/87532.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011498/107856.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Racer Driver, GR Black Torso/Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76902",
   "anio": 2021,
   "nombre": "McLaren Elva",
@@ -1417,9 +2010,17 @@
   "img_render": "img/76902.webp",
   "ficha": "https://brickset.com/sets/76902-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76902-1/87822.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011499/106079.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Racer Driver, Dark Blue Torso, Tan Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76903",
   "anio": 2021,
   "nombre": "Chevrolet Corvette C8.R & 1969 Chevrolet Corvette",
@@ -1442,9 +2043,22 @@
   "img_render": "img/76903.webp",
   "ficha": "https://brickset.com/sets/76903-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76903-1/87577.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011500/90201.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, White Legs, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011501/90202.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Jacket, Dark Blue Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76904",
   "anio": 2021,
   "nombre": "Mopar Dodge//SRT Top Fuel Dragster & 1970 Dodge Challenger T/A",
@@ -1467,9 +2081,22 @@
   "img_render": "img/76904.webp",
   "ficha": "https://brickset.com/sets/76904-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76904-1/88304.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011502/98295.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011503/98296.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Orange Torso, Sand Blue Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76905",
   "anio": 2021,
   "nombre": "Ford GT Heritage Edition & Bronco R",
@@ -1492,9 +2119,22 @@
   "img_render": "img/76905.webp",
   "ficha": "https://brickset.com/sets/76905-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76905-1/88059.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011504/108987.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-011505/108990.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Tan Torso, Legs, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "30343",
   "anio": 2021,
   "nombre": "McLaren Elva (bolsita)",
@@ -1512,9 +2152,11 @@
   "img_render": "img/30343.webp",
   "ficha": "https://brickset.com/sets/30343-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/30343-1/79541.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "76895",
   "anio": 2020,
   "nombre": "Ferrari F8 Tributo",
@@ -1532,9 +2174,17 @@
   "img_render": "img/76895.webp",
   "ficha": "https://brickset.com/sets/76895-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76895-1/18079.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-002108/61871.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Red Torso, Dark Blue Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76896",
   "anio": 2020,
   "nombre": "Nissan GT-R NISMO",
@@ -1552,9 +2202,17 @@
   "img_render": "img/76896.webp",
   "ficha": "https://brickset.com/sets/76896-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76896-1/18676.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-002122/104786.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Red Helmet, Nissan",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76897",
   "anio": 2020,
   "nombre": "1985 Audi Sport quattro S1",
@@ -1572,9 +2230,17 @@
   "img_render": "img/76897.webp",
   "ficha": "https://brickset.com/sets/76897-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76897-1/18076.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-002107/83784.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Audi, White Torso, White Legs, Reddish Brown Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76898",
   "anio": 2020,
   "nombre": "Formula E Panasonic Jaguar Racing GEN2 & Jaguar I-PACE eTROPHY",
@@ -1597,9 +2263,22 @@
   "img_render": "img/76898.webp",
   "ficha": "https://brickset.com/sets/76898-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76898-1/17655.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007531/104835.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Jaguar",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007532/104837.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Jaguar",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "76899",
   "anio": 2020,
   "nombre": "Lamborghini Urus ST-X & Huracán Super Trofeo EVO",
@@ -1622,9 +2301,22 @@
   "img_render": "img/76899.webp",
   "ficha": "https://brickset.com/sets/76899-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/76899-1/69073.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007533/61767.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Black Helmet, Lamborghini, Male",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007534/61769.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Black Helmet, Lamborghini, Female",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "30342",
   "anio": 2020,
   "nombre": "Lamborghini Huracán Super Trofeo EVO (bolsita)",
@@ -1642,9 +2334,11 @@
   "img_render": "img/30342.webp",
   "ficha": "https://brickset.com/sets/30342-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/30342-1/55591.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": []
  },
  {
+  "linea": "speed-champions",
   "id": "75890",
   "anio": 2019,
   "nombre": "Ferrari F40 Competizione",
@@ -1662,9 +2356,17 @@
   "img_render": "img/75890.webp",
   "ficha": "https://brickset.com/sets/75890-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75890-1/11004.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001920/145865.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Red Helmet, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75891",
   "anio": 2019,
   "nombre": "Chevrolet Camaro ZL1 Race Car",
@@ -1682,9 +2384,17 @@
   "img_render": "img/75891.webp",
   "ficha": "https://brickset.com/sets/75891-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75891-1/11027.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007508/105010.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, White Helmet, Chevrolet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75892",
   "anio": 2019,
   "nombre": "McLaren Senna",
@@ -1702,9 +2412,17 @@
   "img_render": "img/75892.webp",
   "ficha": "https://brickset.com/sets/75892-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75892-1/16257.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007539/105160.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Bluish Gray Torso, Dark Bluish Gray Legs, Black Helmet, McLaren",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75893",
   "anio": 2019,
   "nombre": "2018 Dodge Challenger SRT Demon & 1970 Dodge Charger R/T",
@@ -1727,9 +2445,27 @@
   "img_render": "img/75893.webp",
   "ficha": "https://brickset.com/sets/75893-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75893-1/15770.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007499/104736.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Sand Blue Torso, Dark Blue Legs, Black Helmet, Dodge",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007500/104735.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, White Helmet. Demon",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007501/111456.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Track Official, Light Bluish Gray Torso, Sand Blue Legs, Dark Red Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75894",
   "anio": 2019,
   "nombre": "1967 Mini Cooper S Rally & 2018 MINI John Cooper Works Buggy",
@@ -1752,9 +2488,32 @@
   "img_render": "img/75894.webp",
   "ficha": "https://brickset.com/sets/75894-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75894-1/21903.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007492/119285.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Tan Torso, Tan Legs, White Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007493/119261.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Black Helmet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007494/119284.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Reddish Brown Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007495/119186.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Blue Jacket, Sand Green Legs, Beard, Red Cap",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75895",
   "anio": 2019,
   "nombre": "1974 Porsche 911 Turbo 3.0",
@@ -1772,9 +2531,17 @@
   "img_render": "img/75895.webp",
   "ficha": "https://brickset.com/sets/75895-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75895-1/22632.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-002056/106216.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Reddish Brown Jacket, Porsche Sweater, Black Legs",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75884",
   "anio": 2018,
   "nombre": "1968 Ford Mustang Fastback",
@@ -1792,9 +2559,17 @@
   "img_render": "img/75884.webp",
   "ficha": "https://brickset.com/sets/75884-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75884-1/162.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001726/136401.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Tan Torso, Tan Legs, Black Helmet, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75885",
   "anio": 2018,
   "nombre": "Ford Fiesta M-Sport WRC",
@@ -1812,9 +2587,17 @@
   "img_render": "img/75885.webp",
   "ficha": "https://brickset.com/sets/75885-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75885-1/26674.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001727/80935.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, Dark Blue Legs, White Helmet, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75886",
   "anio": 2018,
   "nombre": "Ferrari 488 GT3 Scuderia Corsa",
@@ -1832,9 +2615,17 @@
   "img_render": "img/75886.webp",
   "ficha": "https://brickset.com/sets/75886-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75886-1/15008.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007515/61712.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, Black Helmet, Ferrari, Bright Light Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75887",
   "anio": 2018,
   "nombre": "Porsche 919 Hybrid",
@@ -1852,9 +2643,17 @@
   "img_render": "img/75887.webp",
   "ficha": "https://brickset.com/sets/75887-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75887-1/635.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001728/119355.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Red Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75888",
   "anio": 2018,
   "nombre": "Porsche 911 RSR & 911 Turbo 3.0",
@@ -1877,9 +2676,27 @@
   "img_render": "img/75888.webp",
   "ficha": "https://brickset.com/sets/75888-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75888-1/11303.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007553/107229.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Dark Blue Legs, White Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007554/119360.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Black Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007555/107227.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Engineer, Porsche, White Torso, White Legs",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75889",
   "anio": 2018,
   "nombre": "Ferrari Ultimate Garage",
@@ -1902,9 +2719,42 @@
   "img_render": "img/75889.webp",
   "ficha": "https://brickset.com/sets/75889-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75889-1/26137.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007520/119264.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Tan Torso, Red Legs, White Helmet, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007521/119278.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, Blue Helmet, Ferrari 2",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007522/119297.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Black Helmet, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007523/177019.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Marshall, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007524/119187.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Engineer, Ferrari, Male, Black Legs",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007525/119235.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Medium Lavender Torso, White Legs, Medium Nougat Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75877",
   "anio": 2017,
   "nombre": "Mercedes-AMG GT3",
@@ -1922,9 +2772,17 @@
   "img_render": "img/75877.webp",
   "ficha": "https://brickset.com/sets/75877-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75877-1/15784.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007540/110090.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Black Legs, Black Helmet, Mercedes",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75878",
   "anio": 2017,
   "nombre": "Bugatti Chiron",
@@ -1942,9 +2800,17 @@
   "img_render": "img/75878.webp",
   "ficha": "https://brickset.com/sets/75878-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75878-1/11973.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007504/119262.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Dark Blue Torso, Dark Blue Legs, Blue Helmet, Bugatti",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75879",
   "anio": 2017,
   "nombre": "Scuderia Ferrari SF16-H",
@@ -1962,9 +2828,17 @@
   "img_render": "img/75879.webp",
   "ficha": "https://brickset.com/sets/75879-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75879-1/15788.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001581/104990.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, White Helmet, Ferrari 1",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75880",
   "anio": 2017,
   "nombre": "McLaren 720S",
@@ -1982,9 +2856,17 @@
   "img_render": "img/75880.webp",
   "ficha": "https://brickset.com/sets/75880-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75880-1/15777.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007535/144410.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Black Torso, Tan Legs, McLaren",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75881",
   "anio": 2017,
   "nombre": "2016 Ford GT & 1966 Ford GT40",
@@ -2007,9 +2889,27 @@
   "img_render": "img/75881.webp",
   "ficha": "https://brickset.com/sets/75881-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75881-1/15759.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007496/119288.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Tan Torso, Tan Legs, White Helmet, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007497/119289.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Blue Helmet, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007498/119290.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Official, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75882",
   "anio": 2017,
   "nombre": "Ferrari FXX K & Development Center",
@@ -2027,9 +2927,32 @@
   "img_render": "img/75882.webp",
   "ficha": "https://brickset.com/sets/75882-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75882-1/17176.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007516/177024.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, White Helmet, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007517/177029.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Engineer, Ferrari, Female",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007518/177027.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Engineer, Ferrari, Male",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007519/153583.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Engineer, Ferrari, Female, Black Legs",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75883",
   "anio": 2017,
   "nombre": "Mercedes AMG Petronas Formula One Team",
@@ -2052,9 +2975,42 @@
   "img_render": "img/75883.webp",
   "ficha": "https://brickset.com/sets/75883-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75883-1/14504.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007541/160474.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Red Torso, Dark Blue Legs, Reddish Brown Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007542/160476.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Orange Torso, White Legs, White Cap",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007543/61886.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Pit Crew, Black Torso, Black Legs, Medium Nougat Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007544/61890.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Team Manager, Mercedes",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007545/61887.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Black Helmet, Mercedes",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007546/160462.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Pit Crew, Black Torso, Black Legs, Dark Brown Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75995",
   "anio": 2017,
   "nombre": "Mercedes AMG Petronas Team Gift 2017 (promocional)",
@@ -2072,9 +3028,17 @@
   "img_render": "img/75995.webp",
   "ficha": "https://brickset.com/sets/75995-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75995-1/15130.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007547/61888.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, White Helmet, Mercedes",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75870",
   "anio": 2016,
   "nombre": "Chevrolet Corvette Z06",
@@ -2092,9 +3056,17 @@
   "img_render": "img/75870.webp",
   "ficha": "https://brickset.com/sets/75870-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75870-1/17232.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001247/107559.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Red Helmet, Chevrolet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75871",
   "anio": 2016,
   "nombre": "Ford Mustang GT",
@@ -2112,9 +3084,17 @@
   "img_render": "img/75871.webp",
   "ficha": "https://brickset.com/sets/75871-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75871-1/15767.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001065/150386.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, Dark Blue Legs, White Helmet, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75872",
   "anio": 2016,
   "nombre": "Audi R18 e-tron quattro",
@@ -2132,9 +3112,17 @@
   "img_render": "img/75872.webp",
   "ficha": "https://brickset.com/sets/75872-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75872-1/17268.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001066/110666.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Black Helmet, Audi",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75873",
   "anio": 2016,
   "nombre": "Audi R8 LMS ultra",
@@ -2152,9 +3140,17 @@
   "img_render": "img/75873.webp",
   "ficha": "https://brickset.com/sets/75873-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75873-1/6720.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007503/109893.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Blue Helmet, Audi",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75874",
   "anio": 2016,
   "nombre": "Chevrolet Camaro Drag Race",
@@ -2177,9 +3173,27 @@
   "img_render": "img/75874.webp",
   "ficha": "https://brickset.com/sets/75874-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75874-1/17242.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007505/180447.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Official, Dark Blue Torso, Medium Blue Legs, Red Cap",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007506/162658.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, Black Helmet, Chevrolet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007507/126852.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, White Helmet, Chevrolet",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75875",
   "anio": 2016,
   "nombre": "Ford F-150 Raptor & Ford Model A Hot Rod",
@@ -2202,9 +3216,32 @@
   "img_render": "img/75875.webp",
   "ficha": "https://brickset.com/sets/75875-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75875-1/15764.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007527/151793.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, Dark Blue Legs, White Helmet, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007528/151770.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Medium Blue Legs, Black Helmet, Ford",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007529/149995.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Mechanic, Dark Blue Torso, Medium Blue Legs, Welding Mask",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007530/151682.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Official, Blue Torso, Black Blue Legs, Dark Red Cap",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75876",
   "anio": 2016,
   "nombre": "Porsche 919 Hybrid & 917K Pit Lane",
@@ -2227,9 +3264,37 @@
   "img_render": "img/75876.webp",
   "ficha": "https://brickset.com/sets/75876-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75876-1/13172.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007556/134875.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, White Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007557/134878.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Blue Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007558/106396.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Mechanic, White Torso, Light Bluish Grey Legs, Reddish Brown Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007559/134881.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Mechanic, White Torso, Light Bluish Grey Legs, White Cap",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007560/128914.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Orange Torso, Black Legs, Dark Blue Cap",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75899",
   "anio": 2015,
   "nombre": "LaFerrari",
@@ -2247,9 +3312,17 @@
   "img_render": "img/75899.webp",
   "ficha": "https://brickset.com/sets/75899-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75899-1/15765.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001378/111962.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, Black Helmet, Ferrari 3",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75908",
   "anio": 2015,
   "nombre": "Ferrari 458 Italia GT2",
@@ -2267,9 +3340,17 @@
   "img_render": "img/75908.webp",
   "ficha": "https://brickset.com/sets/75908-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75908-1/17277.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007502/111870.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, White Helmet, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75909",
   "anio": 2015,
   "nombre": "McLaren P1",
@@ -2287,9 +3368,17 @@
   "img_render": "img/75909.webp",
   "ficha": "https://brickset.com/sets/75909-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75909-1/17272.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001380/109128.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Flat Silver Helmet, McLaren",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75910",
   "anio": 2015,
   "nombre": "Porsche 918 Spyder",
@@ -2307,9 +3396,17 @@
   "img_render": "img/75910.webp",
   "ficha": "https://brickset.com/sets/75910-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75910-1/15780.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-001390/104697.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, Lime Legs, Black Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75911",
   "anio": 2015,
   "nombre": "McLaren Mercedes Pit Stop",
@@ -2327,9 +3424,27 @@
   "img_render": "img/75911.webp",
   "ficha": "https://brickset.com/sets/75911-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75911-1/17279.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007536/108044.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Pit Crew, White Torso, White Legs, White Cap, Female",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007537/106738.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Pit Crew, White Torso, White Legs, Red Cap, Male",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007538/108045.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Legs, Blue Helmet, McLaren",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75912",
   "anio": 2015,
   "nombre": "Porsche 911 GT Finish Line",
@@ -2352,9 +3467,32 @@
   "img_render": "img/75912.webp",
   "ficha": "https://brickset.com/sets/75912-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75912-1/15768.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007549/138385.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Blue Torso, Black Legs, Red Cap, Sunglasses",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007550/114579.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, Orange Legs, Blue Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007551/115082.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, White Torso, White Torso, Red Helmet, Porsche",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007552/106395.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Woman, Red Jacket, Black Legs, Reddish Brown Long Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  },
  {
+  "linea": "speed-champions",
   "id": "75913",
   "anio": 2015,
   "nombre": "F14 T & Scuderia Ferrari Truck",
@@ -2372,6 +3510,38 @@
   "img_render": "img/75913.webp",
   "ficha": "https://brickset.com/sets/75913-1",
   "foto": "https://cdn.rebrickable.com/media/thumbs/sets/75913-1/17270.jpg/1000x800p.jpg",
-  "foto_credito": "© Grupo LEGO, vía Rebrickable"
+  "foto_credito": "© Grupo LEGO, vía Rebrickable",
+  "fotos_extra": [
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007509/119370.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, Blue Helmet, Ferrari 1",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007510/141484.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Race Driver, Red Torso, Red Legs, Dark Pearl Helmet, Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007511/177020.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Crew Member Ferrari, Sunglasses",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007512/111738.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Crew Member Ferrari",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007513/120796.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Crew Member Ferrari, Beard",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   },
+   {
+    "url": "https://cdn.rebrickable.com/media/thumbs/sets/fig-007514/61922.jpg/1000x800p.jpg",
+    "texto": "Minifigura: Crew Member Ferrari, Dark Brown Hair",
+    "credito": "© Grupo LEGO, vía Rebrickable"
+   }
+  ]
  }
 ]

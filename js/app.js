@@ -13,7 +13,7 @@ const status=s=>{const[c,t]=s.st=='next'?['next',`Sale el ${day(s.rel)}`]:s.st==
 
 /* menú y pie */
 const link=(href,key,text,cls='')=>`<a href="${href}" class="${cls}"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
-document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in">${link('index.html','home','<img src="img/favicon.svg" width="30" height="30" alt="Inicio"><span class="brand">Catálogo de sets</span>','home')}${link('speed-champions.html','speed-champions','Speed Champions')}${link('technic.html','technic','Technic')}${link('inventario.html','inventario','Inventario')}</div></nav>`);
+document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in">${link('index.html','home','<img src="img/favicon.png" width="32" height="32" alt="Inicio"><span class="brand">Catálogo de sets</span>','home')}${link('speed-champions.html','speed-champions','Speed Champions')}${link('technic.html','technic','Technic')}${link('inventario.html','inventario','Inventario')}</div></nav>`);
 document.body.insertAdjacentHTML('beforeend',`<footer><div class="in">
 <p>Datos revisados el 28 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO.</p>
 <p>Las fotos de producto y de minifiguras son © del Grupo LEGO, vía Rebrickable y LEGO.com. Las imágenes marcadas «Render» son modelos 3D propios que evocan el auto; no son copias del set. Los enlaces de compra no nos dan comisión.</p>
@@ -53,6 +53,13 @@ dlg.addEventListener('close',()=>{if(!location.hash.startsWith('#set-'))return;i
 dlg.addEventListener('click',e=>{if(e.target==dlg||e.target.closest('.close'))return dlg.close();const b=e.target.closest('[data-k]');if(b){const t=dlg.querySelector('.slides');go(t,[...b.parentNode.children].indexOf(b),true)}});
 dlg.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();const t=dlg.querySelector('.slides');go(t,at(t)+d,true)});
 
+/* portada con varias imágenes: avanza sola; se puede deslizar o tocar los puntos */
+const shots=document.querySelector('.shots');
+if(shots?.querySelector('.dots')){const t=shots.querySelector('.slides');let held=false;
+shots.querySelectorAll('.dots button').forEach((b,k)=>b.onclick=()=>go(t,k,true));
+for(const[ev,v]of[['pointerenter',true],['pointerleave',false],['touchstart',true],['touchend',false]])shots.addEventListener(ev,()=>held=v,{passive:true});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!held&&!document.hidden&&!dlg.open)go(t,(at(t)+1)%t.children.length,true)},6000)}
+
 /* inicio */
 const home=()=>{const A=D.filter(s=>s.line=='speed-champions'),Y=A.map(s=>s.y),next=A.filter(s=>s.st=='next').sort((a,b)=>a.rel.localeCompare(b.rel)),last=A.filter(s=>s.st=='on'&&s.out).sort((a,b)=>a.out.localeCompare(b.out));
 const bg=c=>`cover-${c}`;
@@ -84,11 +91,8 @@ $('years').innerHTML=Y.map(y=>`<a href="#y${y}">${y}</a>`).join('');
 $('list').innerHTML=Y.map(y=>{const g=L.filter(s=>s.y==y);return`<section id="y${y}"><div class="yh"><h2>${y}</h2><p>${g.length} ${g.length==1?'set':'sets'}. ${NOTE[y]||''}</p></div><div class="grid">${g.map(card).join('')}</div></section>`}).join('')||'<p id="none">Ningún set coincide. Prueba con otra marca o limpia los filtros.</p>'};
 const catalog=()=>{
 $('brand').innerHTML='<option value="">Todas las marcas</option><optgroup label="Categorías">'+Object.keys(CAT).map(b=>`<option>${b}</option>`).join('')+'</optgroup><optgroup label="Marcas">'+BR.map(b=>`<option>${b}</option>`).join('')+'</optgroup>';
-/* solo un desplegable abierto a la vez: filtros o años */
-const panel=id=>{for(const[p,b]of[['panel','ftoggle'],['years','ytoggle']]){$(p).hidden=p!=id;$(b).setAttribute('aria-expanded',p==id)}};
-$('ftoggle').onclick=()=>panel($('panel').hidden&&'panel');
-$('ytoggle').onclick=()=>panel($('years').hidden&&'years');
-$('years').onclick=e=>{if(e.target.closest('a'))panel()};
+const panel=open=>{$('panel').hidden=!open;$('ftoggle').setAttribute('aria-expanded',!!open)};
+$('ftoggle').onclick=()=>panel($('panel').hidden);
 document.addEventListener('click',e=>{if(e.target.isConnected&&!$('bar').contains(e.target))panel()});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!dlg.open)panel()});
 /* al filtrar desde abajo, volver al inicio de la lista */

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo Speed Champions</title>
+<meta name="description" content="Todos los sets LEGO Speed Champions desde 2015, por año.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600&family=Saira+Condensed:wght@700;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head><body data-page="speed-champions">
+<header class="cover cover-speed"><div class="in"><p class="kicker">Línea</p><h1>Speed Champions</h1><p>Todos los sets desde 2015, incluidos los que llegan en 2027.</p></div></header>
+<div id="bar"><div class="in">
+<div class="row"><input id="q" type="search" placeholder="Buscar auto o número" aria-label="Buscar auto o número"><button id="ftoggle" aria-expanded="false" aria-controls="panel">Filtros</button><button id="order"></button></div>
+<div id="panel" hidden><div class="row" id="state" role="group" aria-label="Estado"></div><div class="row"><select id="brand" aria-label="Marca o categoría"></select><button id="clear">Limpiar filtros</button></div></div>
+<div class="row nowrap"><span id="count" aria-live="polite"></span><nav id="years" aria-label="Años"></nav></div>
+</div></div>
+<main class="in" id="list"></main>
+<script src="js/app.js"></script>
+</body></html>

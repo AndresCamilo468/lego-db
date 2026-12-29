@@ -9,9 +9,9 @@ let D=[];
 const nowY=n.getFullYear();
 /* coleccion: "comprado", "deseado" o null. El estado de venta se calcula con las fechas */
 const load=j=>D=j.map(x=>{const out=x.retiro||'',rel=x.lanzamiento||'';
-const st=rel&&rel>now?'next':out?(out>=now.slice(0,7)?'on':'off'):x.anio>nowY?'next':rel?'on':x.detalles.includes('Promocional')?'off':'?';
+const st=rel&&rel>now?'next':out?(out>=now.slice(0,7)?'on':'off'):x.anio>nowY?'next':rel&&x.anio>=nowY-1?'on':x.detalles.includes('Promocional')?'off':'?';
 return{y:x.anio,id:x.numero,name:x.nombre,pc:x.piezas,usd:x.precio_usd,out,rel,st,desc:x.descripcion,tags:x.detalles,photos:x.fotos,render:!!x.render,own:x.coleccion=='comprado',want:x.coleccion=='deseado',line:x.linea}});
-const LINES={'speed-champions':'Speed Champions',technic:'Technic',dc:'DC Super Heroes',brickheadz:'BrickHeadz',duplo:'Duplo',juniors:'Juniors',art:'Art','brick-sketches':'Brick Sketches','lego-movie':'The LEGO Movie',dimensions:'Dimensions',games:'Juegos','super-hero-girls':'DC Super Hero Girls'};
+const LINES={'speed-champions':'Speed Champions',technic:'Technic',disney:'Disney',dc:'DC Super Heroes',brickheadz:'BrickHeadz',duplo:'Duplo',juniors:'Juniors',art:'Art','brick-sketches':'Brick Sketches','lego-movie':'The LEGO Movie',dimensions:'Dimensions',games:'Juegos','super-hero-girls':'DC Super Hero Girls'};
 /* pestañas: todos, una línea, una categoría (data-cat) o una colección por línea */
 const CATEGORY=document.body.dataset.cat,MIXED=PAGE=='todos'||!!CATEGORY;
 const NA='Sin información';
@@ -19,7 +19,7 @@ const statusText=s=>s.st=='?'?['na',`Estado: ${NA.toLowerCase()}`]:s.st=='next'?
 const status=s=>{const[c,t]=statusText(s);return`<b class="status ${c}">${t}</b>`};
 
 /* menú y pie */
-const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic']]],['Categoría',[['batman','Batman']]],['inventario','Comprados'],['deseados','Deseados']];
+const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic'],['disney','Disney']]],['Categoría',[['batman','Batman']]],['inventario','Comprados'],['deseados','Deseados']];
 const link=([key,text])=>`<a href="${key}.html"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
 const here=NAV.flatMap(([a,b])=>Array.isArray(b)?b:[[a,b]]).find(([k])=>k==PAGE)?.[1]||'';
 document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in"><a class="home" href="index.html"><img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span></a><span class="here">${here}</span><button id="mtoggle" aria-expanded="false" aria-controls="mlist" aria-label="Abrir menú"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
@@ -29,9 +29,9 @@ $('mtoggle').onclick=()=>menu($('mlist').hidden);
 document.addEventListener('click',e=>{if(!$('menu').contains(e.target))menu()});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('mlist').hidden){menu();$('mtoggle').focus()}});
 document.body.insertAdjacentHTML('beforeend',`<footer><div class="in">
-<p>Datos revisados el 28 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO.</p>
-<p>Las fotos de producto y de minifiguras son © del Grupo LEGO, vía Rebrickable y LEGO.com. Las imágenes marcadas «Render» son modelos 3D propios que evocan el auto; no son copias del set. Los enlaces de compra no nos dan comisión. Los sets fuera de Speed Champions vienen de Rebrickable, que no trae precios ni fechas.</p>
-<p>Fuentes: <a href="https://en.wikipedia.org/wiki/Lego_Speed_Champions">Wikipedia</a>, <a href="https://www.brickinvesting.com/lego-theme/speed-champions/all">BrickInvesting</a>, <a href="https://www.brickfanatics.com/us/lego-speed-champions">Brick Fanatics</a> y <a href="https://brickonomics.net/sets/retiring/speed-champions">Brickonomics</a>.</p>
+<p>Datos revisados el 29 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO.</p>
+<p>Las fotos de producto y de minifiguras son © del Grupo LEGO, vía Rebrickable y LEGO.com. Las imágenes marcadas «Render» son modelos 3D propios que evocan el auto; no son copias del set. Los enlaces de compra no nos dan comisión. Los sets fuera de Speed Champions vienen de Rebrickable; los precios y fechas de Technic y Disney, de BrickRanker.</p>
+<p>Fuentes: <a href="https://en.wikipedia.org/wiki/Lego_Speed_Champions">Wikipedia</a>, <a href="https://www.brickinvesting.com/lego-theme/speed-champions/all">BrickInvesting</a>, <a href="https://www.brickfanatics.com/us/lego-speed-champions">Brick Fanatics</a> <a href="https://brickonomics.net/sets/retiring/speed-champions">Brickonomics</a> y <a href="https://brickranker.com">BrickRanker</a>.</p>
 <p>Página de aficionados, sin relación con el Grupo LEGO. LEGO, Speed Champions y Technic son marcas del Grupo LEGO.</p></div></footer>`);
 
 /* imágenes: foto, caja, minifiguras y render (que también es el respaldo) */
@@ -93,7 +93,7 @@ return g.length?`<section><div class="yh"><h2>${name}</h2><p>${g.length} ${g.len
 
 /* catálogo */
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const KIND=['Fórmula 1','Cine y TV','Bolsita','Promocional','Moto','Camión','Construcción','Agricultura','Aire','Agua','Espacio','Monster Jam','Pull-Back'];
+const KIND=['Princesas','Frozen','Toy Story','Mickey y amigos','Cars','Winnie the Pooh','Piratas del Caribe','Príncipe de Persia','Duplo','Juniors','BrickHeadz','Fórmula 1','Cine y TV','Bolsita','Promocional','Moto','Camión','Construcción','Agricultura','Aire','Agua','Espacio','Monster Jam','Pull-Back'];
 const ST={on:'A la venta',next:'Próximos',off:'Descontinuados','?':'Sin información'};
 let S={q:'',b:'',line:'',st:'all',asc:false,own:false,want:false};
 const inPage=s=>PAGE=='todos'||(CATEGORY?s.tags.includes(CATEGORY):s.line==PAGE);

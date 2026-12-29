@@ -25,8 +25,9 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
 | `js/app.js`, `css/site.css` | Menú, pie, catálogo, carrusel y ficha; estilos y portadas (fondos SVG propios). Sin build |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
-| `img/hero.webp` | Fondo de la portada principal |
-| `img/favicon.svg`, `img/icono-180.png` | Ícono del sitio |
+| `img/portadas/` | Imágenes de portada (LEGO, Lucasfilm, DC) que entregó el dueño del repo |
+| `img/hero.webp` | Portada anterior; la página ya no la usa |
+| `img/favicon.png`, `img/icono-180.png` | Ícono del sitio |
 | `data/sets.json` | Los datos de los sets; `foto` apunta a miniaturas de `cdn.rebrickable.com` (URL tomadas de su `sets.csv.gz`), con su `foto_credito` |
 | `render/cars.py` | Modela y renderiza los autos con Blender (`bpy`) |
 | `render/hero.py` | Render de la portada |

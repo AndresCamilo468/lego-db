@@ -17,8 +17,15 @@ const statusText=s=>s.st=='?'?['na',`Estado: ${NA.toLowerCase()}`]:s.st=='next'?
 const status=s=>{const[c,t]=statusText(s);return`<b class="status ${c}">${t}</b>`};
 
 /* menú y pie */
-const link=(href,key,text,cls='')=>`<a href="${href}" class="${cls}"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
-document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in">${link('index.html','home','<img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span>','home')}${link('todos.html','todos','Todos')}${link('speed-champions.html','speed-champions','Speed<span class="long">&nbsp;Champions</span>')}${link('technic.html','technic','Technic')}${link('inventario.html','inventario','Inventario')}${link('deseados.html','deseados','Deseados')}</div></nav>`);
+const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic']]],['Categoría',[['batman','Batman']]],['inventario','Comprados'],['deseados','Deseados']];
+const link=([key,text])=>`<a href="${key}.html"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
+const here=NAV.flatMap(([a,b])=>Array.isArray(b)?b:[[a,b]]).find(([k])=>k==PAGE)?.[1]||'';
+document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in"><a class="home" href="index.html"><img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span></a><span class="here">${here}</span><button id="mtoggle" aria-expanded="false" aria-controls="mlist" aria-label="Abrir menú"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+<div id="mlist" hidden>${NAV.map(([a,b])=>Array.isArray(b)?`<p>${a}</p><div class="group" role="group" aria-label="${a}">${b.map(link).join('')}</div>`:link([a,b])).join('')}</div></div></nav>`);
+const menu=open=>{$('mlist').hidden=!open;$('mtoggle').setAttribute('aria-expanded',!!open);$('mtoggle').setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')};
+$('mtoggle').onclick=()=>menu($('mlist').hidden);
+document.addEventListener('click',e=>{if(!$('menu').contains(e.target))menu()});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('mlist').hidden){menu();$('mtoggle').focus()}});
 document.body.insertAdjacentHTML('beforeend',`<footer><div class="in">
 <p>Datos revisados el 28 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO.</p>
 <p>Las fotos de producto y de minifiguras son © del Grupo LEGO, vía Rebrickable y LEGO.com. Las imágenes marcadas «Render» son modelos 3D propios que evocan el auto; no son copias del set. Los enlaces de compra no nos dan comisión. Los sets de Technic vienen de Rebrickable, que no trae precios ni fechas.</p>
@@ -117,6 +124,6 @@ $('clear').onclick=()=>{S.st='all';S.own=S.want=false;S.q=$('q').value='';S.b=$(
 $('order').onclick=()=>{S.asc=!S.asc;redraw()};
 draw()};
 
-fetch('data/sets.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(j=>{load(j);PAGE=='home'?home():PAGE=='inventario'?collection('own','Todavía no tienes sets de'):PAGE=='deseados'?collection('want','Todavía no hay deseados en'):catalog();
+fetch('data/sets.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(j=>{load(j);PAGE=='home'?home():PAGE=='inventario'?collection('own','Todavía no tienes sets de'):PAGE=='deseados'?collection('want','Todavía no hay deseados en'):PAGE!='batman'&&catalog();
 route();if(/^#y\d/.test(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView()}).catch(e=>{console.error(e);($('list')||$('home')||$('inv')).innerHTML='<p id="none">No se pudieron cargar los sets. Recarga la página.</p>'});
 }

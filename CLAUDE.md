@@ -58,6 +58,8 @@ Se calcula con la fecha del visitante, así que cambia sola:
 
 Al 28 de diciembre de 2026: 29 a la venta, 12 por salir, 72 descontinuados.
 
+Precio (EE. UU.), lanzamiento y retiro de Technic, Disney y Minecraft vienen de BrickRanker (29 de diciembre de 2026); Speed Champions, de las fuentes de abajo. BrickInvesting prohíbe en su `robots.txt` el acceso a los bots de Anthropic: no usarlo.
+
 ## Fotos reales: lo que hay que resolver
 
 - En claude.ai no se podía: los artifacts bloquean imágenes de otros sitios. Fuera de ahí no existe ese bloqueo.

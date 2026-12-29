@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Todos los sets</title>
+<meta name="description" content="Todos los sets del catálogo, de todas las líneas.">
+<link rel="icon" href="img/favicon.png?v=2" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-180.png?v=2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600&family=Saira+Condensed:wght@700;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head><body data-page="todos">
+<header class="cover cover-all"><div class="in"><p class="kicker">Base de datos</p><h1>Todos los sets</h1><p>Todas las líneas en un solo lugar.</p></div></header>
+<div id="bar"><div class="in">
+<div class="bar-row"><button id="ftoggle" aria-expanded="false" aria-controls="panel" aria-label="Filtros"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M6 11h10M9 16h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><b id="fnum" hidden></b></button><nav id="years" aria-label="Años"></nav></div>
+<div id="panel" class="drop" hidden>
+<input id="q" type="search" placeholder="Número o nombre" aria-label="Buscar por número o nombre">
+<select id="line" aria-label="Línea"><option value="">Línea: todas</option><option value="speed-champions">Speed Champions</option><option value="technic">Technic</option></select>
+<select id="brand" aria-label="Categoría"></select>
+<p class="lbl" id="slabel">Estado</p>
+<div class="sub" id="state" role="group" aria-labelledby="slabel"></div>
+<button id="own" aria-pressed="false"></button>
+<button id="wish" aria-pressed="false"></button>
+<div class="foot"><span id="count" aria-live="polite"></span><button id="order"></button><button id="clear">Limpiar</button></div>
+</div>
+</div></div>
+<main class="in" id="list"></main>
+<script src="js/app.js"></script>
+</body></html>

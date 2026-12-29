@@ -23,7 +23,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `index.html` | Página principal |
 | `speed-champions.html`, `technic.html` | Una página por línea (Technic todavía sin sets) |
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
-| `data/technic.json` | Sets de Technic (de los CSV de Rebrickable); sin precio, retiro ni render |
+| `todos.html` | Todos los sets, con filtro por línea y categoría (`?d=Ferrari` abre una categoría) |
 | `deseados.html` | Sets con `"deseado": true`, por línea (marco azul) |
 | `js/app.js`, `css/site.css` | Menú, pie, catálogo, carrusel y ficha; estilos y portadas (fondos SVG propios). Sin build |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
@@ -36,11 +36,11 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `render/hero.py` | Render de la portada |
 | `render/conv.py` | Ajusta color y convierte los PNG a WebP en `img/` |
 
-`data/sets.json` es la única fuente de datos: la leen `js/app.js` y `render/cars.py`. `autos_render` lista uno o dos autos (`tipo`, `color`, `acento`). `lanzamiento` solo existe en los sets de 2027. Si `foto` tiene una URL, la tarjeta la muestra con `foto_credito`; si falta o falla, usa el render.
+`data/sets.json` es la única fuente de datos (todas las líneas): la leen `js/app.js` y `render/cars.py`. Cada set tiene: `numero` (único), `linea`, `nombre`, `anio`, `piezas`, `precio_usd`, `lanzamiento` (AAAA-MM-DD), `retiro` (AAAA-MM, previsto), `descripcion`, `fotos` (lista de `url`, `texto`, `credito`), `coleccion` (`"comprado"`, `"deseado"` o `null`), `detalles` (categorías y marcas, editables a mano) y, solo si tiene render, `render` (autos: `tipo`, `color`, `acento`). Lo que no se sabe va en `null` o lista vacía y la página muestra «Sin información». El estado de venta no se guarda: se calcula con las fechas.
 
 Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
 
-Cada set tiene `linea` (`speed-champions`; los de Technic están en `data/technic.json`) y `fotos_extra` (caja desde LEGO.com y minifiguras desde Rebrickable) para el carrusel, cuyo último paso es el render. La ficha de cada set (`#set-<numero>`) arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
+El último paso del carrusel es el render, si existe. La ficha de cada set (`#set-<numero>`) arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
 
 ## Lógica de estado
 
@@ -48,7 +48,8 @@ Se calcula con la fecha del visitante, así que cambia sola:
 
 - **Por salir:** la fecha de lanzamiento es futura.
 - **A la venta:** ya salió y el mes de retiro previsto no ha pasado.
-- **Descontinuado:** el mes de retiro ya pasó, o no hay fecha (75995, promocional).
+- **Descontinuado:** el mes de retiro ya pasó, o es promocional sin fecha (75995).
+- **Sin información:** no hay fechas (casi todo Technic).
 
 Al 28 de diciembre de 2026: 29 a la venta, 12 por salir, 72 descontinuados.
 

@@ -83,6 +83,11 @@ a{color:inherit}
 .set.wished .car{padding:8px;border-radius:16px}.sheet.wished .car{padding:11px;border-radius:18px;margin:6px}
 .wished .slides{background:#fff;border-radius:8px}
 .wanted{font-style:normal;display:inline-block;align-self:flex-start;margin-top:6px;padding:1px 9px;border-radius:20px;background:var(--blue);color:#fff;font-size:13px;font-weight:600}
+.cover-all{background:radial-gradient(circle at 82% 20%,#ffd32a55,transparent 45%),linear-gradient(135deg,#3b0510,#a30d27 60%,#d3121f)}
+.na{color:var(--soft);font-style:italic;font-weight:400}
+.status.na{color:var(--soft);font-weight:400}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags a{display:grid;place-items:center;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:22px;text-decoration:none}
 .cover-wish{background:radial-gradient(circle at 80% 20%,#8cc4ff66,transparent 45%),linear-gradient(135deg,#04162f,#0b3f8c 60%,#1668dc)}
 .mine{font-style:normal;display:inline-block;align-self:flex-start;margin-top:6px;padding:1px 9px;border-radius:20px;background:linear-gradient(135deg,#f7e08a,#c9961a);color:#2a1d00;font-size:13px;font-weight:600}
 .cover-inv{background:radial-gradient(circle at 80% 20%,#f7e08a55,transparent 45%),linear-gradient(135deg,#3b2a05,#8a6510 60%,#c9961a)}

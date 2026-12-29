@@ -10,12 +10,12 @@ const nowY=n.getFullYear();
 const load=j=>D=j.map(x=>{const out=x.retiro_previsto||'',rel=x.lanzamiento||'';
 /* Technic no trae fechas de retiro: solo se sabe si es de un año futuro */
 const st=x.linea=='technic'?(x.anio>nowY?'soon':'?'):rel&&rel>now?'next':out&&out>=now.slice(0,7)||rel?'on':'off';
-return{y:x.anio,id:x.id,name:x.nombre,pc:x.piezas,usd:x.precio_usd,out,rel,st,f1:!!x.autos_render?.some(c=>c.tipo=='f1'),render:!!x.autos_render?.length,own:!!x.comprado,foto:x.foto,credit:x.foto_credito,line:x.linea,extra:x.fotos_extra||[]}});
+return{y:x.anio,id:x.id,name:x.nombre,pc:x.piezas,usd:x.precio_usd,out,rel,st,f1:!!x.autos_render?.some(c=>c.tipo=='f1'),render:!!x.autos_render?.length,own:!!x.comprado,want:!!x.deseado&&!x.comprado,foto:x.foto,credit:x.foto_credito,line:x.linea,extra:x.fotos_extra||[]}});
 const status=s=>{if(s.st=='?')return'';if(s.st=='soon')return`<b class="status next">Sale en ${s.y}</b>`;const[c,t]=s.st=='next'?['next',`Sale el ${day(s.rel)}`]:s.st=='off'?['',`Descontinuado${s.out?' '+my(s.out):''}`]:s.out==now.slice(0,7)?['last','Último mes a la venta']:['on',`A la venta${s.out?', hasta '+my(s.out):''}`];return`<b class="status ${c}">${t}</b>`};
 
 /* menú y pie */
 const link=(href,key,text,cls='')=>`<a href="${href}" class="${cls}"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
-document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in">${link('index.html','home','<img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span>','home')}${link('speed-champions.html','speed-champions','Speed Champions')}${link('technic.html','technic','Technic')}${link('inventario.html','inventario','Inventario')}</div></nav>`);
+document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in">${link('index.html','home','<img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span>','home')}${link('speed-champions.html','speed-champions','Speed<span class="long">&nbsp;Champions</span>')}${link('technic.html','technic','Technic')}${link('inventario.html','inventario','Inventario')}${link('deseados.html','deseados','Deseados')}</div></nav>`);
 document.body.insertAdjacentHTML('beforeend',`<footer><div class="in">
 <p>Datos revisados el 28 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO.</p>
 <p>Las fotos de producto y de minifiguras son © del Grupo LEGO, vía Rebrickable y LEGO.com. Las imágenes marcadas «Render» son modelos 3D propios que evocan el auto; no son copias del set. Los enlaces de compra no nos dan comisión. Los sets de Technic vienen de Rebrickable, sin precios ni fechas de retiro.</p>
@@ -40,14 +40,16 @@ const box=i.parentNode;if(box.parentNode.children.length==1){i.dataset.own='';i.
 document.addEventListener('pointermove',e=>{const t=e.pointerType=='mouse'&&e.target.closest?.('.set .slides');if(!t)return;const r=t.getBoundingClientRect(),k=Math.min(t.children.length-1,Math.max(0,Math.floor((e.clientX-r.left)/r.width*t.children.length)));if(at(t)!=k)go(t,k)});
 document.addEventListener('pointerout',e=>{const t=e.pointerType=='mouse'&&e.target.closest?.('.set .slides');if(t&&!t.contains(e.relatedTarget))go(t,0)});
 
-const card=s=>{const L=images(s),href=`#set-${s.id}`;return`<article class="set${s.own?' owned':''}"><div class="car"><div class="slides">${L.map(i=>slide(s,i,'a',`href="${href}" tabindex="-1"`)).join('')}</div><div class="dots" aria-hidden="true"${L.length<2?' hidden':''}>${L.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div></div><a href="${href}"><h3>${esc(s.name)}</h3></a><span>${s.id}${s.pc?` · ${s.pc} piezas`:''}${s.usd!=null?' · '+money(s.usd):''}</span>${status(s)}${s.own?'<em class="mine">✓ Lo tengo</em>':''}</article>`};
+const mark=s=>s.own?' owned':s.want?' wished':'';
+const badge=s=>s.own?'<em class="mine">✓ Lo tengo</em>':s.want?'<em class="wanted">♡ Lo quiero</em>':'';
+const card=s=>{const L=images(s),href=`#set-${s.id}`;return`<article class="set${mark(s)}"><div class="car"><div class="slides">${L.map(i=>slide(s,i,'a',`href="${href}" tabindex="-1"`)).join('')}</div><div class="dots" aria-hidden="true"${L.length<2?' hidden':''}>${L.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div></div><a href="${href}"><h3>${esc(s.name)}</h3></a><span>${s.id}${s.pc?` · ${s.pc} piezas`:''}${s.usd!=null?' · '+money(s.usd):''}</span>${status(s)}${badge(s)}</article>`};
 
 /* ficha grande */
 const shops=s=>{const old=s.line=='technic'?s.y<nowY-1:s.st=='off'||s.id<'4';return[['lego-us','LEGO Estados Unidos',old?`https://www.lego.com/en-us/search?q=${s.id}`:`https://www.lego.com/en-us/product/${s.id}`],['lego-co','LEGO Colombia',`https://tiendalego.com.co/search?q=${s.id}`],['amazon','Amazon',`https://www.amazon.com/s?k=LEGO+${s.id}`]]};
 const describe=s=>{const figs=s.extra.filter(e=>e.texto.startsWith('Minifigura')).length;return`Set ${s.id} de la línea ${s.line=='technic'?'Technic':'Speed Champions'}, del año ${s.y}${s.pc?`, con ${s.pc} piezas`:''}${figs?` y ${figs==1?'una minifigura':figs+' minifiguras distintas'}`:''}. ${s.st=='?'?'':s.st=='next'||s.st=='soon'?'Todavía no ha salido a la venta.':s.st=='on'?'Está a la venta.':'Ya está descontinuado; búscalo en tiendas con inventario o de segunda mano.'}`};
 const sheet=s=>{const L=images(s),facts=[['Número',s.id],['Año',s.y],s.pc&&['Piezas',s.pc],s.usd!=null&&['Precio de lanzamiento',money(s.usd)],s.usd!=null&&['Precio por pieza',money(s.usd/s.pc)],s.rel&&['Lanzamiento',day(s.rel)],s.line!='technic'&&['Retiro previsto',s.out?my(s.out):'Sin fecha']].filter(Boolean);
-return`<button class="close" aria-label="Cerrar">✕</button><div class="sheet${s.own?' owned':''}"><div><div class="car"><div class="slides" tabindex="0">${L.map(i=>slide(s,i,'figure','')).join('')}</div></div><p class="caption">${esc(L[0].cap)}</p><div class="thumbs">${L.map((i,k)=>`<button data-k="${k}" aria-label="Imagen ${k+1}" aria-current="${!k}"><img src="${esc(i.src)}" alt="" loading="lazy"></button>`).join('')}</div></div>
-<div><h2 id="stitle">${esc(s.name)}</h2>${status(s)}${s.own?' <em class="mine">✓ Lo tengo</em>':''}<p>${describe(s)}</p><dl>${facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><h3>Comprar</h3><div class="buy">${shops(s).map(([i,n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="Comprar en ${n}" title="${n}"><img src="img/tiendas/${i}.png" alt="" width="64" height="64"></a>`).join('')}</div></div></div>`};
+return`<button class="close" aria-label="Cerrar">✕</button><div class="sheet${mark(s)}"><div><div class="car"><div class="slides" tabindex="0">${L.map(i=>slide(s,i,'figure','')).join('')}</div></div><p class="caption">${esc(L[0].cap)}</p><div class="thumbs">${L.map((i,k)=>`<button data-k="${k}" aria-label="Imagen ${k+1}" aria-current="${!k}"><img src="${esc(i.src)}" alt="" loading="lazy"></button>`).join('')}</div></div>
+<div><h2 id="stitle">${esc(s.name)}</h2>${status(s)} ${badge(s)}<p>${describe(s)}</p><dl>${facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><h3>Comprar</h3><div class="buy">${shops(s).map(([i,n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="Comprar en ${n}" title="${n}"><img src="img/tiendas/${i}.png" alt="" width="64" height="64"></a>`).join('')}</div></div></div>`};
 document.body.insertAdjacentHTML('beforeend','<dialog aria-labelledby="stitle"></dialog>');
 const dlg=document.querySelector('dialog');let pushed=false;
 const route=()=>{const s=D.find(x=>location.hash==`#set-${x.id}`);if(s){dlg.innerHTML=sheet(s);if(!dlg.open)dlg.showModal();dlg.scrollTop=0}else if(dlg.open){pushed=false;dlg.close()}};
@@ -74,29 +76,32 @@ ${last.length?`<h2 class="title">Se van pronto</h2><div class="grid">${last.slic
 
 /* inventario: lo comprado, por línea */
 const LINES={'speed-champions':'Speed Champions',technic:'Technic'};
-const inventory=()=>{$('inv').innerHTML=Object.entries(LINES).map(([k,name])=>{const g=D.filter(s=>s.own&&s.line==k),pc=g.reduce((a,s)=>a+s.pc,0);
-return`<section><div class="yh"><h2>${name}</h2><p>${g.length} ${g.length==1?'set':'sets'}${g.length?` · ${pc} piezas`:''}</p></div>${g.length?`<div class="grid">${g.map(card).join('')}</div>`:`<p>Todavía no tienes sets de ${name}.</p>`}</section>`}).join('')};
+const collection=(flag,empty)=>{$('inv').innerHTML=Object.entries(LINES).map(([k,name])=>{const g=D.filter(s=>s[flag]&&s.line==k),pc=g.reduce((a,s)=>a+(s.pc||0),0);
+return`<section><div class="yh"><h2>${name}</h2><p>${g.length} ${g.length==1?'set':'sets'}${g.length?` · ${pc} piezas`:''}</p></div>${g.length?`<div class="grid">${g.map(card).join('')}</div>`:`<p>${empty} ${name}.</p>`}</section>`}).join('')};
 
 /* catálogo */
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const CAT={'Fórmula 1':s=>s.id!='76898'&&s.f1,'Cine y TV':s=>/Furious|007|Movie|Future|McQueen/.test(s.name),'Bolsitas y promocionales':s=>/\((bol|prom)/.test(s.name)};
 const BR='Aston Martin,Audi,BMW,Bugatti,Cadillac,Chevrolet,Dodge,Ferrari,Ford,Honda,Jaguar,Koenigsegg,Lamborghini,Lotus,McLaren,Mercedes,MINI,Nissan,Pagani,Porsche,Toyota'.split(',');
 const hasBrand=(s,b)=>new RegExp('\\b'+b+'\\b',b=='MINI'?'':'i').test(s.name.replace('LaFerrari','Ferrari'));
-const ST={all:'Todos',on:'A la venta',next:'Por salir',off:'Descontinuados'};
-let S={q:'',b:'',st:'all',asc:false,own:false};
+const ST={on:'A la venta',next:'Próximos',off:'Descontinuados'};
+let S={q:'',b:'',st:'all',asc:false,own:false,want:false};
 const draw=()=>{const A=D.filter(s=>s.line==PAGE),q=norm(S.q).split(/\s+/).filter(Boolean);
-$('state').innerHTML=Object.entries(ST).map(([k,v])=>`<button data-s="${k}" aria-pressed="${k==S.st}">${v} ${k=='all'?A.length:A.filter(s=>s.st==k).length}</button>`).join('');
-const L=A.filter(s=>(!S.own||s.own)&&(S.st=='all'||s.st==S.st)&&(!S.b||(CAT[S.b]?CAT[S.b](s):hasBrand(s,S.b)))&&q.every(w=>norm(s.name+' '+s.id+' '+s.y).includes(w)));
+const inState=(s,k)=>s.st==k||(k=='next'&&s.st=='soon');
+/* Technic no tiene fechas de venta: allí solo se puede filtrar por próximos */
+$('state').innerHTML=Object.entries(ST).filter(([k])=>PAGE!='technic'||k=='next').map(([k,v])=>`<button data-s="${k}" aria-pressed="${k==S.st}">${v} ${A.filter(s=>inState(s,k)).length}</button>`).join('');
+const L=A.filter(s=>(!S.own||s.own)&&(!S.want||s.want)&&(S.st=='all'||inState(s,S.st))&&(!S.b||(CAT[S.b]?CAT[S.b](s):hasBrand(s,S.b)))&&q.every(w=>norm(s.name+' '+s.id+' '+s.y).includes(w)));
 const Y=[...new Set(L.map(s=>s.y))].sort((a,b)=>S.asc?a-b:b-a);
-const active=(S.st!='all')+!!S.b+S.own;$('own').textContent=`Comprados ${A.filter(s=>s.own).length}`;$('own').setAttribute('aria-pressed',S.own);$('ftoggle').textContent=active?`Filtros (${active})`:'Filtros';$('ftoggle').classList.toggle('on',!!active);$('clear').hidden=!active;
-$('order').textContent=S.asc?'↑':'↓';$('order').title=S.asc?'Más antiguos primero':'Más nuevos primero';$('order').setAttribute('aria-label',$('order').title);
+const active=(S.st!='all')+!!S.b+S.own+S.want+!!q.length;$('fnum').textContent=active;$('fnum').hidden=!active;$('ftoggle').classList.toggle('on',!!active);$('clear').disabled=!active;
+for(const[k,id,name]of[['own','own','Comprados'],['want','wish','Deseados']]){$(id).textContent=`${name} ${A.filter(s=>s[k]).length}`;$(id).setAttribute('aria-pressed',S[k])}
+$('order').textContent=S.asc?'↑ Antiguos':'↓ Nuevos';$('order').title=S.asc?'Más antiguos primero':'Más nuevos primero';$('order').setAttribute('aria-label',$('order').title);
 $('count').textContent=L.length==1?'1 set':L.length+' sets';
 $('years').innerHTML=Y.map(y=>`<a href="#y${y}">${y}</a>`).join('');
 $('list').innerHTML=Y.map(y=>{const g=L.filter(s=>s.y==y);return`<section id="y${y}"><div class="yh"><h2>${y}</h2><p>${g.length} ${g.length==1?'set':'sets'}. ${PAGE=='speed-champions'&&NOTE[y]||''}</p></div><div class="grid">${g.map(card).join('')}</div></section>`}).join('')||'<p id="none">Ningún set coincide. Prueba con otra marca o limpia los filtros.</p>'};
 const catalog=()=>{
-const tech=PAGE=='technic';$('state').hidden=tech;
+const tech=PAGE=='technic';
 const brands=BR.filter(b=>D.some(s=>s.line==PAGE&&hasBrand(s,b)));
-$('brand').innerHTML='<option value="">Todas las marcas</option>'+(tech?'':'<optgroup label="Categorías">'+Object.keys(CAT).map(b=>`<option>${b}</option>`).join('')+'</optgroup>')+'<optgroup label="Marcas">'+brands.map(b=>`<option>${b}</option>`).join('')+'</optgroup>';
+$('brand').innerHTML='<option value="">Categoría: todas</option>'+(tech?'':'<optgroup label="Categorías">'+Object.keys(CAT).map(b=>`<option>${b}</option>`).join('')+'</optgroup>')+'<optgroup label="Marcas">'+brands.map(b=>`<option>${b}</option>`).join('')+'</optgroup>';
 const panel=open=>{$('panel').hidden=!open;$('ftoggle').setAttribute('aria-expanded',!!open)};
 $('ftoggle').onclick=()=>panel($('panel').hidden);
 document.addEventListener('click',e=>{if(e.target.isConnected&&!$('bar').contains(e.target))panel()});
@@ -105,13 +110,14 @@ document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!dlg.open)panel()});
 const redraw=()=>{draw();const top=$('list').offsetTop-$('bar').offsetHeight;if(scrollY>top)scrollTo({top,behavior:'instant'})};
 $('q').oninput=e=>{S.q=e.target.value;redraw()};
 $('brand').onchange=e=>{S.b=e.target.value;redraw()};
-$('state').onclick=e=>{const b=e.target.closest('button');if(b){S.st=b.dataset.s;redraw()}};
+$('state').onclick=e=>{const b=e.target.closest('button');if(b){S.st=S.st==b.dataset.s?'all':b.dataset.s;redraw()}};
 $('own').onclick=()=>{S.own=!S.own;redraw()};
-$('clear').onclick=()=>{S.st='all';S.own=false;S.b=$('brand').value='';redraw()};
+$('wish').onclick=()=>{S.want=!S.want;redraw()};
+$('clear').onclick=()=>{S.st='all';S.own=S.want=false;S.q=$('q').value='';S.b=$('brand').value='';redraw()};
 $('order').onclick=()=>{S.asc=!S.asc;redraw()};
 draw()};
 
 const get=f=>fetch(f).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
-Promise.all(['data/sets.json','data/technic.json'].map(get)).then(j=>{load(j.flat());PAGE=='home'?home():PAGE=='inventario'?inventory():catalog();
+Promise.all(['data/sets.json','data/technic.json'].map(get)).then(j=>{load(j.flat());PAGE=='home'?home():PAGE=='inventario'?collection('own','Todavía no tienes sets de'):PAGE=='deseados'?collection('want','Todavía no hay deseados en'):catalog();
 route();if(/^#y\d/.test(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView()}).catch(e=>{console.error(e);($('list')||$('home')||$('inv')).innerHTML='<p id="none">No se pudieron cargar los sets. Recarga la página.</p>'});
 }

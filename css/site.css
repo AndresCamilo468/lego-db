@@ -96,6 +96,12 @@ a{color:inherit}
 .set.famous .car{padding:8px;border-radius:16px}.sheet.famous .car{padding:11px;border-radius:18px;margin:6px}
 .famous .slides{background:#fff;border-radius:8px}
 .set.famous .line-tag{bottom:13px;left:13px}.set.famous .line-tag~.dots{top:13px;right:13px}
+.set.owned.famous .car,.sheet.owned.famous .car{background:linear-gradient(135deg,#fff0a8,#d9a414 30%,#ffe372 55%,#b07d0c 80%,#f3cd4d);box-shadow:0 0 0 2px #8a6508,0 0 20px 2px #e0ad1fb0}
+.set.wished.famous .car,.sheet.wished.famous .car{background:linear-gradient(135deg,#a9d4ff,#1668dc 30%,#6fb4ff 55%,#0b4699 80%,#4a9bf5);box-shadow:0 0 0 2px #093a80,0 0 20px 2px #2f86f0b0}
+.set.owned.famous .car,.set.wished.famous .car{padding:11px}.sheet.owned.famous .car,.sheet.wished.famous .car{padding:15px}
+.owned.famous .slides,.wished.famous .slides{box-shadow:0 0 0 4px #d3121f,0 0 0 5px #6e0610}
+.set.owned.famous .line-tag,.set.wished.famous .line-tag{bottom:16px;left:16px}
+.set.owned.famous .line-tag~.dots,.set.wished.famous .line-tag~.dots{top:16px;right:16px}
 .star{font-style:normal;display:inline-block;align-self:flex-start;margin-top:6px;padding:1px 9px;border-radius:20px;background:var(--red);color:#fff;font-size:13px;font-weight:600}
 .cover-fame{background:radial-gradient(circle at 80% 20%,#ffb3b366,transparent 45%),linear-gradient(135deg,#2b0307,#8a0712 60%,#d3121f)}
 .wanted{font-style:normal;display:inline-block;align-self:flex-start;margin-top:6px;padding:1px 9px;border-radius:20px;background:var(--blue);color:#fff;font-size:13px;font-weight:600}

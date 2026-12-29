@@ -87,6 +87,11 @@ a{color:inherit}
 .set.wished .car,.sheet.wished .car{background:linear-gradient(135deg,#a9d4ff,#1668dc 30%,#6fb4ff 55%,#0b4699 80%,#4a9bf5);box-shadow:0 0 0 2px #093a80,0 0 20px 2px #2f86f0b0;margin:4px}
 .set.wished .car{padding:8px;border-radius:16px}.sheet.wished .car{padding:11px;border-radius:18px;margin:6px}
 .wished .slides{background:#fff;border-radius:8px}
+.car{position:relative}
+.line-tag{position:absolute;bottom:6px;left:6px;max-width:calc(100% - 12px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:1px 8px;border-radius:6px;background:var(--red);color:#fff;font-style:normal;font-size:11px;font-weight:600;pointer-events:none;z-index:1}
+.set.owned .line-tag,.set.wished .line-tag{bottom:13px;left:13px}
+.line-tag~.dots{top:6px;bottom:auto;left:auto;right:6px;translate:none;transform:none}
+.set.owned .line-tag~.dots,.set.wished .line-tag~.dots{top:13px;right:13px}
 .wanted{font-style:normal;display:inline-block;align-self:flex-start;margin-top:6px;padding:1px 9px;border-radius:20px;background:var(--blue);color:#fff;font-size:13px;font-weight:600}
 .cover-all{background:radial-gradient(circle at 82% 20%,#ffd32a55,transparent 45%),linear-gradient(135deg,#3b0510,#a30d27 60%,#d3121f)}
 .na{color:var(--soft);font-style:italic;font-weight:400}

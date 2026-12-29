@@ -20,20 +20,22 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 | Ruta | Qué es |
 |---|---|
-| `index.html` | La página: HTML, CSS y JS. Sin dependencias, salvo Google Fonts (Saira) |
+| `index.html` | Página principal |
+| `speed-champions.html`, `technic.html` | Una página por línea (Technic todavía sin sets) |
+| `js/app.js`, `css/site.css` | Menú, pie, catálogo, carrusel y ficha; estilos y portadas (fondos SVG propios). Sin build |
 | `img/<numero>.webp` | Render de cada set, 512×328 |
-| `img/hero.webp` | Respaldo de la portada; la portada es la foto del set 77280 |
+| `img/hero.webp` | Fondo de la portada principal |
 | `img/favicon.svg`, `img/icono-180.png` | Ícono del sitio |
 | `data/sets.json` | Los datos de los sets; `foto` apunta a miniaturas de `cdn.rebrickable.com` (URL tomadas de su `sets.csv.gz`), con su `foto_credito` |
 | `render/cars.py` | Modela y renderiza los autos con Blender (`bpy`) |
 | `render/hero.py` | Render de la portada |
 | `render/conv.py` | Ajusta color y convierte los PNG a WebP en `img/` |
 
-`data/sets.json` es la única fuente de datos: la leen `index.html` y `render/cars.py`. `autos_render` lista uno o dos autos (`tipo`, `color`, `acento`). `lanzamiento` solo existe en los sets de 2027. Si `foto` tiene una URL, la tarjeta la muestra con `foto_credito`; si falta o falla, usa el render.
+`data/sets.json` es la única fuente de datos: la leen `js/app.js` y `render/cars.py`. `autos_render` lista uno o dos autos (`tipo`, `color`, `acento`). `lanzamiento` solo existe en los sets de 2027. Si `foto` tiene una URL, la tarjeta la muestra con `foto_credito`; si falta o falla, usa el render.
 
 Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
 
-Cada set tiene `linea` (`speed-champions`; `technic` está en `LINES` pero sin sets) y `fotos_extra` (caja desde LEGO.com y minifiguras desde Rebrickable) para el carrusel, cuyo último paso es el render. «Comprar» arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
+Cada set tiene `linea` (`speed-champions`; `technic` aún sin sets) y `fotos_extra` (caja desde LEGO.com y minifiguras desde Rebrickable) para el carrusel, cuyo último paso es el render. La ficha de cada set (`#set-<numero>`) arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
 
 ## Lógica de estado
 

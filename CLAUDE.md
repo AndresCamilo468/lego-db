@@ -39,7 +39,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 `data/sets.json` es la única fuente de datos (todas las líneas): la leen `js/app.js` y `render/cars.py`. Cada set tiene: `numero` (único), `linea`, `nombre`, `anio`, `piezas`, `precio_usd`, `lanzamiento` (AAAA-MM-DD), `retiro` (AAAA-MM, previsto), `descripcion`, `fotos` (lista de `url`, `texto`, `credito`), `coleccion` (`"comprado"`, `"deseado"` o `null`), `detalles` (categorías y marcas, editables a mano) y, solo si tiene render, `render` (autos: `tipo`, `color`, `acento`). Lo que no se sabe va en `null` o lista vacía y la página muestra «Sin información». El estado de venta no se guarda: se calcula con las fechas.
 
-Las pestañas son subconjuntos de esa base y se actualizan solas al agregar sets: **Todos** (por año, con etiqueta de línea), **línea** (por año), **categoría** (`data-cat` en el `<body>`; por año, con etiqueta de línea), **Comprados** y **Deseados** (por línea). Una línea nueva necesita su nombre en `LINES` de `js/app.js`; no lleva pestaña propia salvo que se pida.
+Las pestañas son subconjuntos de esa base y se actualizan solas al agregar sets: **Todos** (por año, con etiqueta de línea), **línea** (por año), **categoría** (`data-cat` en el `<body>`; por año, con etiqueta de línea), **Comprados** y **Deseados** (por línea, con etiqueta de año). Una línea nueva necesita su nombre en `LINES` de `js/app.js`; no lleva pestaña propia salvo que se pida.
 
 Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
 

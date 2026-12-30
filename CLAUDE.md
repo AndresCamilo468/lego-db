@@ -46,7 +46,7 @@ Las pestañas son subconjuntos de esa base y se actualizan solas al agregar sets
 
 Como la página usa `fetch`, no funciona abriendo el archivo directamente. Para verla en local: `python -m http.server`.
 
-El último paso del carrusel es el render, si existe. La ficha de cada set (`#set-<numero>`) arma enlaces a LEGO US, `tiendalego.com.co` y Amazon; no se han probado uno por uno.
+El último paso del carrusel es el render, si existe. La ficha de cada set (`#set-<numero>`) arma enlaces a LEGO US, `tiendalego.com.co`, Amazon y Mercado Libre Colombia; no se han probado uno por uno.
 
 ## Lógica de estado
 

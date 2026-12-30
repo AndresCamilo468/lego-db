@@ -194,3 +194,7 @@ footer{margin-top:40px;background:#1b1717;color:#f6f1ee;padding-block:28px;font-
 .mini>span{font-size:13px;color:var(--soft)}
 .mini .slides>span{flex:0 0 100%;position:relative}
 .mini .slides .tag{display:none}
+
+/* portadas de Architecture e Icons */
+.cover-architecture,.lines .cover-architecture{background-image:linear-gradient(transparent 40%,#000a),repeating-linear-gradient(90deg,#ffffff14 0 2px,transparent 2px 44px),linear-gradient(135deg,#0f1c2b,#2f4a66 60%,#6f8aa5)}
+.cover-icons,.lines .cover-icons{background-image:linear-gradient(transparent 40%,#000a),radial-gradient(circle at 80% 20%,#ffd32a66,transparent 45%),linear-gradient(135deg,#111,#3a2b14 60%,#8a6a1f)}

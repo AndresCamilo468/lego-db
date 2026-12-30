@@ -56,9 +56,9 @@ document.addEventListener('pointerout',e=>{const t=e.pointerType=='mouse'&&e.tar
 /* famoso y además comprado o deseado: marco doble, con el dorado o azul por fuera */
 const mark=s=>(s.own?' owned':s.want?' wished':'')+(s.famous?' famous':'');
 const badge=s=>(s.own?'<em class="mine">✓ Lo tengo</em>':s.want?'<em class="wanted">♡ Lo quiero</em>':'')+(s.famous?' <em class="star">★ Famoso</em>':'');
-/* sobre la imagen: la línea en las pestañas mezcladas, el año en las que agrupan por línea */
-const tag=s=>MIXED?LINES[s.line]:['inventario','deseados','famosos'].includes(PAGE)?s.y:'';
-const card=s=>{const L=images(s),href=`#set-${s.id}`;return`<article class="set${mark(s)}"><div class="car"><div class="slides">${L.map(i=>slide(s,i,'a',`href="${href}" tabindex="-1"`)).join('')}</div>${tag(s)?`<em class="line-tag">${tag(s)}</em>`:''}<div class="dots" aria-hidden="true"${L.length<2?' hidden':''}>${L.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div></div><a href="${href}"><h3>${esc(s.name)}</h3></a>${s.sub?`<i class="sublinea">${s.sub}</i>`:''}<span>${s.id} · ${s.pc?s.pc+' piezas':'piezas: sin información'} · ${s.usd!=null?money(s.usd):'precio: sin información'}</span>${status(s)}${badge(s)}</article>`};
+/* sobre la imagen: la línea en las pestañas mezcladas, el año en las que agrupan por línea y la sublínea en las de línea */
+const tag=s=>MIXED?LINES[s.line]:['inventario','deseados','famosos'].includes(PAGE)?s.y:LINES[PAGE]?s.sub:'';
+const card=s=>{const L=images(s),href=`#set-${s.id}`;return`<article class="set${mark(s)}"><div class="car"><div class="slides">${L.map(i=>slide(s,i,'a',`href="${href}" tabindex="-1"`)).join('')}</div>${tag(s)?`<em class="line-tag">${tag(s)}</em>`:''}<div class="dots" aria-hidden="true"${L.length<2?' hidden':''}>${L.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div></div><a href="${href}"><h3>${esc(s.name)}</h3></a>${s.sub&&!LINES[PAGE]?`<i class="sublinea">${s.sub}</i>`:''}<span>${s.id} · ${s.pc?s.pc+' piezas':'piezas: sin información'} · ${s.usd!=null?money(s.usd):'precio: sin información'}</span>${status(s)}${badge(s)}</article>`};
 
 /* ficha grande */
 const shops=s=>{const old=s.st=='off'||s.id<'4'||s.st=='?'&&s.y<nowY-1;return[['lego-us','LEGO Estados Unidos',old?`https://www.lego.com/en-us/search?q=${s.id}`:`https://www.lego.com/en-us/product/${s.id}`],['lego-co','LEGO Colombia',`https://tiendalego.com.co/search?q=${s.id}`],['amazon','Amazon',`https://www.amazon.com/s?k=LEGO+${s.id}`]]};
@@ -101,23 +101,26 @@ return g.length?`<section><div class="yh"><h2>${name}</h2><p>${g.length} ${g.len
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const KIND=['Princesas','Frozen','Toy Story','Mickey y amigos','Cars','Winnie the Pooh','Piratas del Caribe','Príncipe de Persia','Duplo','Juniors','BrickHeadz','Cine y TV','Bolsita','Promocional','Monster Jam','Pull-Back'];
 const ST={on:'A la venta',next:'Próximos',off:'Descontinuados','?':'Sin información'};
-let S={q:'',b:'',line:'',st:'all',asc:false,own:false,want:false};
+let S={q:'',b:'',sub:'',line:'',st:'all',asc:false,own:false,want:false};
 const inPage=s=>PAGE=='todos'||(CATEGORY?s.tags.includes(CATEGORY):s.line==PAGE);
 const draw=()=>{const A=D.filter(s=>inPage(s)&&(!S.line||s.line==S.line)),q=norm(S.q).split(/\s+/).filter(Boolean);
 $('state').innerHTML=Object.entries(ST).map(([k,v])=>[k,v,A.filter(s=>s.st==k).length]).filter(([k,,n])=>n||k==S.st).map(([k,v,n])=>`<button data-s="${k}" aria-pressed="${k==S.st}">${v} ${n}</button>`).join('');
-const L=A.filter(s=>(!S.own||s.own)&&(!S.want||s.want)&&(S.st=='all'||s.st==S.st)&&(!S.b||s.sub==S.b||s.tags.includes(S.b))&&q.every(w=>norm([s.name,s.id,s.y,s.sub,...s.tags].join(' ')).includes(w)));
+const L=A.filter(s=>(!S.own||s.own)&&(!S.want||s.want)&&(S.st=='all'||s.st==S.st)&&(!S.b||s.tags.includes(S.b))&&(!S.sub||s.sub==S.sub)&&q.every(w=>norm([s.name,s.id,s.y,s.sub,...s.tags].join(' ')).includes(w)));
+$('subs').innerHTML=SUB.map(v=>[v,A.filter(s=>s.sub==v).length]).filter(([v,n])=>n||v==S.sub).map(([v,n])=>`<button data-u="${v}" aria-pressed="${v==S.sub}">${v} ${n}</button>`).join('');
+/* cada grupo cerrado muestra lo que tiene elegido */
+[S.st=='all'?'':ST[S.st],[S.own&&'Comprados',S.want&&'Deseados'].filter(Boolean).join(', '),S.sub].forEach((t,k)=>document.querySelectorAll('#panel summary b')[k].textContent=t);
 const Y=[...new Set(L.map(s=>s.y))].sort((a,b)=>S.asc?a-b:b-a);
-const active=(S.st!='all')+!!S.b+!!S.line+S.own+S.want+!!q.length;$('fnum').textContent=active;$('fnum').hidden=!active;$('ftoggle').classList.toggle('on',!!active);$('clear').disabled=!active;
+const active=(S.st!='all')+!!S.b+!!S.line+!!S.sub+S.own+S.want+!!q.length;$('fnum').textContent=active;$('fnum').hidden=!active;$('ftoggle').classList.toggle('on',!!active);$('clear').disabled=!active;
 for(const[k,id,name]of[['own','own','Comprados'],['want','wish','Deseados']]){$(id).textContent=`${name} ${A.filter(s=>s[k]).length}`;$(id).setAttribute('aria-pressed',S[k])}
 $('order').textContent=S.asc?'↑ Antiguos':'↓ Nuevos';$('order').title=S.asc?'Más antiguos primero':'Más nuevos primero';$('order').setAttribute('aria-label',$('order').title);
 $('count').textContent=L.length==1?'1 set':L.length+' sets';
 $('years').innerHTML=Y.map(y=>`<a href="#y${y}">${y}</a>`).join('');
 $('list').innerHTML=Y.map(y=>{const g=L.filter(s=>s.y==y).sort(bySub);return`<section id="y${y}"><div class="yh"><h2>${y}</h2><p>${g.length} ${g.length==1?'set':'sets'}. ${PAGE=='speed-champions'&&NOTE[y]||''}</p></div><div class="grid">${g.map(card).join('')}</div></section>`}).join('')||'<p id="none">Ningún set coincide. Prueba con otra categoría o limpia los filtros.</p>'};
 const catalog=()=>{
-const tags=[...new Set(D.filter(inPage).flatMap(s=>s.tags))],subs=SUB.filter(t=>D.some(s=>inPage(s)&&s.sub==t));
+const tags=[...new Set(D.filter(inPage).flatMap(s=>s.tags))];
 const group=(label,list)=>list.length?`<optgroup label="${label}">${list.map(t=>`<option>${t}</option>`).join('')}</optgroup>`:'';
-$('brand').innerHTML='<option value="">Categoría: todas</option>'+group('Tema',['Batman'].filter(t=>t!=CATEGORY&&tags.includes(t)))+group('Sublínea',subs)+group('Más',KIND.filter(t=>tags.includes(t)))+group('Marca',tags.filter(t=>!KIND.includes(t)&&t!=CATEGORY&&t!='Batman').sort((a,b)=>a.localeCompare(b)));
-const d=new URLSearchParams(location.search).get('d');if(tags.includes(d)||subs.includes(d))S.b=$('brand').value=d;
+$('brand').innerHTML='<option value="">Categoría: todas</option>'+group('Tema',['Batman'].filter(t=>t!=CATEGORY&&tags.includes(t)))+group('Más',KIND.filter(t=>tags.includes(t)))+group('Marca',tags.filter(t=>!KIND.includes(t)&&t!=CATEGORY&&t!='Batman').sort((a,b)=>a.localeCompare(b)));
+const d=new URLSearchParams(location.search).get('d');if(tags.includes(d))S.b=$('brand').value=d;else if(SUB.includes(d))S.sub=d;
 if($('line')){$('line').innerHTML='<option value="">Línea: todas</option>'+Object.entries(LINES).filter(([k])=>D.some(s=>inPage(s)&&s.line==k)).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');}
 if($('line'))$('line').onchange=e=>{S.line=e.target.value;redraw()};
 const panel=open=>{$('panel').hidden=!open;$('ftoggle').setAttribute('aria-expanded',!!open)};
@@ -129,9 +132,10 @@ const redraw=()=>{draw();const top=$('list').offsetTop-$('bar').offsetHeight;if(
 $('q').oninput=e=>{S.q=e.target.value;redraw()};
 $('brand').onchange=e=>{S.b=e.target.value;redraw()};
 $('state').onclick=e=>{const b=e.target.closest('button');if(b){S.st=S.st==b.dataset.s?'all':b.dataset.s;redraw()}};
+$('subs').onclick=e=>{const b=e.target.closest('button');if(b){S.sub=S.sub==b.dataset.u?'':b.dataset.u;redraw()}};
 $('own').onclick=()=>{S.own=!S.own;redraw()};
 $('wish').onclick=()=>{S.want=!S.want;redraw()};
-$('clear').onclick=()=>{S.st='all';S.own=S.want=false;S.q=$('q').value='';S.b=$('brand').value='';S.line='';if($('line'))$('line').value='';redraw()};
+$('clear').onclick=()=>{S.st='all';S.own=S.want=false;S.q=$('q').value='';S.sub='';S.b=$('brand').value='';S.line='';if($('line'))$('line').value='';redraw()};
 $('order').onclick=()=>{S.asc=!S.asc;redraw()};
 draw()};
 

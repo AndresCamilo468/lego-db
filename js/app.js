@@ -11,7 +11,7 @@ const nowY=n.getFullYear();
 const load=j=>D=j.map(x=>{const out=x.retiro||'',rel=x.lanzamiento||'';
 const st=rel&&rel>now?'next':out?(out>=now.slice(0,7)?'on':'off'):x.anio>nowY?'next':rel&&x.anio>=nowY-1?'on':x.promocional?'off':'?';
 return{y:x.anio,id:x.numero,name:x.nombre,pc:x.piezas,usd:x.precio_usd,out,rel,st,desc:x.descripcion,type:x.detalles.tipo,themes:x.detalles.tema,brands:x.detalles.marca,photos:x.fotos,render:!!x.render,famous:!!x.famoso,own:x.coleccion=='comprado',want:x.coleccion=='deseado',line:x.linea}});
-const LINES={'speed-champions':'Speed Champions',technic:'Technic',disney:'Disney',minecraft:'Minecraft',dc:'DC Super Heroes',brickheadz:'BrickHeadz',duplo:'Duplo',juniors:'Juniors',art:'Art','brick-sketches':'Brick Sketches','lego-movie':'The LEGO Movie',dimensions:'Dimensions',games:'Juegos','super-hero-girls':'DC Super Hero Girls'};
+const LINES={'speed-champions':'Speed Champions',technic:'Technic',disney:'Disney',minecraft:'Minecraft',architecture:'Architecture',icons:'Icons',dc:'DC Super Heroes',brickheadz:'BrickHeadz',duplo:'Duplo',juniors:'Juniors',art:'Art','brick-sketches':'Brick Sketches','lego-movie':'The LEGO Movie',dimensions:'Dimensions',games:'Juegos','super-hero-girls':'DC Super Hero Girls'};
 /* pestañas: todos, una línea, una categoría (data-cat) o una colección por línea */
 const CATEGORY=document.body.dataset.cat,MIXED=PAGE=='todos'||!!CATEGORY;
 const NA='Sin información';
@@ -22,7 +22,7 @@ const statusText=s=>s.st=='?'?['na',`Estado: ${NA.toLowerCase()}`]:s.st=='next'?
 const status=s=>{const[c,t]=statusText(s);return`<b class="status ${c}">${t}</b>`};
 
 /* menú y pie */
-const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic'],['disney','Disney'],['minecraft','Minecraft']]],['Categoría',[['batman','Batman']]],['Listas',[['inventario','Comprados'],['deseados','Deseados'],['famosos','Famosos']]]];
+const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic'],['disney','Disney'],['minecraft','Minecraft'],['architecture','Architecture'],['icons','Icons']]],['Categoría',[['batman','Batman']]],['Listas',[['inventario','Comprados'],['deseados','Deseados'],['famosos','Famosos']]]];
 const link=([key,text])=>`<a href="${key}.html"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
 const here=NAV.flatMap(([a,b])=>Array.isArray(b)?b:[[a,b]]).find(([k])=>k==PAGE)?.[1]||'';
 document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in"><a class="home" href="index.html"><img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span></a><span class="here">${here}</span><button id="mtoggle" aria-expanded="false" aria-controls="mlist" aria-label="Abrir menú"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
@@ -33,7 +33,7 @@ document.addEventListener('click',e=>{if(!$('menu').contains(e.target))menu()});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('mlist').hidden){menu();$('mtoggle').focus()}});
 document.body.insertAdjacentHTML('beforeend',`<footer><div class="in">
 <p>Datos revisados el 29 de diciembre de 2026. Precio de lanzamiento en Estados Unidos; en Colombia varía. Las fechas de retiro son las previstas por sitios especializados, no por LEGO.</p>
-<p>Las fotos de producto y de minifiguras son © del Grupo LEGO, vía Rebrickable y LEGO.com. Las imágenes marcadas «Render» son modelos 3D propios que evocan el auto; no son copias del set. Los enlaces de compra no nos dan comisión. Los sets fuera de Speed Champions vienen de Rebrickable; los precios y fechas de Technic, Disney y Minecraft, de BrickRanker.</p>
+<p>Las fotos de producto y de minifiguras son © del Grupo LEGO, vía Rebrickable y LEGO.com. Las imágenes marcadas «Render» son modelos 3D propios que evocan el auto; no son copias del set. Los enlaces de compra no nos dan comisión. Los sets fuera de Speed Champions vienen de Rebrickable; los precios y fechas de Technic, Disney, Minecraft, Architecture e Icons, de BrickRanker.</p>
 <p>Fuentes: <a href="https://en.wikipedia.org/wiki/Lego_Speed_Champions">Wikipedia</a>, <a href="https://www.brickinvesting.com/lego-theme/speed-champions/all">BrickInvesting</a>, <a href="https://www.brickfanatics.com/us/lego-speed-champions">Brick Fanatics</a> <a href="https://brickonomics.net/sets/retiring/speed-champions">Brickonomics</a> y <a href="https://brickranker.com">BrickRanker</a>.</p>
 <p>Página de aficionados, sin relación con el Grupo LEGO. LEGO, Speed Champions y Technic son marcas del Grupo LEGO.</p></div></footer>`);
 
@@ -100,7 +100,7 @@ const shelf=(title,list,href)=>list.length?`<section><div class="shelf"><h2 clas
 const home=()=>{const newest=flag=>D.filter(s=>s[flag]).sort((a,b)=>b.y-a.y||(b.rel||'').localeCompare(a.rel||''));
 const next=D.filter(s=>s.st=='next'&&s.rel).sort((a,b)=>a.rel.localeCompare(b.rel)),last=D.filter(s=>s.st=='on'&&s.out).sort((a,b)=>a.out.localeCompare(b.out));
 const line=([k,c,text])=>{const A=D.filter(s=>s.line==k);return`<a class="cover-${c}" href="${k}.html"><h2>${LINES[k]} →</h2><span>${A.length} ${text}, desde ${Math.min(...A.map(s=>s.y))}</span></a>`};
-$('home').innerHTML=`<div class="lines">${[['speed-champions','speed','sets de carros'],['technic','technic','sets'],['disney','disney','sets'],['minecraft','mc','sets']].map(line).join('')}</div>
+$('home').innerHTML=`<div class="lines">${[['speed-champions','speed','sets de carros'],['technic','technic','sets'],['disney','disney','sets'],['minecraft','mc','sets'],['architecture','architecture','sets'],['icons','icons','sets']].map(line).join('')}</div>
 ${shelf('★ Famosos',newest('famous'),'famosos.html')}${shelf('♡ Deseados',newest('want'),'deseados.html')}${shelf('✓ Comprados',newest('own'),'inventario.html')}
 <div class="stats">${[[D.length,'sets en el catálogo'],[D.filter(s=>s.st=='on').length,'a la venta'],[next.length,'con fecha de salida'],[new Set(D.map(s=>s.y)).size,'años de historia']].map(([a,b])=>`<div class="tile"><b>${a}</b>${b}</div>`).join('')}</div>
 ${shelf('Lo que viene',next)}${shelf('Se van pronto',last)}`};

@@ -26,6 +26,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `batman.html` | Categoría Batman: sets con `Batman` en `detalles.tema` |
 | `disney.html` | Línea Disney (temas Disney de Rebrickable) |
 | `minecraft.html` | Línea Minecraft |
+| `architecture.html`, `icons.html` | Líneas Architecture e Icons (Icons incluye los temas Icons, Creator Expert y Modular Buildings de Rebrickable; sin Botanicals ni Seasonal) |
 | `todos.html` | Todos los sets, con filtro por línea y categoría (`?d=Ferrari` abre una categoría) |
 | `famosos.html` | Sets con `"famoso": true` (selección a mano), por línea (marco rojo; doble si además es comprado o deseado, con dorado o azul por fuera) |
 | `deseados.html` | Sets con `"deseado": true`, por línea (marco azul) |
@@ -59,7 +60,7 @@ Se calcula con la fecha del visitante, así que cambia sola:
 
 Al 28 de diciembre de 2026: 29 a la venta, 12 por salir, 72 descontinuados.
 
-Precio (EE. UU.), lanzamiento y retiro de Technic, Disney y Minecraft vienen de BrickRanker (29 de diciembre de 2026); Speed Champions, de las fuentes de abajo. BrickInvesting prohíbe en su `robots.txt` el acceso a los bots de Anthropic: no usarlo.
+Precio (EE. UU.), lanzamiento y retiro de Technic, Disney, Minecraft, Architecture e Icons vienen de BrickRanker (29 de diciembre de 2026); Speed Champions, de las fuentes de abajo. BrickInvesting prohíbe en su `robots.txt` el acceso a los bots de Anthropic: no usarlo.
 
 ## Fotos reales: lo que hay que resolver
 

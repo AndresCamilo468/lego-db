@@ -22,7 +22,7 @@ const statusText=s=>s.st=='?'?['na',`Estado: ${NA.toLowerCase()}`]:s.st=='next'?
 const status=s=>{const[c,t]=statusText(s);return`<b class="status ${c}">${t}</b>`};
 
 /* menú y pie */
-const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic'],['disney','Disney'],['minecraft','Minecraft']]],['Categoría',[['batman','Batman']]],['inventario','Comprados'],['deseados','Deseados'],['famosos','Famosos']];
+const NAV=[['todos','Todos'],['Línea',[['speed-champions','Speed Champions'],['technic','Technic'],['disney','Disney'],['minecraft','Minecraft']]],['Categoría',[['batman','Batman']]],['Listas',[['inventario','Comprados'],['deseados','Deseados'],['famosos','Famosos']]]];
 const link=([key,text])=>`<a href="${key}.html"${PAGE==key?' aria-current="page"':''}>${text}</a>`;
 const here=NAV.flatMap(([a,b])=>Array.isArray(b)?b:[[a,b]]).find(([k])=>k==PAGE)?.[1]||'';
 document.body.insertAdjacentHTML('afterbegin',`<nav id="menu" aria-label="Menú"><div class="in"><a class="home" href="index.html"><img src="img/favicon.png?v=2" width="40" height="40" alt="Inicio"><span class="brand">Catálogo de sets</span></a><span class="here">${here}</span><button id="mtoggle" aria-expanded="false" aria-controls="mlist" aria-label="Abrir menú"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
@@ -88,13 +88,15 @@ for(const[ev,v]of[['pointerenter',true],['pointerleave',false],['touchstart',tru
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!held&&!document.hidden&&!dlg.open)go(t,(at(t)+1)%t.children.length,true)},6000)}
 
 /* inicio */
-const home=()=>{const A=D.filter(s=>s.line=='speed-champions'),Y=A.map(s=>s.y),next=A.filter(s=>s.st=='next').sort((a,b)=>a.rel.localeCompare(b.rel)),last=A.filter(s=>s.st=='on'&&s.out).sort((a,b)=>a.out.localeCompare(b.out));
-const bg=c=>`cover-${c}`;
-$('home').innerHTML=`<div class="lines"><a class="${bg('speed')}" href="speed-champions.html"><h2>Speed Champions →</h2><span>${A.length} sets de carros, desde ${Math.min(...Y)}</span></a><a class="${bg('technic')}" href="technic.html"><h2>Technic →</h2><span>${D.filter(s=>s.line=='technic').length} sets, desde ${Math.min(...D.filter(s=>s.line=='technic').map(s=>s.y))}</span></a></div>
-<div class="stats">${[[A.length,'sets en el catálogo'],[A.filter(s=>s.st=='on').length,'a la venta'],[next.length,'por salir'],[new Set(Y).size,'años de historia']].map(([a,b])=>`<div class="tile"><b>${a}</b>${b}</div>`).join('')}</div>
-${next.length?`<h2 class="title">Lo que viene</h2><div class="grid">${next.slice(0,4).map(card).join('')}</div>`:''}
-${last.length?`<h2 class="title">Se van pronto</h2><div class="grid">${last.slice(0,4).map(card).join('')}</div>`:''}
-<div class="tiles"><div class="tile"><h3>¿Qué es Speed Champions?</h3><p>Carros de competencia y de calle a escala de minifigura, muchos con licencia de la marca real.</p></div><div class="tile"><h3>¿Cómo usar el catálogo?</h3><p>Toca cualquier set para ver sus imágenes en grande, sus datos y dónde comprarlo.</p></div></div>`};
+const mini=s=>`<a class="mini set${mark(s)}" href="#set-${s.id}"><div class="car"><div class="slides">${slide(s,images(s)[0],'span','')}</div>${flags(s)}</div><h3>${esc(s.name)}</h3><span>${LINES[s.line]} · ${s.y}</span></a>`;
+const shelf=(title,list,href)=>list.length?`<section><div class="shelf"><h2 class="title">${title}</h2>${href?`<a href="${href}">Ver los ${list.length} →</a>`:''}</div><div class="minis">${list.slice(0,4).map(mini).join('')}</div></section>`:'';
+const home=()=>{const newest=flag=>D.filter(s=>s[flag]).sort((a,b)=>b.y-a.y||(b.rel||'').localeCompare(a.rel||''));
+const next=D.filter(s=>s.st=='next'&&s.rel).sort((a,b)=>a.rel.localeCompare(b.rel)),last=D.filter(s=>s.st=='on'&&s.out).sort((a,b)=>a.out.localeCompare(b.out));
+const line=([k,c,text])=>{const A=D.filter(s=>s.line==k);return`<a class="cover-${c}" href="${k}.html"><h2>${LINES[k]} →</h2><span>${A.length} ${text}, desde ${Math.min(...A.map(s=>s.y))}</span></a>`};
+$('home').innerHTML=`<div class="lines">${[['speed-champions','speed','sets de carros'],['technic','technic','sets'],['disney','disney','sets'],['minecraft','mc','sets']].map(line).join('')}</div>
+${shelf('★ Famosos',newest('famous'),'famosos.html')}${shelf('♡ Deseados',newest('want'),'deseados.html')}${shelf('✓ Comprados',newest('own'),'inventario.html')}
+<div class="stats">${[[D.length,'sets en el catálogo'],[D.filter(s=>s.st=='on').length,'a la venta'],[next.length,'con fecha de salida'],[new Set(D.map(s=>s.y)).size,'años de historia']].map(([a,b])=>`<div class="tile"><b>${a}</b>${b}</div>`).join('')}</div>
+${shelf('Lo que viene',next)}${shelf('Se van pronto',last)}`};
 
 /* inventario: lo comprado, por línea */
 const collection=(flag,empty)=>{$('inv').innerHTML=Object.entries(LINES).map(([k,name])=>{const g=D.filter(s=>s[flag]&&s.line==k).sort(byType),pc=g.reduce((a,s)=>a+(s.pc||0),0);
@@ -103,7 +105,7 @@ return g.length?`<section><div class="yh"><h2>${name}</h2><p>${g.length} ${g.len
 /* catálogo */
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const ST={on:'A la venta',next:'Próximos',off:'Descontinuados','?':'Sin información'};
-let S={q:'',tipo:'',tema:'',marca:'',line:'',st:'all',asc:false,own:false,want:false};
+let S={q:'',tipo:'',tema:'',marca:'',line:'',st:'all',asc:false,own:false,want:false,famous:false};
 const inPage=s=>PAGE=='todos'||(CATEGORY?s.themes.includes(CATEGORY):s.line==PAGE);
 /* filtros de detalles, en este orden */
 const GROUPS=['tipo','tema','marca'],values=(s,g)=>g=='tipo'?[s.type]:g=='tema'?s.themes:s.brands;
@@ -111,13 +113,13 @@ const options=(A,g)=>{const c={};A.forEach(s=>values(s,g).forEach(v=>c[v]=(c[v]|
 return Object.entries(c).sort(([a],[b])=>g=='tipo'?TIPOS.indexOf(a)-TIPOS.indexOf(b):a.localeCompare(b))};
 const draw=()=>{const A=D.filter(s=>inPage(s)&&(!S.line||s.line==S.line)),q=norm(S.q).split(/\s+/).filter(Boolean);
 $('state').innerHTML=Object.entries(ST).map(([k,v])=>[k,v,A.filter(s=>s.st==k).length]).filter(([k,,n])=>n||k==S.st).map(([k,v,n])=>`<button data-s="${k}" aria-pressed="${k==S.st}">${v} ${n}</button>`).join('');
-const L=A.filter(s=>(!S.own||s.own)&&(!S.want||s.want)&&(S.st=='all'||s.st==S.st)&&GROUPS.every(g=>!S[g]||values(s,g).includes(S[g]))&&q.every(w=>norm([s.name,s.id,s.y,s.type,...s.themes,...s.brands].join(' ')).includes(w)));
+const L=A.filter(s=>(!S.own||s.own)&&(!S.want||s.want)&&(!S.famous||s.famous)&&(S.st=='all'||s.st==S.st)&&GROUPS.every(g=>!S[g]||values(s,g).includes(S[g]))&&q.every(w=>norm([s.name,s.id,s.y,s.type,...s.themes,...s.brands].join(' ')).includes(w)));
 GROUPS.forEach(g=>{const o=options(A,g);$('f-'+g).innerHTML=o.map(([v,n])=>`<button data-u="${esc(v)}" aria-pressed="${v==S[g]}">${esc(v)} ${n}</button>`).join('');$('f-'+g).closest('details').hidden=!o.length});
 /* cada grupo cerrado muestra lo que tiene elegido */
-[S.st=='all'?'':ST[S.st],[S.own&&'Comprados',S.want&&'Deseados'].filter(Boolean).join(', '),...GROUPS.map(g=>S[g])].forEach((t,k)=>document.querySelectorAll('#panel summary b')[k].textContent=t);
+[S.st=='all'?'':ST[S.st],[S.own&&'Comprados',S.want&&'Deseados',S.famous&&'Famosos'].filter(Boolean).join(', '),...GROUPS.map(g=>S[g])].forEach((t,k)=>document.querySelectorAll('#panel summary b')[k].textContent=t);
 const Y=[...new Set(L.map(s=>s.y))].sort((a,b)=>S.asc?a-b:b-a);
-const active=(S.st!='all')+GROUPS.filter(g=>S[g]).length+!!S.line+S.own+S.want+!!q.length;$('fnum').textContent=active;$('fnum').hidden=!active;$('ftoggle').classList.toggle('on',!!active);$('clear').disabled=!active;
-for(const[k,id,name]of[['own','own','Comprados'],['want','wish','Deseados']]){$(id).textContent=`${name} ${A.filter(s=>s[k]).length}`;$(id).setAttribute('aria-pressed',S[k])}
+const active=(S.st!='all')+GROUPS.filter(g=>S[g]).length+!!S.line+S.famous+S.own+S.want+!!q.length;$('fnum').textContent=active;$('fnum').hidden=!active;$('ftoggle').classList.toggle('on',!!active);$('clear').disabled=!active;
+for(const[k,id,name]of[['own','own','Comprados'],['want','wish','Deseados'],['famous','fame','Famosos']]){$(id).textContent=`${name} ${A.filter(s=>s[k]).length}`;$(id).setAttribute('aria-pressed',S[k])}
 $('order').textContent=S.asc?'↑ Antiguos':'↓ Nuevos';$('order').title=S.asc?'Más antiguos primero':'Más nuevos primero';$('order').setAttribute('aria-label',$('order').title);
 $('count').textContent=L.length==1?'1 set':L.length+' sets';
 $('years').innerHTML=Y.map(y=>`<a href="#y${y}">${y}</a>`).join('');
@@ -137,7 +139,8 @@ $('state').onclick=e=>{const b=e.target.closest('button');if(b){S.st=S.st==b.dat
 GROUPS.forEach(g=>$('f-'+g).onclick=e=>{const b=e.target.closest('button');if(b){S[g]=S[g]==b.dataset.u?'':b.dataset.u;redraw()}});
 $('own').onclick=()=>{S.own=!S.own;redraw()};
 $('wish').onclick=()=>{S.want=!S.want;redraw()};
-$('clear').onclick=()=>{S.st='all';S.own=S.want=false;S.q=$('q').value='';S.tipo=S.tema=S.marca='';S.line='';if($('line'))$('line').value='';redraw()};
+$('fame').onclick=()=>{S.famous=!S.famous;redraw()};
+$('clear').onclick=()=>{S.st='all';S.own=S.want=S.famous=false;S.q=$('q').value='';S.tipo=S.tema=S.marca='';S.line='';if($('line'))$('line').value='';redraw()};
 $('order').onclick=()=>{S.asc=!S.asc;redraw()};
 draw()};
 

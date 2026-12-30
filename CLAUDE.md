@@ -20,7 +20,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 | Ruta | Qué es |
 |---|---|
-| `index.html` | Página principal |
+| `index.html` | Página principal: portada, las cuatro líneas y vistas compactas de famosos, deseados, comprados, lo que viene y lo que se va |
 | `speed-champions.html`, `technic.html` | Una página por línea (Technic todavía sin sets) |
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
 | `batman.html` | Categoría Batman: sets con `Batman` en `detalles.tema` |

@@ -23,7 +23,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `index.html` | Página principal |
 | `speed-champions.html`, `technic.html` | Una página por línea (Technic todavía sin sets) |
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
-| `batman.html` | Categoría Batman: sets con `Batman` en `detalles` |
+| `batman.html` | Categoría Batman: sets con `Batman` en `detalles.tema` |
 | `disney.html` | Línea Disney (temas Disney de Rebrickable) |
 | `minecraft.html` | Línea Minecraft |
 | `todos.html` | Todos los sets, con filtro por línea y categoría (`?d=Ferrari` abre una categoría) |
@@ -40,7 +40,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 | `render/hero.py` | Render de la portada |
 | `render/conv.py` | Ajusta color y convierte los PNG a WebP en `img/` |
 
-`data/sets.json` es la única fuente de datos (todas las líneas): la leen `js/app.js` y `render/cars.py`. Cada set tiene: `numero` (único), `linea`, `nombre`, `anio`, `piezas`, `precio_usd`, `lanzamiento` (AAAA-MM-DD), `retiro` (AAAA-MM, previsto), `descripcion`, `fotos` (lista de `url`, `texto`, `credito`), `coleccion` (`"comprado"`, `"deseado"` o `null`), `famoso` (`true` si se eligió como famoso; aparte de `coleccion`), `sublinea` (una sola por set: Fórmula 1, Carreras, Superdeportivo, Castillos, Personajes, etc.; la lista y su orden están en `SUB` de `js/app.js`; dentro de cada año y en las listas se ordena por ella), `detalles` (categorías y marcas, editables a mano) y, solo si tiene render, `render` (autos: `tipo`, `color`, `acento`). Lo que no se sabe va en `null` o lista vacía y la página muestra «Sin información». El estado de venta no se guarda: se calcula con las fechas.
+`data/sets.json` es la única fuente de datos (todas las líneas): la leen `js/app.js` y `render/cars.py`. Cada set tiene: `numero` (único), `linea`, `nombre`, `anio`, `piezas`, `precio_usd`, `lanzamiento` (AAAA-MM-DD), `retiro` (AAAA-MM, previsto), `descripcion`, `fotos` (lista de `url`, `texto`, `credito`), `coleccion` (`"comprado"`, `"deseado"` o `null`), `famoso` (`true` si se eligió como famoso; aparte de `coleccion`), `detalles` (objeto con `tipo`, uno solo por set, y las listas `tema` y `marca`; editables a mano; el orden de los tipos está en `TIPOS` de `js/app.js` y dentro de cada año y en las listas se ordena por tipo), `promocional` (`true` solo en los promocionales) y, solo si tiene render, `render` (autos: `tipo`, `color`, `acento`). Lo que no se sabe va en `null` o lista vacía y la página muestra «Sin información». El estado de venta no se guarda: se calcula con las fechas.
 
 Las pestañas son subconjuntos de esa base y se actualizan solas al agregar sets: **Todos** (por año, con etiqueta de línea), **línea** (por año), **categoría** (`data-cat` en el `<body>`; por año, con etiqueta de línea), **Comprados**, **Deseados** y **Famosos** (listas por línea, con etiqueta de año). Una línea nueva necesita su nombre en `LINES` de `js/app.js`; no lleva pestaña propia salvo que se pida.
 

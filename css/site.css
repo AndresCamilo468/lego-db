@@ -128,6 +128,7 @@ section{padding-block:26px 8px}
 .set h3{font-size:20px;line-height:1.15;margin:9px 0 3px;overflow-wrap:break-word}
 .set>a:hover h3{text-decoration:underline}
 .set>span{font-size:14px;color:var(--soft)}
+.sublinea{display:block;font-style:normal;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
 .status{font-size:14px;font-weight:600;color:var(--soft)}.status.on{color:var(--ok)}.status.last{color:var(--warn)}.status.next{color:light-dark(#1d4fa8,#9cc2ff)}
 /* carrusel */
 .car{position:relative;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line)}

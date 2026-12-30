@@ -56,8 +56,15 @@ document.addEventListener('pointerout',e=>{const t=e.pointerType=='mouse'&&e.tar
 /* famoso y además comprado o deseado: marco doble, con el dorado o azul por fuera */
 const mark=s=>(s.own?' owned':s.want?' wished':'')+(s.famous?' famous':'');
 const badge=s=>(s.own?'<em class="mine">✓ Lo tengo</em>':s.want?'<em class="wanted">♡ Lo quiero</em>':'')+(s.famous?' <em class="star">★ Famoso</em>':'');
-/* etiquetas bajo la imagen, en una línea: línea o año (según la pestaña), tipo, tema y marca */
-const chips=s=>{const first=MIXED?LINES[s.line]:['inventario','deseados','famosos'].includes(PAGE)?s.y:'';return`<p class="chips">${[first,s.type,...s.themes.filter(t=>t!=CATEGORY),...s.brands].filter(Boolean).map((t,k)=>`<i${!k&&first?' class="first"':''}>${esc(String(t))}</i>`).join('')}</p>`};
+/* etiquetas de colores: el color depende del texto y cada una lleva a su vista */
+const PALETTE=['#c8102e','#1668dc','#0b7a3b','#7b2fbe','#b04308','#00707a','#c2186a','#ffd21f','#4453a6','#8a5a00'];
+const COLORS={Ferrari:'#c8102e',McLaren:'#ff8a00',Lamborghini:'#ffd21f',BMW:'#1668dc',Mercedes:'#00707a','Fórmula 1':'#c8102e',Batman:'#1b1717',Frozen:'#1668dc',Princesas:'#c2186a',Castillos:'#7b2fbe',Deportivo:'#0b7a3b',Superdeportivo:'#b04308','Clásico':'#4453a6','Cine y TV':'#00707a'};
+const color=t=>{const c=COLORS[t]||PALETTE[[...t].reduce((a,x)=>a*31+x.charCodeAt(0)>>>0,7)%PALETTE.length];return`background:${c};border-color:${c==='#1b1717'?'#ffd21f':c};color:${['#ffd21f','#ff8a00'].includes(c)?'#1b1717':'#fff'}`};
+const chip=(text,href)=>`<a href="${href}" style="${color(String(text))}">${esc(String(text))}</a>`;
+const tagLink=t=>chip(t,`todos.html?d=${encodeURIComponent(t)}`);
+const lineLink=k=>chip(LINES[k],NAV[1][1].some(([p])=>p==k)?`${k}.html`:`todos.html?l=${k}`);
+/* bajo la imagen, en una línea: línea o año (según la pestaña), tipo, tema y marca */
+const chips=s=>{const first=MIXED?lineLink(s.line):['inventario','deseados','famosos'].includes(PAGE)?chip(s.y,`todos.html#y${s.y}`):'';return`<p class="chips">${first}${[s.type,...s.themes.filter(t=>t!=CATEGORY),...s.brands].filter(Boolean).map(tagLink).join('')}</p>`};
 /* sobre la imagen: íconos de comprado, deseado y famoso */
 const ICON={mine:['Lo tengo','<path d="M6 8h12l1.2 12H4.8zM9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>'],wanted:['Lo quiero','<path d="M12 20S4 15 4 9.5A4 4 0 0 1 12 7a4 4 0 0 1 8 2.500C20 15 12 20 12 20z" fill="currentColor"/>'],star:['Famoso','<path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.900l-5.4 2.900 1.1-6.100L3.2 9.400l6.1-.800z" fill="currentColor"/>']};
 const flags=s=>{const L=[s.own?'mine':s.want?'wanted':'',s.famous?'star':''].filter(Boolean);return L.length?`<span class="flags">${L.map(k=>`<span class="flag ${k}" role="img" aria-label="${ICON[k][0]}" title="${ICON[k][0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k][1]}</svg></span>`).join('')}</span>`:''};
@@ -69,7 +76,7 @@ const shops=s=>{const old=s.st=='off'||s.id<'4'||s.st=='?'&&s.y<nowY-1;return[['
 const refs=s=>[['LEGO',shops(s)[0][2]],['Brickset',`https://brickset.com/sets/${s.id}-1`],['BrickLink',`https://www.bricklink.com/v2/catalog/catalogitem.page?S=${s.id}-1`]];
 const na=`<span class="na">${NA}</span>`;
 const sheet=s=>{const L=images(s),facts=[['Número',s.id],['Línea',LINES[s.line]],['Año',s.y],['Piezas',s.pc],['Precio de lanzamiento',s.usd!=null&&money(s.usd)],['Precio por pieza',s.usd!=null&&s.pc&&money(s.usd/s.pc)],['Estado',s.st!='?'&&statusText(s)[1]],['Lanzamiento',s.rel&&day(s.rel)],['Retiro previsto',s.out&&my(s.out)],['Mi colección',s.own?'Comprado':s.want?'Deseado':'Ninguno'],
-['Detalles',`<span class="tags">${[s.type,...s.themes,...s.brands].map(t=>`<a href="todos.html?d=${encodeURIComponent(t)}">${esc(t)}</a>`).join('')}</span>`]];
+['Detalles',`<span class="tags">${[s.type,...s.themes,...s.brands].filter(Boolean).map(tagLink).join('')}</span>`]];
 return`<button class="close" aria-label="Cerrar">✕</button><div class="sheet${mark(s)}"><div><div class="car"><div class="slides" tabindex="0">${L.map(i=>slide(s,i,'figure','')).join('')}</div></div><p class="caption">${esc(L[0].cap)}</p><div class="thumbs">${L.map((i,k)=>`<button data-k="${k}" aria-label="Imagen ${k+1}" aria-current="${!k}"><img src="${esc(i.src)}" alt="" loading="lazy"></button>`).join('')}</div></div>
 <div><h2 id="stitle">${esc(s.name)}</h2>${status(s)} ${badge(s)}<h3>Descripción</h3><p>${s.desc?esc(s.desc):na}</p><dl>${facts.map(([a,b])=>`<dt>${a}</dt><dd>${b||na}</dd>`).join('')}</dl><h3>Más información</h3><div class="refs">${refs(s).map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n} ↗</a>`).join('')}</div><h3>Comprar</h3><div class="buy">${shops(s).map(([i,n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="Comprar en ${n}" title="${n}"><img src="img/tiendas/${i}.png" alt="" width="64" height="64"></a>`).join('')}</div></div></div>`};
 document.body.insertAdjacentHTML('beforeend','<dialog aria-labelledby="stitle"></dialog>');
@@ -126,7 +133,8 @@ $('years').innerHTML=Y.map(y=>`<a href="#y${y}">${y}</a>`).join('');
 $('list').innerHTML=Y.map(y=>{const g=L.filter(s=>s.y==y).sort(byType);return`<section id="y${y}"><div class="yh"><h2>${y}</h2><p>${g.length} ${g.length==1?'set':'sets'}. ${PAGE=='speed-champions'&&NOTE[y]||''}</p></div><div class="grid">${g.map(card).join('')}</div></section>`}).join('')||'<p id="none">Ningún set coincide. Prueba con otra categoría o limpia los filtros.</p>'};
 const catalog=()=>{
 const d=new URLSearchParams(location.search).get('d'),g=GROUPS.find(g=>D.some(s=>inPage(s)&&values(s,g).includes(d)));if(g)S[g]=d;
-if($('line')){$('line').innerHTML='<option value="">Línea: todas</option>'+Object.entries(LINES).filter(([k])=>D.some(s=>inPage(s)&&s.line==k)).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');}
+const l=new URLSearchParams(location.search).get('l');if($('line')&&LINES[l])S.line=l;
+if($('line')){$('line').innerHTML='<option value="">Línea: todas</option>'+Object.entries(LINES).filter(([k])=>D.some(s=>inPage(s)&&s.line==k)).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');$('line').value=S.line}
 if($('line'))$('line').onchange=e=>{S.line=e.target.value;redraw()};
 const panel=open=>{$('panel').hidden=!open;$('ftoggle').setAttribute('aria-expanded',!!open)};
 $('ftoggle').onclick=()=>panel($('panel').hidden);

@@ -73,7 +73,12 @@ a{color:inherit}
 .drop{position:absolute;top:100%;left:max(16px,50% - 604px);width:min(360px,100% - 32px);max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow:auto;display:grid;gap:8px;padding:12px;background:var(--bg);border:2px solid var(--line);border-radius:12px;box-shadow:0 12px 28px #0006}
 .drop input,.drop select{width:100%;font-size:16px}
 .lbl{margin:2px 0 -2px;font-weight:600;color:var(--soft)}
-.sub{display:grid;gap:6px;padding-left:28px}
+#panel details{border:2px solid var(--line);border-radius:8px}
+#panel summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;font-weight:600;cursor:pointer;list-style:none}
+#panel summary::-webkit-details-marker{display:none}
+#panel summary b{margin-left:auto;font-size:13px;color:var(--soft);font-weight:400}
+#panel summary::after{content:'▾'}#panel details[open] summary::after{content:'▴'}
+.opts{display:grid;gap:6px;padding:0 8px 8px}
 #own[aria-pressed=true]{background:linear-gradient(135deg,#f7e08a,#c9961a);color:#2a1d00;border-color:#c9961a}
 #wish[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
 .foot{display:flex;gap:6px;align-items:center}

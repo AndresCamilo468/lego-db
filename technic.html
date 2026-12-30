@@ -14,10 +14,9 @@
 <div id="panel" class="drop" hidden>
 <input id="q" type="search" placeholder="Número o nombre" aria-label="Buscar por número o nombre">
 <select id="brand" aria-label="Categoría"></select>
-<p class="lbl" id="slabel">Estado</p>
-<div class="sub" id="state" role="group" aria-labelledby="slabel"></div>
-<button id="own" aria-pressed="false"></button>
-<button id="wish" aria-pressed="false"></button>
+<details><summary>Estado<b></b></summary><div class="opts" id="state" role="group" aria-label="Estado"></div></details>
+<details><summary>Mi colección<b></b></summary><div class="opts" role="group" aria-label="Mi colección"><button id="own" aria-pressed="false"></button><button id="wish" aria-pressed="false"></button></div></details>
+<details><summary>Sublínea<b></b></summary><div class="opts" id="subs" role="group" aria-label="Sublínea"></div></details>
 <div class="foot"><span id="count" aria-live="polite"></span><button id="order"></button><button id="clear">Limpiar</button></div>
 </div>
 </div></div>

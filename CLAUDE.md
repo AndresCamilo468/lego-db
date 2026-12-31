@@ -10,7 +10,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 ## Estado actual
 
-- 113 sets, incluidas bolsitas (polybags) y un promocional.
+- Líneas: Speed Champions, Technic, Disney, Minecraft, Architecture e Icons, más la categoría Batman.
 - Buscador por nombre, número o año; filtros por marca, categoría y estado; orden por año; navegación por año.
 - Cada tarjeta muestra imagen, nombre, número, piezas, precio de lanzamiento en EE. UU., estado y carrusel de imágenes y menú "Comprar".
 - Tema claro y oscuro. Funciona en celular (dos columnas) y escritorio.
@@ -20,7 +20,7 @@ Página en español con los sets LEGO Speed Champions agrupados por año (2015 a
 
 | Ruta | Qué es |
 |---|---|
-| `index.html` | Página principal: portada, las cuatro líneas y vistas compactas de famosos, deseados, comprados, lo que viene y lo que se va |
+| `index.html` | Página principal: portada, las líneas y vistas compactas de famosos, deseados, comprados, lo que viene y lo que se va |
 | `speed-champions.html`, `technic.html` | Una página por línea (Technic todavía sin sets) |
 | `inventario.html` | Sets con `"comprado": true` en `sets.json`, por línea |
 | `batman.html` | Categoría Batman: sets con `Batman` en `detalles.tema` |

@@ -196,5 +196,9 @@ footer{margin-top:40px;background:#1b1717;color:#f6f1ee;padding-block:28px;font-
 .mini .slides .tag{display:none}
 
 /* portadas de Architecture e Icons */
-.cover-architecture,.lines .cover-architecture{background-image:linear-gradient(transparent 40%,#000a),repeating-linear-gradient(90deg,#ffffff14 0 2px,transparent 2px 44px),linear-gradient(135deg,#0f1c2b,#2f4a66 60%,#6f8aa5)}
-.cover-icons,.lines .cover-icons{background-image:linear-gradient(transparent 40%,#000a),radial-gradient(circle at 80% 20%,#ffd32a66,transparent 45%),linear-gradient(135deg,#111,#3a2b14 60%,#8a6a1f)}
+.cover-architecture{background:#1f5f73}.cover-icons{background:#1b1717}
+.lines .cover-architecture{background-image:linear-gradient(transparent 40%,#000b),url(../img/portadas/architecture.webp);background-position:80% 70%}
+.lines .cover-icons{background-image:linear-gradient(transparent 30%,#000c),url(../img/portadas/icons.webp)}
+.shots .shot-architecture img{object-position:80% 35%}.shots .shot-icons img{object-position:50% 45%}.shots .shot-icons-concorde img{object-position:50% 45%}.shots .shot-speed img{object-position:65% 65%}
+/* portadas claras: degradado detrás del título en pantallas anchas */
+@media(min-width:721px){.cover-icons .shots::after,.cover-speed .shots::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#000d,#0009 28%,#0000 52%);pointer-events:none}}
